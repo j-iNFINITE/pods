@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 28 Nov 2026 21:26:42 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 21:27:45 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -3114,6 +3114,17 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1Za411o7hs.mp3" length="12831655" type="audio/mpeg"/>
       <itunes:duration>00:26:44</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1Za411o7hs.jpg"/>
+    </item>
+    <item>
+      <title>男子半夜爬窗翻墙潜入女生宿舍；肝癌死去的阿姨半夜还魂哭泣；三宝殿内禄神显灵睁眼究竟是真假？【道听途说80上】</title>
+      <link>https://www.bilibili.com/video/BV1GT411A7vE</link>
+      <guid isPermaLink="false">28346875-BV1GT411A7vE</guid>
+      <pubDate>Fri, 12 Aug 2022 01:00:00 +0000</pubDate>
+      <description>先赞后看，养成习惯
+图文皆源自与网络，如有侵权还请私信联系</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1GT411A7vE.mp3" length="17119917" type="audio/mpeg"/>
+      <itunes:duration>00:35:40</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1GT411A7vE.jpg"/>
     </item>
   </channel>
 </rss>
