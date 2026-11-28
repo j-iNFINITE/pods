@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 28 Nov 2026 15:58:59 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 16:02:34 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1904,6 +1904,17 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV12T4y1s7Vo.mp3" length="48858700" type="audio/mpeg"/>
       <itunes:duration>01:41:47</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV12T4y1s7Vo.jpg"/>
+    </item>
+    <item>
+      <title>蓝可儿事发酒店！修建以来自杀他杀案件无数，被誉为死亡酒店。</title>
+      <link>https://www.bilibili.com/video/BV12c41127WA</link>
+      <guid isPermaLink="false">28346875-BV12c41127WA</guid>
+      <pubDate>Fri, 15 Dec 2023 01:00:00 +0000</pubDate>
+      <description>先赞后看，养成习惯
+图文皆源自于网络，如有侵权还请私信联系</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV12c41127WA.mp3" length="6792153" type="audio/mpeg"/>
+      <itunes:duration>00:14:09</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV12c41127WA.jpg"/>
     </item>
   </channel>
 </rss>
