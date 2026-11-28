@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 28 Nov 2026 16:59:19 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 17:02:56 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2182,6 +2182,17 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1DP411s7kc.mp3" length="18398880" type="audio/mpeg"/>
       <itunes:duration>00:38:20</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1DP411s7kc.jpg"/>
+    </item>
+    <item>
+      <title>【道听途说107上】办公室经理被女同事下咒？符咒，尾随跟踪，更新长达两年左右的灵异神贴，这个月迎来最终结局</title>
+      <link>https://www.bilibili.com/video/BV1414y1i754</link>
+      <guid isPermaLink="false">28346875-BV1414y1i754</guid>
+      <pubDate>Fri, 18 Aug 2023 01:00:00 +0000</pubDate>
+      <description>先赞后看，养成习惯
+图文皆源自与网络，如有侵权还请私信联系</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1414y1i754.mp3" length="23716783" type="audio/mpeg"/>
+      <itunes:duration>00:49:25</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1414y1i754.jpg"/>
     </item>
   </channel>
 </rss>
