@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 28 Nov 2026 20:40:45 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 20:42:50 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2927,6 +2927,17 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1ye4y147aS.mp3" length="7091404" type="audio/mpeg"/>
       <itunes:duration>00:14:46</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1ye4y147aS.jpg"/>
+    </item>
+    <item>
+      <title>天涯网友发帖求助自己被人下咒，求高人指引？！男子探险进入废弃酒店遭遇数百只鬼魂缠身！【道听途说85下】</title>
+      <link>https://www.bilibili.com/video/BV1Me4y1e7ht</link>
+      <guid isPermaLink="false">28346875-BV1Me4y1e7ht</guid>
+      <pubDate>Sat, 22 Oct 2022 01:00:00 +0000</pubDate>
+      <description>先赞后看，养成习惯
+图文皆来自于网络，如有侵权还请私信联系</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1Me4y1e7ht.mp3" length="19743029" type="audio/mpeg"/>
+      <itunes:duration>00:41:08</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1Me4y1e7ht.jpg"/>
     </item>
   </channel>
 </rss>
