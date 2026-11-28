@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 28 Nov 2026 23:37:41 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 23:41:06 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -3624,6 +3624,22 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1fL4y1p7v5.mp3" length="13888674" type="audio/mpeg"/>
       <itunes:duration>00:28:56</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1fL4y1p7v5.jpg"/>
+    </item>
+    <item>
+      <title>【道听途说61上】大舅妈拉你去坐轿子，说让你陪她：吃人的池塘竟然专吃女孩？分享来自网友们的灵异故事</title>
+      <link>https://www.bilibili.com/video/BV1xL411M7vL</link>
+      <guid isPermaLink="false">28346875-BV1xL411M7vL</guid>
+      <pubDate>Fri, 26 Nov 2021 01:00:05 +0000</pubDate>
+      <description>先赞后看，养成习惯
+本期视频BGM由网易云小伙伴Armida提供，欢迎大家收藏订阅支持!!!
+秘密——Armida
+道听——Armida
+楼梯——Armida
+迫近——Armida
+祭祀——Armida</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1xL411M7vL.mp3" length="12909605" type="audio/mpeg"/>
+      <itunes:duration>00:26:54</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1xL411M7vL.jpg"/>
     </item>
   </channel>
 </rss>
