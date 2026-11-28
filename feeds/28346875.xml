@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 28 Nov 2026 21:32:41 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 21:35:50 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -3169,6 +3169,17 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1af4y1o7t7.mp3" length="12939907" type="audio/mpeg"/>
       <itunes:duration>00:26:57</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1af4y1o7t7.jpg"/>
+    </item>
+    <item>
+      <title>【道听途说78上】韩国女生宿舍集体出逃，竟然是发生如此恐怖事件？清醒梦竟然不受控制，无法醒来？！</title>
+      <link>https://www.bilibili.com/video/BV1Dd4y1D79p</link>
+      <guid isPermaLink="false">28346875-BV1Dd4y1D79p</guid>
+      <pubDate>Fri, 15 Jul 2022 02:00:00 +0000</pubDate>
+      <description>先赞后看，养成习惯
+图文皆来自于网络，如有侵权还请私信联系</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1Dd4y1D79p.mp3" length="20742160" type="audio/mpeg"/>
+      <itunes:duration>00:43:13</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1Dd4y1D79p.jpg"/>
     </item>
   </channel>
 </rss>
