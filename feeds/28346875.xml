@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 28 Nov 2026 20:28:33 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 20:31:56 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2905,6 +2905,17 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1Qe4y1W7mr.mp3" length="4977575" type="audio/mpeg"/>
       <itunes:duration>00:10:22</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1Qe4y1W7mr.jpg"/>
+    </item>
+    <item>
+      <title>豆瓣灵异帖宿舍惊现另一个“我”？武汉女生交往外星男友，一家全在同济医院？！【道听途说86下】</title>
+      <link>https://www.bilibili.com/video/BV15e4y117qp</link>
+      <guid isPermaLink="false">28346875-BV15e4y117qp</guid>
+      <pubDate>Fri, 04 Nov 2022 14:46:12 +0000</pubDate>
+      <description>先赞后看，养成习惯
+图文皆来自于网络，如有侵权还请私信联系</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV15e4y117qp.mp3" length="19107522" type="audio/mpeg"/>
+      <itunes:duration>00:39:48</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV15e4y117qp.jpg"/>
     </item>
   </channel>
 </rss>
