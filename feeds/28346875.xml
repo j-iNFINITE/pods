@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 28 Nov 2026 22:49:45 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 22:53:18 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -3446,6 +3446,16 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1ia411b74D.mp3" length="14984354" type="audio/mpeg"/>
       <itunes:duration>00:31:13</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1ia411b74D.jpg"/>
+    </item>
+    <item>
+      <title>【道听途说69上】当红男星收到粉丝礼物，当晚竟然梦见有女子鬼压床，打开礼物竟然是......</title>
+      <link>https://www.bilibili.com/video/BV1ma411b73D</link>
+      <guid isPermaLink="false">28346875-BV1ma411b73D</guid>
+      <pubDate>Fri, 11 Mar 2022 01:00:05 +0000</pubDate>
+      <description>先暂后看，养成习惯</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1ma411b73D.mp3" length="16597677" type="audio/mpeg"/>
+      <itunes:duration>00:34:35</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1ma411b73D.jpg"/>
     </item>
   </channel>
 </rss>
