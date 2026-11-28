@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 28 Nov 2026 22:30:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 22:30:41 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -3366,6 +3366,16 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1GL4y1L7HV.mp3" length="5658013" type="audio/mpeg"/>
       <itunes:duration>00:11:47</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1GL4y1L7HV.jpg"/>
+    </item>
+    <item>
+      <title>【道听途说71下】农村办丧事后，我妈发现一个似狗非狗的东西！它直立着走！双手摆动！</title>
+      <link>https://www.bilibili.com/video/BV15S4y1273G</link>
+      <guid isPermaLink="false">28346875-BV15S4y1273G</guid>
+      <pubDate>Sat, 09 Apr 2022 01:00:00 +0000</pubDate>
+      <description>先赞后看，养成习惯</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV15S4y1273G.mp3" length="11781324" type="audio/mpeg"/>
+      <itunes:duration>00:24:33</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV15S4y1273G.jpg"/>
     </item>
   </channel>
 </rss>
