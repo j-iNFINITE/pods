@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 28 Nov 2026 17:39:35 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 17:43:21 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2374,6 +2374,17 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1fz4y1i7Ge.mp3" length="6196352" type="audio/mpeg"/>
       <itunes:duration>00:12:55</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1fz4y1i7Ge.jpg"/>
+    </item>
+    <item>
+      <title>【道听途说101】男子半夜上楼拍照，背后竟藏着砍杀妻子的罪犯；国外留学生偶遇日本诡异宗教，网友发现世界bug</title>
+      <link>https://www.bilibili.com/video/BV1th411c7HK</link>
+      <guid isPermaLink="false">28346875-BV1th411c7HK</guid>
+      <pubDate>Fri, 26 May 2023 01:00:00 +0000</pubDate>
+      <description>先赞后看，养成习惯
+图文皆源自与网络，如有侵权还请私信联系</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1th411c7HK.mp3" length="30051373" type="audio/mpeg"/>
+      <itunes:duration>01:02:36</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1th411c7HK.jpg"/>
     </item>
   </channel>
 </rss>
