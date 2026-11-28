@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 28 Nov 2026 22:15:16 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 22:18:47 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -3316,6 +3316,16 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1Eu41167cS.mp3" length="6911682" type="audio/mpeg"/>
       <itunes:duration>00:14:24</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1Eu41167cS.jpg"/>
+    </item>
+    <item>
+      <title>【道听途说73下】轨道交通员工亲自讲述武夷山脚下的诡异事件，农贸市场的老人卖假玉竟然能保佑平安？</title>
+      <link>https://www.bilibili.com/video/BV1VY4y1C7SA</link>
+      <guid isPermaLink="false">28346875-BV1VY4y1C7SA</guid>
+      <pubDate>Sat, 07 May 2022 01:00:00 +0000</pubDate>
+      <description>先赞后看，养成习惯</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1VY4y1C7SA.mp3" length="18126362" type="audio/mpeg"/>
+      <itunes:duration>00:37:46</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1VY4y1C7SA.jpg"/>
     </item>
   </channel>
 </rss>
