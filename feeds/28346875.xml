@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 28 Nov 2026 17:38:27 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 17:39:35 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2363,6 +2363,17 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1Yz4y1v7c9.mp3" length="22320800" type="audio/mpeg"/>
       <itunes:duration>00:46:30</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1Yz4y1v7c9.jpg"/>
+    </item>
+    <item>
+      <title>酒店情侣遇害，男子满身血痕爬出走廊呼救，女子溺死浴缸，究竟是怎么回事</title>
+      <link>https://www.bilibili.com/video/BV1fz4y1i7Ge</link>
+      <guid isPermaLink="false">28346875-BV1fz4y1i7Ge</guid>
+      <pubDate>Fri, 02 Jun 2023 01:00:00 +0000</pubDate>
+      <description>先赞后看，养成习惯
+图文皆源自于网络，如有侵权还请私信联系</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1fz4y1i7Ge.mp3" length="6196352" type="audio/mpeg"/>
+      <itunes:duration>00:12:55</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1fz4y1i7Ge.jpg"/>
     </item>
   </channel>
 </rss>
