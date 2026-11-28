@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 28 Nov 2026 16:22:50 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 16:23:16 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2003,6 +2003,17 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1MG411Q7fr.mp3" length="20001126" type="audio/mpeg"/>
       <itunes:duration>00:41:40</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1MG411Q7fr.jpg"/>
+    </item>
+    <item>
+      <title>双鱼玉佩复制30万镜像人？！科学家彭加木失踪就是怎么回事，死亡之海罗布泊究竟隐藏什么秘密？</title>
+      <link>https://www.bilibili.com/video/BV1DC4y1E7J4</link>
+      <guid isPermaLink="false">28346875-BV1DC4y1E7J4</guid>
+      <pubDate>Fri, 03 Nov 2023 02:10:55 +0000</pubDate>
+      <description>先赞后看，养成习惯
+图文皆源自于网络，如有侵权还请私信联系</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1DC4y1E7J4.mp3" length="6260091" type="audio/mpeg"/>
+      <itunes:duration>00:13:02</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1DC4y1E7J4.jpg"/>
     </item>
   </channel>
 </rss>
