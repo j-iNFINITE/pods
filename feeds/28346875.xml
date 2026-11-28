@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 28 Nov 2026 23:41:37 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 23:44:51 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -3650,6 +3650,16 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1Rg411P7XF.mp3" length="8132548" type="audio/mpeg"/>
       <itunes:duration>00:16:57</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1Rg411P7XF.jpg"/>
+    </item>
+    <item>
+      <title>德国二战里秘密研制的奇迹武器——纳粹钟，究竟是何物？</title>
+      <link>https://www.bilibili.com/video/BV1Yq4y167uM</link>
+      <guid isPermaLink="false">28346875-BV1Yq4y167uM</guid>
+      <pubDate>Fri, 19 Nov 2021 01:00:02 +0000</pubDate>
+      <description>先赞后看，养成习惯</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1Yq4y167uM.mp3" length="4541435" type="audio/mpeg"/>
+      <itunes:duration>00:09:28</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1Yq4y167uM.jpg"/>
     </item>
   </channel>
 </rss>
