@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 28 Nov 2026 15:42:36 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 15:46:12 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1834,6 +1834,17 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1U2421w7g1.mp3" length="5564397" type="audio/mpeg"/>
       <itunes:duration>00:11:36</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1U2421w7g1.jpg"/>
+    </item>
+    <item>
+      <title>【道听途说117下】男子被洪水冲走消失，半夜竟然原地出现人形鬼火返回；日本博主误入平行时空，竟然带回照片！</title>
+      <link>https://www.bilibili.com/video/BV1MK4y1q7UD</link>
+      <guid isPermaLink="false">28346875-BV1MK4y1q7UD</guid>
+      <pubDate>Sat, 27 Jan 2024 01:00:00 +0000</pubDate>
+      <description>先赞后看，养成习惯
+图文皆源自于网络，如有侵权还请私信联系</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1MK4y1q7UD.mp3" length="23752727" type="audio/mpeg"/>
+      <itunes:duration>00:49:29</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1MK4y1q7UD.jpg"/>
     </item>
   </channel>
 </rss>
