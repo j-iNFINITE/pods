@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 28 Nov 2026 16:52:22 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 16:55:48 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2160,6 +2160,17 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1eF411k7xk.mp3" length="36742063" type="audio/mpeg"/>
       <itunes:duration>01:16:33</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1eF411k7xk.jpg"/>
+    </item>
+    <item>
+      <title>日本情侣酒店竟然发生猎头事件？！女装大佬残忍被杀，头颅不翼而飞，真相竟然如此离奇</title>
+      <link>https://www.bilibili.com/video/BV1Y94y1z7Zh</link>
+      <guid isPermaLink="false">28346875-BV1Y94y1z7Zh</guid>
+      <pubDate>Fri, 25 Aug 2023 01:00:00 +0000</pubDate>
+      <description>先赞后看，养成习惯
+图文皆源自于网络，如有侵权还请私信联系</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1Y94y1z7Zh.mp3" length="5758122" type="audio/mpeg"/>
+      <itunes:duration>00:12:00</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1Y94y1z7Zh.jpg"/>
     </item>
   </channel>
 </rss>
