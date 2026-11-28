@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 28 Nov 2026 22:40:19 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 22:40:43 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -3396,6 +3396,16 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV153411H7F7.mp3" length="6452762" type="audio/mpeg"/>
       <itunes:duration>00:13:27</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV153411H7F7.jpg"/>
+    </item>
+    <item>
+      <title>【道听途说70下】邻居在门口安放石敢当害我亲戚？咨询仙师公后竟然要求我们如此如此，这般这般......</title>
+      <link>https://www.bilibili.com/video/BV12u411q7Hy</link>
+      <guid isPermaLink="false">28346875-BV12u411q7Hy</guid>
+      <pubDate>Sat, 26 Mar 2022 01:00:00 +0000</pubDate>
+      <description>先赞后看，养成习惯</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV12u411q7Hy.mp3" length="11810999" type="audio/mpeg"/>
+      <itunes:duration>00:24:36</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV12u411q7Hy.jpg"/>
     </item>
   </channel>
 </rss>
