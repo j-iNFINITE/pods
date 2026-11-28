@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 28 Nov 2026 19:26:39 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 19:28:17 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2671,6 +2671,17 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1P24y1p7so.mp3" length="15959670" type="audio/mpeg"/>
       <itunes:duration>00:33:15</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1P24y1p7so.jpg"/>
+    </item>
+    <item>
+      <title>日本科学家投放诡异人造生物，南极是否存在古代文明？南极地底下是否存在外星生物？</title>
+      <link>https://www.bilibili.com/video/BV1iM4y1Q78n</link>
+      <guid isPermaLink="false">28346875-BV1iM4y1Q78n</guid>
+      <pubDate>Sat, 11 Feb 2023 01:00:00 +0000</pubDate>
+      <description>先赞后看，养成习惯
+图文皆源自与网络，如有侵权还请私信联系</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1iM4y1Q78n.mp3" length="7081172" type="audio/mpeg"/>
+      <itunes:duration>00:14:45</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1iM4y1Q78n.jpg"/>
     </item>
   </channel>
 </rss>
