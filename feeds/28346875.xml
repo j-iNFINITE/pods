@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 28 Nov 2026 23:49:10 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 23:50:37 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -3680,6 +3680,16 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1mg411K75Y.mp3" length="10617525" type="audio/mpeg"/>
       <itunes:duration>00:22:07</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1mg411K75Y.jpg"/>
+    </item>
+    <item>
+      <title>农田里突然出现绿色皮肤的小孩，穿着奇怪的衣服，说着陌生的语言，自称来自圣马丁！</title>
+      <link>https://www.bilibili.com/video/BV1aQ4y1S7LJ</link>
+      <guid isPermaLink="false">28346875-BV1aQ4y1S7LJ</guid>
+      <pubDate>Fri, 05 Nov 2021 01:00:06 +0000</pubDate>
+      <description>先赞后看，养成习惯</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1aQ4y1S7LJ.mp3" length="5078304" type="audio/mpeg"/>
+      <itunes:duration>00:10:35</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1aQ4y1S7LJ.jpg"/>
     </item>
   </channel>
 </rss>
