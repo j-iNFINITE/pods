@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 28 Nov 2026 23:25:45 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 23:28:34 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -3546,6 +3546,17 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1Gq4y127Um.mp3" length="15307855" type="audio/mpeg"/>
       <itunes:duration>00:31:53</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1Gq4y127Um.jpg"/>
+    </item>
+    <item>
+      <title>动物园规则怪谈解析，为什么大象会鲸鱼馆里游泳？兔子血和山羊肉到底代表什么?</title>
+      <link>https://www.bilibili.com/video/BV1WL4y1E7zW</link>
+      <guid isPermaLink="false">28346875-BV1WL4y1E7zW</guid>
+      <pubDate>Fri, 31 Dec 2021 01:00:09 +0000</pubDate>
+      <description>怪谈原文作者：十六椰子/ A岛 phKeaLx
+先赞后看养成习惯</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1WL4y1E7zW.mp3" length="5415597" type="audio/mpeg"/>
+      <itunes:duration>00:11:17</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1WL4y1E7zW.jpg"/>
     </item>
   </channel>
 </rss>
