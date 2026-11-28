@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 28 Nov 2026 20:12:49 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 20:16:28 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2805,14 +2805,18 @@ US2004091493 (A1)</description>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1tM41127Gh.jpg"/>
     </item>
     <item>
-      <title>诡异村庄，女鬼传闻，原本一场安魂仪式到后来竟然演变成一场离奇诡谲的经历！</title>
-      <link>https://www.bilibili.com/video/BV1qA411X72g</link>
-      <guid isPermaLink="false">28346875-BV1qA411X72g</guid>
-      <pubDate>Fri, 23 Dec 2022 01:00:00 +0000</pubDate>
-      <description>先赞后看，养成习惯</description>
-      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1qA411X72g.mp3" length="5062011" type="audio/mpeg"/>
-      <itunes:duration>00:10:33</itunes:duration>
-      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1qA411X72g.jpg"/>
+      <title>咖喱有毒！日本和歌山惊现无差别杀人，67人遇害，4人死亡，而凶手声称自己无辜？</title>
+      <link>https://www.bilibili.com/video/BV1784y1r7UD</link>
+      <guid isPermaLink="false">28346875-BV1784y1r7UD</guid>
+      <pubDate>Fri, 09 Dec 2022 01:00:00 +0000</pubDate>
+      <description>先赞后看，养成习惯
+图文皆源自与网络，如有侵权还请私信联系
+中国发明专利号：ZL202110698266.8  
+中国发明专利号：ZL200910048788.2 
+中国发明专利号：ZL202010336068.2</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1784y1r7UD.mp3" length="5337028" type="audio/mpeg"/>
+      <itunes:duration>00:11:07</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1784y1r7UD.jpg"/>
     </item>
   </channel>
 </rss>
