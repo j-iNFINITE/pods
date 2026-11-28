@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 28 Nov 2026 23:30:12 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 23:30:51 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -3568,6 +3568,16 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV13L4y1n7CJ.mp3" length="41241804" type="audio/mpeg"/>
       <itunes:duration>01:25:55</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV13L4y1n7CJ.jpg"/>
+    </item>
+    <item>
+      <title>带着粉丝游玩鬼屋全程夜视通关，逃生即视感！全程被NPC追着跑！救命！</title>
+      <link>https://www.bilibili.com/video/BV1hg411w7mn</link>
+      <guid isPermaLink="false">28346875-BV1hg411w7mn</guid>
+      <pubDate>Fri, 17 Dec 2021 01:00:05 +0000</pubDate>
+      <description>先赞后看，养成习惯</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1hg411w7mn.mp3" length="7850836" type="audio/mpeg"/>
+      <itunes:duration>00:16:21</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1hg411w7mn.jpg"/>
     </item>
   </channel>
 </rss>
