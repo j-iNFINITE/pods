@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 28 Nov 2026 16:55:48 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 16:59:19 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2171,6 +2171,17 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1Y94y1z7Zh.mp3" length="5758122" type="audio/mpeg"/>
       <itunes:duration>00:12:00</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1Y94y1z7Zh.jpg"/>
+    </item>
+    <item>
+      <title>【道听途说107下】离职女同事惊人后续，半夜我收到来自经理的一条讣告简讯......台湾猫神咒灵异贴结局</title>
+      <link>https://www.bilibili.com/video/BV1DP411s7kc</link>
+      <guid isPermaLink="false">28346875-BV1DP411s7kc</guid>
+      <pubDate>Sat, 19 Aug 2023 01:00:00 +0000</pubDate>
+      <description>先赞后看，养成习惯
+图文皆源自网络，如有侵权还请私信联系</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1DP411s7kc.mp3" length="18398880" type="audio/mpeg"/>
+      <itunes:duration>00:38:20</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1DP411s7kc.jpg"/>
     </item>
   </channel>
 </rss>
