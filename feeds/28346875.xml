@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 28 Nov 2026 18:14:09 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 18:17:37 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2480,6 +2480,17 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV13M4y1a7pS.mp3" length="35669998" type="audio/mpeg"/>
       <itunes:duration>01:14:19</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV13M4y1a7pS.jpg"/>
+    </item>
+    <item>
+      <title>连美国海军都无法解密的诡异球体，能够自动散发电磁波改变磁场，无人操作自由滚动——</title>
+      <link>https://www.bilibili.com/video/BV1J24y1c7aB</link>
+      <guid isPermaLink="false">28346875-BV1J24y1c7aB</guid>
+      <pubDate>Fri, 21 Apr 2023 01:00:00 +0000</pubDate>
+      <description>先赞后看，养成习惯
+图文皆源自于网络，如有侵权还请私信联系</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1J24y1c7aB.mp3" length="4599748" type="audio/mpeg"/>
+      <itunes:duration>00:09:35</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1J24y1c7aB.jpg"/>
     </item>
   </channel>
 </rss>
