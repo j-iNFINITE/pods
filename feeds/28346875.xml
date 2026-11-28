@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 28 Nov 2026 23:17:57 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 23:21:15 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -3516,6 +3516,16 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV14m4y1S7m9.mp3" length="17419802" type="audio/mpeg"/>
       <itunes:duration>00:36:17</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV14m4y1S7m9.jpg"/>
+    </item>
+    <item>
+      <title>频频戏耍日本警方，绑架格力高社长居然索要10亿赎金和100公斤金条？！时至今日也未必抓获的歹徒究竟是谁？！</title>
+      <link>https://www.bilibili.com/video/BV1VS4y1f7Ys</link>
+      <guid isPermaLink="false">28346875-BV1VS4y1f7Ys</guid>
+      <pubDate>Fri, 14 Jan 2022 01:00:09 +0000</pubDate>
+      <description>先赞后看，养成习惯</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1VS4y1f7Ys.mp3" length="8686336" type="audio/mpeg"/>
+      <itunes:duration>00:18:06</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1VS4y1f7Ys.jpg"/>
     </item>
   </channel>
 </rss>
