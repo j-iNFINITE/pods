@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 28 Nov 2026 18:45:29 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 18:49:01 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2575,6 +2575,17 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1sT411B7NJ.mp3" length="34271925" type="audio/mpeg"/>
       <itunes:duration>01:11:24</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1sT411B7NJ.jpg"/>
+    </item>
+    <item>
+      <title>陌生男人要喂你吃“糖”你该怎么办？街边地痞杀人躲藏后偿命，尸体频繁闹妖最后竟消失不见【道听途说96上】</title>
+      <link>https://www.bilibili.com/video/BV18o4y1W7WG</link>
+      <guid isPermaLink="false">28346875-BV18o4y1W7WG</guid>
+      <pubDate>Fri, 31 Mar 2023 01:00:00 +0000</pubDate>
+      <description>先赞后看，养成习惯
+图文皆源自与网络，如有侵权还请私信联系</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV18o4y1W7WG.mp3" length="17837770" type="audio/mpeg"/>
+      <itunes:duration>00:37:10</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV18o4y1W7WG.jpg"/>
     </item>
   </channel>
 </rss>
