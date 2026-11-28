@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 28 Nov 2026 19:51:47 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 19:55:20 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2759,6 +2759,16 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1L24y1i7MN.mp3" length="17080010" type="audio/mpeg"/>
       <itunes:duration>00:35:35</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1L24y1i7MN.jpg"/>
+    </item>
+    <item>
+      <title>半夜床头惊现鞠躬黑影脸贴脸，情侣租房虐待宠物遭到反噬，神奇的守村人是否是真的【道听途说90上】</title>
+      <link>https://www.bilibili.com/video/BV1sD4y1V7gq</link>
+      <guid isPermaLink="false">28346875-BV1sD4y1V7gq</guid>
+      <pubDate>Fri, 06 Jan 2023 01:00:00 +0000</pubDate>
+      <description>先赞后看，养成习惯</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1sD4y1V7gq.mp3" length="18443810" type="audio/mpeg"/>
+      <itunes:duration>00:38:25</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1sD4y1V7gq.jpg"/>
     </item>
   </channel>
 </rss>
