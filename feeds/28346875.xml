@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 28 Nov 2026 20:20:44 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 20:22:46 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2840,6 +2840,17 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1P44y1S7Jh.mp3" length="16128517" type="audio/mpeg"/>
       <itunes:duration>00:33:36</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1P44y1S7Jh.jpg"/>
+    </item>
+    <item>
+      <title>流浪汉闯入家中寄居数天，被发现拖拽女主人进杂物间；诡异鼠女拦路询问路人，恐怖祆教传授骇人法术【道听途说88上】</title>
+      <link>https://www.bilibili.com/video/BV17G411T7KX</link>
+      <guid isPermaLink="false">28346875-BV17G411T7KX</guid>
+      <pubDate>Fri, 02 Dec 2022 01:00:00 +0000</pubDate>
+      <description>先赞后看，养成习惯
+图文皆来自于网络，如有侵权还请私信联系</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV17G411T7KX.mp3" length="15902611" type="audio/mpeg"/>
+      <itunes:duration>00:33:08</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV17G411T7KX.jpg"/>
     </item>
   </channel>
 </rss>
