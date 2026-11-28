@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 28 Nov 2026 16:47:57 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 16:48:35 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2137,6 +2137,17 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1tk4y1w7Mx.mp3" length="26266961" type="audio/mpeg"/>
       <itunes:duration>00:54:43</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1tk4y1w7Mx.jpg"/>
+    </item>
+    <item>
+      <title>台湾玉山小飞侠，无数登山客的噩梦，萦绕玉山山顶几十年的灵异传闻究竟是怎样？</title>
+      <link>https://www.bilibili.com/video/BV1EN4y1976P</link>
+      <guid isPermaLink="false">28346875-BV1EN4y1976P</guid>
+      <pubDate>Fri, 08 Sep 2023 01:00:00 +0000</pubDate>
+      <description>先赞后看，养成习惯
+图文皆源自于网络，如有侵权还请私信联系</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1EN4y1976P.mp3" length="5454475" type="audio/mpeg"/>
+      <itunes:duration>00:11:22</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1EN4y1976P.jpg"/>
     </item>
   </channel>
 </rss>
