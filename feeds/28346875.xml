@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 28 Nov 2026 17:16:43 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 17:17:48 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2237,6 +2237,17 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1tz4y1x7Mq.mp3" length="4704029" type="audio/mpeg"/>
       <itunes:duration>00:09:48</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1tz4y1x7Mq.jpg"/>
+    </item>
+    <item>
+      <title>【道听途说105下】考研生遭遇现实阈限空间！遭遇没有五官的自己！马来西亚留学生住宿，竟然意外发现惨案</title>
+      <link>https://www.bilibili.com/video/BV1WV4y1t7Uv</link>
+      <guid isPermaLink="false">28346875-BV1WV4y1t7Uv</guid>
+      <pubDate>Sat, 22 Jul 2023 01:00:00 +0000</pubDate>
+      <description>先赞后看，养成习惯
+图文皆源自与网络，如有侵权还请私信联系</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1WV4y1t7Uv.mp3" length="21724372" type="audio/mpeg"/>
+      <itunes:duration>00:45:16</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1WV4y1t7Uv.jpg"/>
     </item>
   </channel>
 </rss>
