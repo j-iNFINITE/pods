@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 28 Nov 2026 20:01:37 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 20:04:54 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2792,6 +2792,17 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1sD4y1V7gq.mp3" length="18443810" type="audio/mpeg"/>
       <itunes:duration>00:38:25</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1sD4y1V7gq.jpg"/>
+    </item>
+    <item>
+      <title>深山诡异求救信号，死者生前的神秘录音带，究竟有多少人死在这座大山之中</title>
+      <link>https://www.bilibili.com/video/BV1tM41127Gh</link>
+      <guid isPermaLink="false">28346875-BV1tM41127Gh</guid>
+      <pubDate>Fri, 30 Dec 2022 01:00:00 +0000</pubDate>
+      <description>先赞后看，养成习惯
+图文皆源自与网络，如有侵权还请私信联系</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1tM41127Gh.mp3" length="4688774" type="audio/mpeg"/>
+      <itunes:duration>00:09:46</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1tM41127Gh.jpg"/>
     </item>
   </channel>
 </rss>
