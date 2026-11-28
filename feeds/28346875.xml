@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 28 Nov 2026 21:48:49 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 21:52:08 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -3246,6 +3246,16 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1GT411G7rT.mp3" length="16602901" type="audio/mpeg"/>
       <itunes:duration>00:34:35</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1GT411G7rT.jpg"/>
+    </item>
+    <item>
+      <title>香港铜锣湾大楼处有一座无主牌位，有人前往调查最后竟然遭到灵体骚扰在家烧炭自杀？无主孤魂牌位究竟是谁？</title>
+      <link>https://www.bilibili.com/video/BV17r4y1V7Mv</link>
+      <guid isPermaLink="false">28346875-BV17r4y1V7Mv</guid>
+      <pubDate>Fri, 10 Jun 2022 01:00:00 +0000</pubDate>
+      <description>先赞后看，养成习惯</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV17r4y1V7Mv.mp3" length="5231904" type="audio/mpeg"/>
+      <itunes:duration>00:10:54</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV17r4y1V7Mv.jpg"/>
     </item>
   </channel>
 </rss>
