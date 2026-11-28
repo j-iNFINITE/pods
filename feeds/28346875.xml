@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 28 Nov 2026 20:59:41 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 21:03:14 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -3015,6 +3015,17 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1B24y1o7V1.mp3" length="17807669" type="audio/mpeg"/>
       <itunes:duration>00:37:06</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1B24y1o7V1.jpg"/>
+    </item>
+    <item>
+      <title>家中诡异纸观音作祟，半夜停电惊现黑色小鬼，甘肃男子远赴上海打工却被女鬼附身【道听途说83上】</title>
+      <link>https://www.bilibili.com/video/BV1ed4y1M7tp</link>
+      <guid isPermaLink="false">28346875-BV1ed4y1M7tp</guid>
+      <pubDate>Fri, 23 Sep 2022 01:00:00 +0000</pubDate>
+      <description>先赞后看，养成习惯
+图文皆来自于网络，如有侵权还请私信联系</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1ed4y1M7tp.mp3" length="19477415" type="audio/mpeg"/>
+      <itunes:duration>00:40:35</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1ed4y1M7tp.jpg"/>
     </item>
   </channel>
 </rss>
