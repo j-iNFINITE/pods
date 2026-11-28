@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 28 Nov 2026 17:48:18 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 17:48:40 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2407,6 +2407,17 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1cu411t7zV.mp3" length="18822690" type="audio/mpeg"/>
       <itunes:duration>00:39:13</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1cu411t7zV.jpg"/>
+    </item>
+    <item>
+      <title>女子被分尸烹煮塞入hello kitty玩偶内，尸块散发恶臭流脓，碎尸现场频发灵异事件，</title>
+      <link>https://www.bilibili.com/video/BV1YL411a7EP</link>
+      <guid isPermaLink="false">28346875-BV1YL411a7EP</guid>
+      <pubDate>Fri, 05 May 2023 01:46:20 +0000</pubDate>
+      <description>先赞后看，养成习惯
+图文皆源自网络，如有侵权还请私信联系</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1YL411a7EP.mp3" length="4675190" type="audio/mpeg"/>
+      <itunes:duration>00:09:44</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1YL411a7EP.jpg"/>
     </item>
   </channel>
 </rss>
