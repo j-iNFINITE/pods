@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 07:31:40 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 07:33:38 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -585,6 +585,17 @@ p.s. 只是个ARG，别抬杠啦！
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1KzmvB8Ega.mp3" length="9923495" type="audio/mpeg"/>
       <itunes:duration>00:20:40</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1KzmvB8Ega.jpg"/>
+    </item>
+    <item>
+      <title>【撞鬼实验】在我试了各种办法后，终于看见了每天站在床尾的...</title>
+      <link>https://www.bilibili.com/video/BV1PpmsBhE2G</link>
+      <guid isPermaLink="false">bili_13577938-BV1PpmsBhE2G</guid>
+      <pubDate>Sat, 13 Dec 2025 10:30:00 +0000</pubDate>
+      <description>那个从幼儿园就开始鬼压床，持续了二十年的女孩，她的经历pt.2。
+2025.11.26直播录像后半程。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1PpmsBhE2G.mp3" length="6634157" type="audio/mpeg"/>
+      <itunes:duration>00:13:49</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1PpmsBhE2G.jpg"/>
     </item>
   </channel>
 </rss>
