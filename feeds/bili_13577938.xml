@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 13:08:39 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 13:11:59 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2109,6 +2109,17 @@ Ryan Amon | Lullaby for Mergo
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV16u411771W.mp3" length="7350539" type="audio/mpeg"/>
       <itunes:duration>00:15:19</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV16u411771W.jpg"/>
+    </item>
+    <item>
+      <title>【对窗骇闻（上）】没开玩笑！我的邻居夫妇想吃了我！</title>
+      <link>https://www.bilibili.com/video/BV1RV41137oY</link>
+      <guid isPermaLink="false">bili_13577938-BV1RV41137oY</guid>
+      <pubDate>Thu, 17 Aug 2023 10:30:00 +0000</pubDate>
+      <description>改编自Reddit故事帖。
+喜欢的话留言告诉我，我会赶紧更（下）部分噢！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1RV41137oY.mp3" length="6180052" type="audio/mpeg"/>
+      <itunes:duration>00:12:52</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1RV41137oY.jpg"/>
     </item>
   </channel>
 </rss>
