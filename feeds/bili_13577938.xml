@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 06:21:41 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 06:24:58 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -316,6 +316,16 @@ p.s. 只是个ARG，别抬杠啦！
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1hZGP6AEmZ.mp3" length="5812240" type="audio/mpeg"/>
       <itunes:duration>00:12:06</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1hZGP6AEmZ.jpg"/>
+    </item>
+    <item>
+      <title>1996被任天堂暗中删改的诡异音乐？灵异传说背后宝可梦动画的真实放送事故丨紫苑镇游戏怪谈丨多边兽事件</title>
+      <link>https://www.bilibili.com/video/BV1Vvg468E2s</link>
+      <guid isPermaLink="false">bili_13577938-BV1Vvg468E2s</guid>
+      <pubDate>Fri, 24 Jul 2026 11:30:00 +0000</pubDate>
+      <description>世界最著名的游戲IP寶可夢大家都知道，不管你是不是寶可夢愛好者，你可能或多或少都聽過關於它的都市傳説「紫苑鎮綜合症」和「多边兽事件」——兩者來龍去脈到底如何，之間又有何關聯？這期影片，我和小亦會一同從傳説、解析到背景真實事件分享給大家。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1Vvg468E2s.mp3" length="5775669" type="audio/mpeg"/>
+      <itunes:duration>00:12:02</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1Vvg468E2s.jpg"/>
     </item>
   </channel>
 </rss>
