@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 05:14:14 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 05:17:41 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4892,6 +4892,18 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1zt411F7fb.mp3" length="9605429" type="audio/mpeg"/>
       <itunes:duration>00:20:01</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1zt411F7fb.jpg"/>
+    </item>
+    <item>
+      <title>【都市传说】黛西和她的怪物艾伦之大结局，一个花季少女和一个怪物生活在一起的病态故事</title>
+      <link>https://www.bilibili.com/video/BV1Dt411J74y</link>
+      <guid isPermaLink="false">28346875-BV1Dt411J74y</guid>
+      <pubDate>Thu, 18 Jul 2019 20:24:56 +0000</pubDate>
+      <description>本期视频内容均来自于微信公众号，猎奇症候群，欢迎大家多多关注
+这是黛西和她的怪物艾伦系列的最后一集了，喜欢这个故事的小伙伴千万不要错过
+我会在每周五定时更新都市传说系列，欢迎大家多多关注，喜欢这个视频的小伙伴欢迎多多点赞投币评论转发</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1Dt411J74y.mp3" length="11513203" type="audio/mpeg"/>
+      <itunes:duration>00:23:59</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1Dt411J74y.jpg"/>
     </item>
   </channel>
 </rss>
