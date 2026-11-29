@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 04:42:40 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 04:46:16 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4760,6 +4760,16 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1aJ411D7ws.mp3" length="9675437" type="audio/mpeg"/>
       <itunes:duration>00:20:09</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1aJ411D7ws.jpg"/>
+    </item>
+    <item>
+      <title>【道听途说】胆小的千万不要手贱点进来！来自于B站小伙伴投稿的真实灵异事件</title>
+      <link>https://www.bilibili.com/video/BV1PE411q7ej</link>
+      <guid isPermaLink="false">28346875-BV1PE411q7ej</guid>
+      <pubDate>Thu, 07 Nov 2019 16:36:44 +0000</pubDate>
+      <description>请在这里留下你的三连！！！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1PE411q7ej.mp3" length="19553066" type="audio/mpeg"/>
+      <itunes:duration>00:40:44</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1PE411q7ej.jpg"/>
     </item>
   </channel>
 </rss>
