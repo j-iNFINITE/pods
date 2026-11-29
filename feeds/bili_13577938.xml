@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 12:42:47 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 12:44:04 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1946,6 +1946,23 @@ Myuu | Haunted House https://www.youtube.com/watch?v=ddUymkZ5a80
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV13c411d7HP.mp3" length="16000421" type="audio/mpeg"/>
       <itunes:duration>00:33:20</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV13c411d7HP.jpg"/>
+    </item>
+    <item>
+      <title>【超长篇】从都市传说到克系怪谈！欧美恐怖故事大合集一次看过瘾！</title>
+      <link>https://www.bilibili.com/video/BV1aw411X7tr</link>
+      <guid isPermaLink="false">bili_13577938-BV1aw411X7tr</guid>
+      <pubDate>Thu, 26 Oct 2023 10:30:00 +0000</pubDate>
+      <description>应范友们的要求，整理完毕的新超长篇合集再次献上，希望大家喜欢！
+怪谈故事空降指南：
+0：00 渔村寒灾
+14：04 极地红灯
+26：32 对窗惊魂EP.1-2
+50：53 南极秘密EP.1-2
+1：19：30 四号门后的秘密
+1：33：32 幽山鬼镇EP.1-2</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1aw411X7tr.mp3" length="57092705" type="audio/mpeg"/>
+      <itunes:duration>01:58:57</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1aw411X7tr.jpg"/>
     </item>
   </channel>
 </rss>
