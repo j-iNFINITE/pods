@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 09:03:36 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 09:08:24 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1045,6 +1045,19 @@ BV1PA4m137Lq</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1rVQHYNEC9.mp3" length="7431421" type="audio/mpeg"/>
       <itunes:duration>00:15:29</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1rVQHYNEC9.jpg"/>
+    </item>
+    <item>
+      <title>【超长篇】从东北欧神话中走出来的怪谈？家族禁地的森林秘闻！</title>
+      <link>https://www.bilibili.com/video/BV12Y9NYPEum</link>
+      <guid isPermaLink="false">bili_13577938-BV12Y9NYPEum</guid>
+      <pubDate>Sat, 01 Mar 2025 10:30:00 +0000</pubDate>
+      <description>2023~2025，我们林地的第三个年头，谢谢你们一直以来的支持，林地的故事告一段落，总集篇献上给大家。
+也欢迎你们回头去翻看【林地邪物】PT.1（EP.01~03）的部分。
+原作者：girl_from_the_crypt
+改编制作：@大范的游戏档案</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV12Y9NYPEum.mp3" length="43581338" type="audio/mpeg"/>
+      <itunes:duration>01:30:48</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV12Y9NYPEum.jpg"/>
     </item>
   </channel>
 </rss>
