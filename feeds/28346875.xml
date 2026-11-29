@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 05:17:41 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 05:21:26 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4904,6 +4904,19 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1Dt411J74y.mp3" length="11513203" type="audio/mpeg"/>
       <itunes:duration>00:23:59</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1Dt411J74y.jpg"/>
+    </item>
+    <item>
+      <title>【都市传说】黛西和她的怪物艾伦第四集：一个花季少女和一个怪物生活在一起的病态故事</title>
+      <link>https://www.bilibili.com/video/BV16t41157Ri</link>
+      <guid isPermaLink="false">28346875-BV16t41157Ri</guid>
+      <pubDate>Thu, 11 Jul 2019 16:59:00 +0000</pubDate>
+      <description>本期视频内容均来自于微信公众号：猎奇症候群，欢迎大家多多关注
+黛西和她的怪物艾伦第一集：av56241413
+黛西和她的怪物艾伦第二集：av57040742
+黛西和她的怪物艾伦第三集：av57882312</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV16t41157Ri.mp3" length="13233941" type="audio/mpeg"/>
+      <itunes:duration>00:27:34</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV16t41157Ri.jpg"/>
     </item>
   </channel>
 </rss>
