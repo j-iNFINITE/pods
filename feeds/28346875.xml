@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 04:15:18 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 04:18:34 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4640,6 +4640,16 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1u7411n7kB.mp3" length="12549324" type="audio/mpeg"/>
       <itunes:duration>00:26:09</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1u7411n7kB.jpg"/>
+    </item>
+    <item>
+      <title>全  民  告  白❤</title>
+      <link>https://www.bilibili.com/video/BV1M7411n7Xh</link>
+      <guid isPermaLink="false">28346875-BV1M7411n7Xh</guid>
+      <pubDate>Sat, 15 Feb 2020 23:50:47 +0000</pubDate>
+      <description>你所有的浪漫我都想参与</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1M7411n7Xh.mp3" length="2870434" type="audio/mpeg"/>
+      <itunes:duration>00:05:59</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1M7411n7Xh.jpg"/>
     </item>
   </channel>
 </rss>
