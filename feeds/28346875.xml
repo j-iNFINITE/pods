@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 02:44:51 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 02:48:14 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4320,6 +4320,16 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1bi4y1j7ec.mp3" length="19418901" type="audio/mpeg"/>
       <itunes:duration>00:40:27</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1bi4y1j7ec.jpg"/>
+    </item>
+    <item>
+      <title>【网络怪谈】轰动整个推特的网络怪诞故事-太阳消失后的世界三③，末世之中如何求生？！</title>
+      <link>https://www.bilibili.com/video/BV1iy4y1C79y</link>
+      <guid isPermaLink="false">28346875-BV1iy4y1C79y</guid>
+      <pubDate>Fri, 09 Oct 2020 01:00:35 +0000</pubDate>
+      <description>先赞后看，养成习惯</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1iy4y1C79y.mp3" length="7391499" type="audio/mpeg"/>
+      <itunes:duration>00:15:24</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1iy4y1C79y.jpg"/>
     </item>
   </channel>
 </rss>
