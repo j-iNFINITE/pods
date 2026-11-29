@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>吃咩も</title>
+    <link>https://www.bilibili.com/list/667443335?sort_field=pubtime&amp;oid=117649002531426&amp;bvid=BV18ayxzpESN</link>
+    <description>吃咩も</description>
+    <language>zh-cn</language>
+    <lastBuildDate>Sun, 29 Nov 2026 15:46:45 +0000</lastBuildDate>
+    <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_667443335.xml" rel="self" type="application/rss+xml"/>
+    <itunes:author>吃咩も</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_667443335.jpg"/>
+    <image>
+      <url>https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_667443335.jpg</url>
+      <title>吃咩も</title>
+      <link>https://www.bilibili.com/list/667443335?sort_field=pubtime&amp;oid=117649002531426&amp;bvid=BV18ayxzpESN</link>
+    </image>
+    <item>
+      <title>【请勿打扰82】日本恐怖体验谈：森林洋房的人团肉球；我的朋友；咒怨一般的凶宅</title>
+      <link>https://www.bilibili.com/video/BV18ayxzpESN</link>
+      <guid isPermaLink="false">bili_667443335-BV18ayxzpESN</guid>
+      <pubDate>Fri, 20 Nov 2026 13:33:51 +0000</pubDate>
+      <description>*国内的故事如果您愿意授权给我讲述，欢迎投稿到邮箱chichimiemie@163.com（吃吃咩咩的拼音加上163邮箱），只要是恐怖体验和奇闻怪谈，包括不限于神秘力量的都可以。
+*所有故事都是一些传言讨论，网络怪谈，确切的真实性不可推敲无法考证，也请勿迷信，请大家以娱乐吃瓜的心态观看收听，可能世上确实有无法解释的事情，但实事求是才是尊重鬼神的正确心态。
+*本期故事原贴名：《森の洋館に住む怪物》《友達》《住んだ人を一人残さず消していく呪怨のような家》
+由本人整理翻译，有部分润色修改，仅供分享不做他用，版权归属于原作者。
+本期音乐：
+扭曲的梦境
+Aron Bergen - Feeling Alone in a Place Full of People
+Goldmund - Door Of Our Home
+Goldmund - One</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_667443335/BV18ayxzpESN.mp3" length="15439930" type="audio/mpeg"/>
+      <itunes:duration>00:32:10</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_667443335/BV18ayxzpESN.jpg"/>
+    </item>
+  </channel>
+</rss>
