@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 08:54:04 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 08:54:39 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -976,6 +976,17 @@ BV1S1421d7vd</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1b9LRzfE3V.mp3" length="10227352" type="audio/mpeg"/>
       <itunes:duration>00:21:18</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1b9LRzfE3V.jpg"/>
+    </item>
+    <item>
+      <title>无法描述的怪物！洛夫克拉夫特笔下“辩论式”北美传说丨《不可名状》克系惊悚短篇</title>
+      <link>https://www.bilibili.com/video/BV1JEdUYnEZs</link>
+      <guid isPermaLink="false">bili_13577938-BV1JEdUYnEZs</guid>
+      <pubDate>Sat, 12 Apr 2025 13:00:00 +0000</pubDate>
+      <description>本期取材果麦《克苏鲁神话VI》的《不可名状》选篇。
+这是一篇极其独特的惊悚短篇，以一来一回的人物辩论开展剧情，字里行间都是洛夫克拉夫特的&amp;quot;diss back&amp;quot;！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1JEdUYnEZs.mp3" length="7736524" type="audio/mpeg"/>
+      <itunes:duration>00:16:07</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1JEdUYnEZs.jpg"/>
     </item>
   </channel>
 </rss>
