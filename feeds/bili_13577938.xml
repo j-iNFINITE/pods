@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 06:48:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 06:51:56 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -450,6 +450,17 @@ p.s. 只是个ARG，别抬杠啦！
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1AtAdzpEGQ.mp3" length="19510434" type="audio/mpeg"/>
       <itunes:duration>00:40:39</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1AtAdzpEGQ.jpg"/>
+    </item>
+    <item>
+      <title>【道南的狗群】CULT级的肉体恐怖怪谈！夜半出没山林的外科改造犬类</title>
+      <link>https://www.bilibili.com/video/BV1hwfsBNEWW</link>
+      <guid isPermaLink="false">bili_13577938-BV1hwfsBNEWW</guid>
+      <pubDate>Thu, 26 Feb 2026 11:30:00 +0000</pubDate>
+      <description>長篇怪談電臺系列繼續，在《詭麗幻譚》的這一季，大範會不斷挖掘獵奇的怪談小説！
+本期的故事改編自20世紀作家埃德蒙·漢密爾頓同名小説《道南醫生的狗群》。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1hwfsBNEWW.mp3" length="25339711" type="audio/mpeg"/>
+      <itunes:duration>00:52:47</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1hwfsBNEWW.jpg"/>
     </item>
   </channel>
 </rss>
