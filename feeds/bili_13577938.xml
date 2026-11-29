@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 12:07:44 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 12:19:50 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1836,6 +1836,22 @@ Myuu | Haunted House https://www.youtube.com/watch?v=ddUymkZ5a80
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1UV411X7UR.mp3" length="13279088" type="audio/mpeg"/>
       <itunes:duration>00:27:40</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1UV411X7UR.jpg"/>
+    </item>
+    <item>
+      <title>【超长篇】怪谈传说异闻录5小时超长特供！恐怖经历夜谈大合集</title>
+      <link>https://www.bilibili.com/video/BV1SW4y1A7PL</link>
+      <guid isPermaLink="false">bili_13577938-BV1SW4y1A7PL</guid>
+      <pubDate>Thu, 18 Jan 2024 10:30:00 +0000</pubDate>
+      <description>大范的怪谈酒馆观众们各路稀奇古怪的经历与传说故事超长篇终于来了！【真实异闻录】2023年精选大合集现在上线！
+00：00：20 【古怪民俗篇】农村传说、除夕惊魂、清明怪事...悉数“中式恐怖”氛围满满的民俗故事
+01：00：33 【校园传说篇】“经典老番”！你的学生生涯也有鬼故事吗
+01：32：13 【离奇怪梦篇】梦是现实的镜子，噩梦的经历难道就是扭曲现实的阴暗面
+02：07：36 【旅游奇遇篇】出游路上，投稿人遇到了不可思议之事
+02：51：56 【鬼娃回魂篇】关于“婴灵”的故事，从来都不太平
+03：22：58 【邪门歪道篇】黄大仙、护身玉、古怪佛像？更多古灵精怪传说“大火收汁”</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1SW4y1A7PL.mp3" length="70348568" type="audio/mpeg"/>
+      <itunes:duration>04:53:07</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1SW4y1A7PL.jpg"/>
     </item>
   </channel>
 </rss>
