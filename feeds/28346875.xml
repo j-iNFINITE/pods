@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 03:35:07 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 03:35:43 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4500,6 +4500,16 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1Wz4y197iJ.mp3" length="13920021" type="audio/mpeg"/>
       <itunes:duration>00:29:00</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1Wz4y197iJ.jpg"/>
+    </item>
+    <item>
+      <title>【道听途说22】你身边是否也有莫名其妙失踪的朋友？！来自于B站网友分享的真实灵异故事！</title>
+      <link>https://www.bilibili.com/video/BV1V54y1B7cJ</link>
+      <guid isPermaLink="false">28346875-BV1V54y1B7cJ</guid>
+      <pubDate>Fri, 05 Jun 2020 01:00:07 +0000</pubDate>
+      <description>先赞后看，养成习惯</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1V54y1B7cJ.mp3" length="14765553" type="audio/mpeg"/>
+      <itunes:duration>00:30:46</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1V54y1B7cJ.jpg"/>
     </item>
   </channel>
 </rss>
