@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 10:39:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 10:41:01 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1418,6 +1418,17 @@ BV1is4y1y7Tz</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV13b421J7ZH.mp3" length="3230932" type="audio/mpeg"/>
       <itunes:duration>00:06:44</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV13b421J7ZH.jpg"/>
+    </item>
+    <item>
+      <title>【新神传说】当我把观众的原创怪谈做成了视频？21世纪的古神降临！</title>
+      <link>https://www.bilibili.com/video/BV1Vi421a7ip</link>
+      <guid isPermaLink="false">bili_13577938-BV1Vi421a7ip</guid>
+      <pubDate>Thu, 08 Aug 2024 10:30:00 +0000</pubDate>
+      <description>今晚的故事非常特别，我把@天线修理员鳄尼拔  的原创克系故事做成了长篇恐怖故事影片，分享给大家！一个钟头，量大管饱，SAN值掉光光！
+大家有什么稀奇古怪的原创故事也欢迎和我讨论分享哦！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1Vi421a7ip.mp3" length="30126814" type="audio/mpeg"/>
+      <itunes:duration>01:02:46</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1Vi421a7ip.jpg"/>
     </item>
   </channel>
 </rss>
