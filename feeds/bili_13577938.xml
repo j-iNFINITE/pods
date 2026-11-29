@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 13:15:14 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 13:18:51 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2132,6 +2132,17 @@ Ryan Amon | Lullaby for Mergo
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1Zz4y1p72N.mp3" length="2837624" type="audio/mpeg"/>
       <itunes:duration>00:05:55</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1Zz4y1p72N.jpg"/>
+    </item>
+    <item>
+      <title>【北极惊魂丨总集】一口气看完北极科考惊悚事件！藏匿冰川的骇人UMA传说</title>
+      <link>https://www.bilibili.com/video/BV198411d7hg</link>
+      <guid isPermaLink="false">bili_13577938-BV198411d7hg</guid>
+      <pubDate>Thu, 10 Aug 2023 04:00:00 +0000</pubDate>
+      <description>应大家需求，特地把三期【北极惊魂】剪到了一起，方便大家回头看或者考古（或者听着睡觉）。
+我个人觉得这是非常精彩的一个系列帖，之后如果看到精彩的帖子我还会继续本土化改编分享给大家！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV198411d7hg.mp3" length="24939523" type="audio/mpeg"/>
+      <itunes:duration>00:51:57</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV198411d7hg.jpg"/>
     </item>
   </channel>
 </rss>
