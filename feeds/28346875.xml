@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 01:51:19 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 01:52:43 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4104,6 +4104,19 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1kV411v7Th.mp3" length="12296041" type="audio/mpeg"/>
       <itunes:duration>00:25:37</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1kV411v7Th.jpg"/>
+    </item>
+    <item>
+      <title>【道听途说43·上】重庆鬼屋，居然是楼上有人在监视我们？！成都地底下究竟是什么？！</title>
+      <link>https://www.bilibili.com/video/BV1WN411Q7Ki</link>
+      <guid isPermaLink="false">28346875-BV1WN411Q7Ki</guid>
+      <pubDate>Fri, 12 Mar 2021 01:00:06 +0000</pubDate>
+      <description>先赞后看，养成习惯
+如果大家身边有什么真实恐怖的灵异经历又或者是奇闻怪谈都可以过来分享
+直接在b站后台私信我就好了，那如果是想要发送图片和语音的小伙伴呢
+可以去微博上投稿私信我，ID就叫做大佬何金银</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1WN411Q7Ki.mp3" length="13107926" type="audio/mpeg"/>
+      <itunes:duration>00:27:18</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1WN411Q7Ki.jpg"/>
     </item>
   </channel>
 </rss>
