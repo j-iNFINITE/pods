@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 04:18:34 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 04:21:50 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4650,6 +4650,16 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1M7411n7Xh.mp3" length="2870434" type="audio/mpeg"/>
       <itunes:duration>00:05:59</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1M7411n7Xh.jpg"/>
+    </item>
+    <item>
+      <title>今夜还吹着风  想起你好温柔❤</title>
+      <link>https://www.bilibili.com/video/BV1u7411n7gG</link>
+      <guid isPermaLink="false">28346875-BV1u7411n7gG</guid>
+      <pubDate>Sat, 15 Feb 2020 23:41:21 +0000</pubDate>
+      <description>我已见过银河 但我独爱一颗星星⭐☆★☽♡</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1u7411n7gG.mp3" length="5282686" type="audio/mpeg"/>
+      <itunes:duration>00:11:00</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1u7411n7gG.jpg"/>
     </item>
   </channel>
 </rss>
