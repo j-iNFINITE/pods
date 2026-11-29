@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 03:15:30 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 03:19:07 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4410,6 +4410,16 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1Pp4y1v7Jw.mp3" length="8077997" type="audio/mpeg"/>
       <itunes:duration>00:16:50</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1Pp4y1v7Jw.jpg"/>
+    </item>
+    <item>
+      <title>【道听途说27】再三强调，胆小勿入！！！六年前死去的朋友来找我了，要抓我当替死鬼，有视频为证！</title>
+      <link>https://www.bilibili.com/video/BV1V54y1e7AN</link>
+      <guid isPermaLink="false">28346875-BV1V54y1e7AN</guid>
+      <pubDate>Fri, 07 Aug 2020 10:00:22 +0000</pubDate>
+      <description>先赞后看，养成习惯</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1V54y1e7AN.mp3" length="22319747" type="audio/mpeg"/>
+      <itunes:duration>00:46:30</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1V54y1e7AN.jpg"/>
     </item>
   </channel>
 </rss>
