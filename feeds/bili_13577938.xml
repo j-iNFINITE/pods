@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 10:48:38 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 10:52:29 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1475,6 +1475,24 @@ BV1is4y1y7Tz</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1tT421k7xN.mp3" length="9937296" type="audio/mpeg"/>
       <itunes:duration>00:20:42</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1tT421k7xN.jpg"/>
+    </item>
+    <item>
+      <title>【诡画连篇】用动画打开推理巨作！2024夏季悬疑惊悚动画特辑</title>
+      <link>https://www.bilibili.com/video/BV14E421N7a4</link>
+      <guid isPermaLink="false">bili_13577938-BV14E421N7a4</guid>
+      <pubDate>Thu, 04 Jul 2024 09:30:00 +0000</pubDate>
+      <description>夏日炎炎，正是家中吹著冷气读读悬疑恐怖小説降暑的时候，五位博主爆肝数月给你们带来经典悬疑杰作的改编动画版！
+
+0：27 @绽放的金针菇  【灵视】如果双眼能够洞见阴阳，难道就能看见血案的所有真相吗？“人不可信，幽灵也一样。”（改编自陈浩基《灵视》）
+6：01 @诡忌剧场  【诳语】雨夜、古寺、佛前，师傅口中的是骇人真相，还是诳语戏说？（改编自小酒井不木《人油蜡烛》）
+16：59 @侦探史蒂文  【人间椅子】日式推理大师的代表之作，细致入微的扭曲心理描写！（改编自江户川乱步《人间椅子》）
+36：19 @彻底放飞的严老板  【沉默的尸体】别具一格的当代网络推理之作，余留无数猜想空间的一生悬案。（reddit悬疑作家Nickbotic作品系列）
+47：34 @奇美拉的怪奇空间  【诅咒游戏】当经典之作变成现代游戏！是诡异悬疑，还是荒诞怪奇？（改编自爱伦坡《黑猫》）
+
+此外，特别感谢片头配音的@兔子侦探所  和后期美工制作的@大小关物语  ！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV14E421N7a4.mp3" length="36877900" type="audio/mpeg"/>
+      <itunes:duration>01:16:50</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV14E421N7a4.jpg"/>
     </item>
   </channel>
 </rss>
