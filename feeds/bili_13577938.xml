@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 12:01:02 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 12:02:50 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1806,6 +1806,16 @@ Myuu | Haunted House https://www.youtube.com/watch?v=ddUymkZ5a80
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1fB421B7XV.mp3" length="4253677" type="audio/mpeg"/>
       <itunes:duration>00:08:52</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1fB421B7XV.jpg"/>
+    </item>
+    <item>
+      <title>【怪谈年夜饭】听故事啦！除夕特辑故事电台！神秘巨物、童年阴影、驱邪歪招</title>
+      <link>https://www.bilibili.com/video/BV15K42117LV</link>
+      <guid isPermaLink="false">bili_13577938-BV15K42117LV</guid>
+      <pubDate>Fri, 09 Feb 2024 09:30:00 +0000</pubDate>
+      <description>新年好！大范和小熊在这里给大家拜年啦！龙年里我会继续陪伴大家！我们飞起来哇</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV15K42117LV.mp3" length="18946196" type="audio/mpeg"/>
+      <itunes:duration>00:39:28</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV15K42117LV.jpg"/>
     </item>
   </channel>
 </rss>
