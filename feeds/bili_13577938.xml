@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 12:34:27 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 12:36:32 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1903,6 +1903,16 @@ Myuu | Haunted House https://www.youtube.com/watch?v=ddUymkZ5a80
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1Wc411B7xY.mp3" length="12112147" type="audio/mpeg"/>
       <itunes:duration>00:25:14</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1Wc411B7xY.jpg"/>
+    </item>
+    <item>
+      <title>【林郊诡物】求救！昨晚在林中见到的“人”绝对不是我的姐姐！</title>
+      <link>https://www.bilibili.com/video/BV1vM411o7Vi</link>
+      <guid isPermaLink="false">bili_13577938-BV1vM411o7Vi</guid>
+      <pubDate>Thu, 30 Nov 2023 10:30:00 +0000</pubDate>
+      <description>改编自Reddit的NoSleep板块故事，非常简短的一个故事。但我觉得味对了，就拿出来和大家分享，希望有人看吧！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1vM411o7Vi.mp3" length="4212292" type="audio/mpeg"/>
+      <itunes:duration>00:08:46</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1vM411o7Vi.jpg"/>
     </item>
   </channel>
 </rss>
