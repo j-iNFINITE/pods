@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 13:22:27 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 13:25:47 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2160,6 +2160,17 @@ Ryan Amon | Lullaby for Mergo
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1w94y1C72b.mp3" length="11215198" type="audio/mpeg"/>
       <itunes:duration>00:23:22</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1w94y1C72b.jpg"/>
+    </item>
+    <item>
+      <title>【北极惊魂（下）】意难平的结局！封存在机密里的极地惊悚遭遇终章</title>
+      <link>https://www.bilibili.com/video/BV1dz4y1W7rZ</link>
+      <guid isPermaLink="false">bili_13577938-BV1dz4y1W7rZ</guid>
+      <pubDate>Thu, 03 Aug 2023 10:30:00 +0000</pubDate>
+      <description>改编自Reddit故事帖，最后一篇。虽说作者有草草收笔之嫌，因为他马上开了一个新坑，但不妨碍我认为这个故事在NoSleep社区属于精品。
+珍惜你们爱的人吧！能被爱是多么英勇！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1dz4y1W7rZ.mp3" length="6260292" type="audio/mpeg"/>
+      <itunes:duration>00:13:02</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1dz4y1W7rZ.jpg"/>
     </item>
   </channel>
 </rss>
