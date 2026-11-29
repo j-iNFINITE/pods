@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 05:29:30 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 05:31:49 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -26,6 +26,17 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1wkyHzFEnh.mp3" length="1800676" type="audio/mpeg"/>
       <itunes:duration>00:03:45</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1wkyHzFEnh.jpg"/>
+    </item>
+    <item>
+      <title>我们被暴雨困在林中木屋，外面有一些“火柴人”...丨蓝岭丨欧美怪谈podcast丨林地邪物丨CKWalker</title>
+      <link>https://www.bilibili.com/video/BV1QCsh66EEA</link>
+      <guid isPermaLink="false">bili_13577938-BV1QCsh66EEA</guid>
+      <pubDate>Fri, 20 Nov 2026 11:30:00 +0000</pubDate>
+      <description>歡迎回到我們的歐美怪談系列！這是來自10年前一位網路作家的林地怪談，她後來成爲了網飛的編劇，那麽十年前的功力如何呢？
+*本期由大範和僞人共同錄製完成。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1QCsh66EEA.mp3" length="15992681" type="audio/mpeg"/>
+      <itunes:duration>00:33:19</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1QCsh66EEA.jpg"/>
     </item>
   </channel>
 </rss>
