@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 03:58:54 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 04:00:09 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4590,6 +4590,16 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1V7411y7eW.mp3" length="25002627" type="audio/mpeg"/>
       <itunes:duration>00:52:05</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1V7411y7eW.jpg"/>
+    </item>
+    <item>
+      <title>【道听途说16】请做好一切心理准备后再点进来，不要后悔！来自于B站网友投稿的真实灵异故事</title>
+      <link>https://www.bilibili.com/video/BV1aE411579k</link>
+      <guid isPermaLink="false">28346875-BV1aE411579k</guid>
+      <pubDate>Fri, 13 Mar 2020 11:00:16 +0000</pubDate>
+      <description>下期鸽一期</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1aE411579k.mp3" length="27383740" type="audio/mpeg"/>
+      <itunes:duration>00:57:03</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1aE411579k.jpg"/>
     </item>
   </channel>
 </rss>
