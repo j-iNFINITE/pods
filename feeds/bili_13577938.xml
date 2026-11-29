@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 12:27:24 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 12:30:58 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1881,6 +1881,17 @@ Myuu | Haunted House https://www.youtube.com/watch?v=ddUymkZ5a80
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1Gg4y1k7RS.mp3" length="15777231" type="audio/mpeg"/>
       <itunes:duration>00:32:52</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1Gg4y1k7RS.jpg"/>
+    </item>
+    <item>
+      <title>【雪夜】冬夜里的鹿蹄人传说！2015Reddit极恐纪实帖！</title>
+      <link>https://www.bilibili.com/video/BV1Hi4y1a7zU</link>
+      <guid isPermaLink="false">bili_13577938-BV1Hi4y1a7zU</guid>
+      <pubDate>Thu, 21 Dec 2023 10:30:00 +0000</pubDate>
+      <description>波士顿雪夜。
+让大家久等了，我把这个故事的Pt1-8一口气做了出来，希望大家喜欢。恰巧雪天，看个痛快吧！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1Hi4y1a7zU.mp3" length="17184499" type="audio/mpeg"/>
+      <itunes:duration>00:35:48</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1Hi4y1a7zU.jpg"/>
     </item>
   </channel>
 </rss>
