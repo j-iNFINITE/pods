@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 11:43:41 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 11:46:38 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1746,6 +1746,16 @@ Myuu | Haunted House https://www.youtube.com/watch?v=ddUymkZ5a80
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1nx4y1D7xV.mp3" length="11640054" type="audio/mpeg"/>
       <itunes:duration>00:24:15</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1nx4y1D7xV.jpg"/>
+    </item>
+    <item>
+      <title>【蝙蝠钟楼】克苏鲁体系大神的冷门处女作！20世纪经典恐怖掉SAN短篇</title>
+      <link>https://www.bilibili.com/video/BV1TC411Y7GL</link>
+      <guid isPermaLink="false">bili_13577938-BV1TC411Y7GL</guid>
+      <pubDate>Thu, 14 Mar 2024 10:30:00 +0000</pubDate>
+      <description>【世界奇谈录·诡丽幻谭·特别企划】的第一弹，这个企划里我将用説书的口吻讲述《诡丽幻谭》100年来的经典恐怖故事，画面风格也将以怀旧爲主，改编力度也会大大减少，让大家体验原汁原味的20世纪恐惧！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1TC411Y7GL.mp3" length="8618418" type="audio/mpeg"/>
+      <itunes:duration>00:17:57</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1TC411Y7GL.jpg"/>
     </item>
   </channel>
 </rss>
