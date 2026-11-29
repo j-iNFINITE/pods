@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 01:32:07 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 01:32:39 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4012,6 +4012,16 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV14v411j7Fs.mp3" length="11913399" type="audio/mpeg"/>
       <itunes:duration>00:24:49</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV14v411j7Fs.jpg"/>
+    </item>
+    <item>
+      <title>尸体被抽干血液且被均匀等分？！至今没有找到头颅和躯干，日本井之头公园碎尸案</title>
+      <link>https://www.bilibili.com/video/BV1L64y1174d</link>
+      <guid isPermaLink="false">28346875-BV1L64y1174d</guid>
+      <pubDate>Fri, 30 Apr 2021 01:00:11 +0000</pubDate>
+      <description>先赞后看，养成习惯</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1L64y1174d.mp3" length="6049850" type="audio/mpeg"/>
+      <itunes:duration>00:12:36</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1L64y1174d.jpg"/>
     </item>
   </channel>
 </rss>
