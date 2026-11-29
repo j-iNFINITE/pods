@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 03:29:35 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 03:32:52 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4460,6 +4460,16 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1j5411e7AL.mp3" length="5344544" type="audio/mpeg"/>
       <itunes:duration>00:11:08</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1j5411e7AL.jpg"/>
+    </item>
+    <item>
+      <title>【道听途说24】甘肃穿越人事件？！楼梯上追我的那个人是谁？！来自于B站网友投稿的真实灵异故事系列</title>
+      <link>https://www.bilibili.com/video/BV1gT4y1E7zs</link>
+      <guid isPermaLink="false">28346875-BV1gT4y1E7zs</guid>
+      <pubDate>Fri, 10 Jul 2020 05:00:29 +0000</pubDate>
+      <description>先赞后看，养成习惯</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1gT4y1E7zs.mp3" length="24033797" type="audio/mpeg"/>
+      <itunes:duration>00:50:04</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1gT4y1E7zs.jpg"/>
     </item>
   </channel>
 </rss>
