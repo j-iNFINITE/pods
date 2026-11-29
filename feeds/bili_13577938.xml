@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 12:53:49 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 12:55:03 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2006,6 +2006,33 @@ Myuu | Haunted House https://www.youtube.com/watch?v=ddUymkZ5a80
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1HN411n7ze.mp3" length="15900529" type="audio/mpeg"/>
       <itunes:duration>00:33:08</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1HN411n7ze.jpg"/>
+    </item>
+    <item>
+      <title>【中秋特辑】画室集训有“人”偷看我画画，夜半登山路人的诡异提醒，鬼魂探测器在酒店找到真鬼魂，多种刺激一次看个够！</title>
+      <link>https://www.bilibili.com/video/BV18z4y1V7Dt</link>
+      <guid isPermaLink="false">bili_13577938-BV18z4y1V7Dt</guid>
+      <pubDate>Sat, 23 Sep 2023 11:15:00 +0000</pubDate>
+      <description>💡特别感谢（Credit）
+BGM：
+Emish Studio | 花好月圆
+Micachu | Death
+和田薫 | 墓场鬼太郎
+Ryan Amon | Lullaby for Mergo
+高梨康治 | 地狱の舟歌
+羽毛田丈史 | MARIA KURENAI’S THEME
+吟 | 恐怖
+阿灰 | 诡异
+濱本麻央 | 絶望
+高梨康治 | 少女のうた
+丁可 | 饥肠辘辘（Hungry）
+橙光音乐 | 微笑诅咒 PART.1
+高梨康治 | 沙子“a long story”
+和田薫 | 死人の歌
+———————————————
+其他图文皆源自与网络，如有侵权还请私信联系</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV18z4y1V7Dt.mp3" length="30133084" type="audio/mpeg"/>
+      <itunes:duration>01:02:47</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV18z4y1V7Dt.jpg"/>
     </item>
   </channel>
 </rss>
