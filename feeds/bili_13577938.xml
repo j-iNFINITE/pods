@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 13:03:44 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 13:07:21 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2076,6 +2076,17 @@ Ryan Amon | Lullaby for Mergo
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1sj41117rj.mp3" length="12693520" type="audio/mpeg"/>
       <itunes:duration>00:26:27</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1sj41117rj.jpg"/>
+    </item>
+    <item>
+      <title>【中元节夜话剧场】夜深了来点中式恐怖！恐游《吃香》作者做客怪谈特辑？！</title>
+      <link>https://www.bilibili.com/video/BV1Tm4y1T7N6</link>
+      <guid isPermaLink="false">bili_13577938-BV1Tm4y1T7N6</guid>
+      <pubDate>Wed, 30 Aug 2023 10:30:00 +0000</pubDate>
+      <description>你们要的中元夜话剧场特辑来了！这次的主题就是【中式恐怖】。
+你们心中的中式恐怖是什么样的？这次我们和《吃香》游戏工作室的马洛、怪谈UP信小婷一起聊聊吧？</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1Tm4y1T7N6.mp3" length="20939027" type="audio/mpeg"/>
+      <itunes:duration>00:43:37</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1Tm4y1T7N6.jpg"/>
     </item>
   </channel>
 </rss>
