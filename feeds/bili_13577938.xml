@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 06:35:32 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 06:36:34 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -371,6 +371,19 @@ p.s. 只是个ARG，别抬杠啦！
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1A4j46tEjy.mp3" length="1440604" type="audio/mpeg"/>
       <itunes:duration>00:03:00</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1A4j46tEjy.jpg"/>
+    </item>
+    <item>
+      <title>16年前一度让玩家不敢打开游戏的网络传说！塞尔达惊悚灵异事件丨游戏怪谈溺死的本丨BEN drowned</title>
+      <link>https://www.bilibili.com/video/BV12HLR66E6u</link>
+      <guid isPermaLink="false">bili_13577938-BV12HLR66E6u</guid>
+      <pubDate>Fri, 19 Jun 2026 11:30:00 +0000</pubDate>
+      <description>如果你是任天堂的老玩家，或者你是網路傳説的愛好者，那你一定不會對這個傳説陌生——溺死的本。
+2010年9月，一系列圍繞著這個都市傳説的帖子和影片發佈後，使得冒險風格的塞爾達傳説多了些陰鬱詭異的色彩。
+大範自己也覺得這個傳説非常讓人起鷄皮疙瘩啊...所以，我哪怕自己一邊剪輯一邊害怕，也要把這個經典傳説做出來，讓沒聽説過的朋友嚇一跳！
+*内容改編自Jadusable作者于2010年發佈的虛構都市傳説。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV12HLR66E6u.mp3" length="5384668" type="audio/mpeg"/>
+      <itunes:duration>00:11:13</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV12HLR66E6u.jpg"/>
     </item>
   </channel>
 </rss>
