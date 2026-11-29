@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 07:49:50 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 07:50:25 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -685,6 +685,16 @@ p.s. 只是个ARG，别抬杠啦！
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1jZspzuEGa.mp3" length="49854689" type="audio/mpeg"/>
       <itunes:duration>01:43:52</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1jZspzuEGa.jpg"/>
+    </item>
+    <item>
+      <title>【蛾童】我20年前出警遇到了个极古怪的男孩......</title>
+      <link>https://www.bilibili.com/video/BV1gPsHz4E1r</link>
+      <guid isPermaLink="false">bili_13577938-BV1gPsHz4E1r</guid>
+      <pubDate>Sat, 25 Oct 2025 09:30:00 +0000</pubDate>
+      <description>如果你们也遇见同飞蛾一起出现的男孩，你们也需要小心。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1gPsHz4E1r.mp3" length="8196697" type="audio/mpeg"/>
+      <itunes:duration>00:17:05</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1gPsHz4E1r.jpg"/>
     </item>
   </channel>
 </rss>
