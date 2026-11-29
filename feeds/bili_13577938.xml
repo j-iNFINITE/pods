@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 10:34:35 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 10:39:33 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1407,6 +1407,17 @@ BV1is4y1y7Tz</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1Gx4y147FZ.mp3" length="3328100" type="audio/mpeg"/>
       <itunes:duration>00:06:56</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1Gx4y147FZ.jpg"/>
+    </item>
+    <item>
+      <title>【女宿怪物】我和我的舍友都见到了监控拍不下来的东西！那绝对不是人！</title>
+      <link>https://www.bilibili.com/video/BV13b421J7ZH</link>
+      <guid isPermaLink="false">bili_13577938-BV13b421J7ZH</guid>
+      <pubDate>Sat, 10 Aug 2024 04:30:00 +0000</pubDate>
+      <description>这次口袋故事给大家分享一些学校相关的恐怖事件，这不正好大家现在应该不在学校，估计没有那种身临其境的感觉，放心听故事！
+这位范友还分享了很多经历，我们口袋故事和异闻录一点点讲！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV13b421J7ZH.mp3" length="3230932" type="audio/mpeg"/>
+      <itunes:duration>00:06:44</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV13b421J7ZH.jpg"/>
     </item>
   </channel>
 </rss>
