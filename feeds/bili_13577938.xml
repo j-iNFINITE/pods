@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 08:39:47 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 08:40:52 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -911,6 +911,18 @@ BV1jqKbzGEGp</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1gGJ4zZECv.mp3" length="15155934" type="audio/mpeg"/>
       <itunes:duration>00:31:34</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1gGJ4zZECv.jpg"/>
+    </item>
+    <item>
+      <title>诡异病毒警告！切忌外出加入行为怪异人群丨《左旋》原创怪谈</title>
+      <link>https://www.bilibili.com/video/BV1SGE8zhE78</link>
+      <guid isPermaLink="false">bili_13577938-BV1SGE8zhE78</guid>
+      <pubDate>Sat, 17 May 2025 13:00:00 +0000</pubDate>
+      <description>祂降临了，带来了一场摧毁文明的怪异瘟疫...今晚的酒馆怪谈特调，是来自范友Chester的原创短篇《左旋》！
+改编&amp;amp;制作：@一百六十斤的老会长  
+配音：@大范的游戏档案</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1SGE8zhE78.mp3" length="10143551" type="audio/mpeg"/>
+      <itunes:duration>00:21:08</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1SGE8zhE78.jpg"/>
     </item>
   </channel>
 </rss>
