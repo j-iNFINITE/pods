@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 01:20:31 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 01:23:50 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -3952,6 +3952,16 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1av411V7ew.mp3" length="14225967" type="audio/mpeg"/>
       <itunes:duration>00:29:38</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1av411V7ew.jpg"/>
+    </item>
+    <item>
+      <title>一群初中生捕获UFO，居然还拿回家进行解剖虐待？详解1972年日本UFO介良事件</title>
+      <link>https://www.bilibili.com/video/BV1eQ4y1R789</link>
+      <guid isPermaLink="false">28346875-BV1eQ4y1R789</guid>
+      <pubDate>Fri, 28 May 2021 10:08:00 +0000</pubDate>
+      <description>先赞后看，养成习惯</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1eQ4y1R789.mp3" length="5913595" type="audio/mpeg"/>
+      <itunes:duration>00:12:19</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1eQ4y1R789.jpg"/>
     </item>
   </channel>
 </rss>
