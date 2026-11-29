@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 11:02:07 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 11:05:33 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1529,6 +1529,17 @@ BV1is4y1y7Tz</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV17y41187pP.mp3" length="22954844" type="audio/mpeg"/>
       <itunes:duration>00:47:49</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV17y41187pP.jpg"/>
+    </item>
+    <item>
+      <title>【日式怪谈】流传数百年的精怪邪闻！源自江户的诡异传说</title>
+      <link>https://www.bilibili.com/video/BV12J4m137ea</link>
+      <guid isPermaLink="false">bili_13577938-BV12J4m137ea</guid>
+      <pubDate>Thu, 30 May 2024 10:30:00 +0000</pubDate>
+      <description>本次带来的是著名日本怪谈【本所七大不可思议】的其中四个，非常高兴邀请了@大小关物语  来到怪谈酒馆和我一起讲故事！
+特别感谢@一只大关子  @小关鱼  的出镜讲解和@德德Leon  的摄制！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV12J4m137ea.mp3" length="9109945" type="audio/mpeg"/>
+      <itunes:duration>00:18:59</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV12J4m137ea.jpg"/>
     </item>
   </channel>
 </rss>
