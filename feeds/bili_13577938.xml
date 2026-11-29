@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 10:33:41 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 10:34:35 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1397,6 +1397,16 @@ BV1is4y1y7Tz</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1bi421a7Lk.mp3" length="82109443" type="audio/mpeg"/>
       <itunes:duration>02:51:04</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1bi421a7Lk.jpg"/>
+    </item>
+    <item>
+      <title>【突发事件】不对劲！讲了这么多故事，我真的收到了“灵异投稿”！</title>
+      <link>https://www.bilibili.com/video/BV1Gx4y147FZ</link>
+      <guid isPermaLink="false">bili_13577938-BV1Gx4y147FZ</guid>
+      <pubDate>Thu, 15 Aug 2024 10:30:00 +0000</pubDate>
+      <description>吓我一跳。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1Gx4y147FZ.mp3" length="3328100" type="audio/mpeg"/>
+      <itunes:duration>00:06:56</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1Gx4y147FZ.jpg"/>
     </item>
   </channel>
 </rss>
