@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 08:59:46 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 09:03:08 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1010,6 +1010,25 @@ BV1S1421d7vd</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1gbZpYvEbr.mp3" length="15454774" type="audio/mpeg"/>
       <itunes:duration>00:32:12</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1gbZpYvEbr.jpg"/>
+    </item>
+    <item>
+      <title>潜水怪谈！绝对不要进入西弗吉尼亚的那片怪异湖泊丨《深潜惊遇》Reddit都市传说</title>
+      <link>https://www.bilibili.com/video/BV1H1QBY7EcE</link>
+      <guid isPermaLink="false">bili_13577938-BV1H1QBY7EcE</guid>
+      <pubDate>Thu, 20 Mar 2025 10:30:00 +0000</pubDate>
+      <description>Saturdead汤姆斯科格档案系列改编系列！神秘公司短柄斧再次出现，2013年格林布莱尔谷事件再次提及。本期开始慢慢揭开当年西弗吉尼亚州的一系列怪异事件。
+往期线索回顾：
+
+BV1tT421k7xN
+
+BV1DmC9YQEuV
+
+BV1LK421Y7gp
+
+BV1PA4m137Lq</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1H1QBY7EcE.mp3" length="8025334" type="audio/mpeg"/>
+      <itunes:duration>00:16:43</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1H1QBY7EcE.jpg"/>
     </item>
   </channel>
 </rss>
