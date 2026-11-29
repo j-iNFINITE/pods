@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 06:51:56 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 06:52:30 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -461,6 +461,17 @@ p.s. 只是个ARG，别抬杠啦！
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1hwfsBNEWW.mp3" length="25339711" type="audio/mpeg"/>
       <itunes:duration>00:52:47</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1hwfsBNEWW.jpg"/>
+    </item>
+    <item>
+      <title>【环球怪谈】家主诡异枪杀、日军霸占虐俘、夜半房门异变...这可能是槟城最多惊悚历史的鬼屋！</title>
+      <link>https://www.bilibili.com/video/BV1VUZVBgEmt</link>
+      <guid isPermaLink="false">bili_13577938-BV1VUZVBgEmt</guid>
+      <pubDate>Sun, 22 Feb 2026 04:30:00 +0000</pubDate>
+      <description>PENANG特辑！槟城真的太多太多鬼故事了，要我説，其实讲一个真的很不够吧？
+所以，如果马来西亚的朋友还有其他都市传説，欢迎投稿告诉我哦！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1VUZVBgEmt.mp3" length="480534" type="audio/mpeg"/>
+      <itunes:duration>00:01:00</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1VUZVBgEmt.jpg"/>
     </item>
   </channel>
 </rss>
