@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 11:33:46 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 11:35:42 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1674,6 +1674,16 @@ Myuu | Haunted House https://www.youtube.com/watch?v=ddUymkZ5a80
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1S1421d7vd.mp3" length="17903806" type="audio/mpeg"/>
       <itunes:duration>00:37:18</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1S1421d7vd.jpg"/>
+    </item>
+    <item>
+      <title>【沼泽怪物】如果你在瑞典北极林地听到这种呼救，请立即逃离！</title>
+      <link>https://www.bilibili.com/video/BV1LK421Y7gp</link>
+      <guid isPermaLink="false">bili_13577938-BV1LK421Y7gp</guid>
+      <pubDate>Thu, 04 Apr 2024 10:30:00 +0000</pubDate>
+      <description>Saturdead的《汤姆斯科格档案》系列改编作品。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1LK421Y7gp.mp3" length="12234810" type="audio/mpeg"/>
+      <itunes:duration>00:25:29</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1LK421Y7gp.jpg"/>
     </item>
   </channel>
 </rss>
