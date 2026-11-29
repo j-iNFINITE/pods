@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 02:26:06 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 02:26:53 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4229,6 +4229,16 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1Fo4y1f7u1.mp3" length="7222434" type="audio/mpeg"/>
       <itunes:duration>00:15:03</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1Fo4y1f7u1.jpg"/>
+    </item>
+    <item>
+      <title>【道听途说37】我在上网的时候遇到了一个奇怪的“人”！他没有脸，全是头发！</title>
+      <link>https://www.bilibili.com/video/BV1m5411H7hZ</link>
+      <guid isPermaLink="false">28346875-BV1m5411H7hZ</guid>
+      <pubDate>Fri, 25 Dec 2020 01:00:18 +0000</pubDate>
+      <description>圣诞快乐！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1m5411H7hZ.mp3" length="26581886" type="audio/mpeg"/>
+      <itunes:duration>00:55:23</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1m5411H7hZ.jpg"/>
     </item>
   </channel>
 </rss>
