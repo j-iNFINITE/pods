@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 14:49:58 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 14:52:42 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2582,6 +2582,17 @@ ps：由于投稿人具体信息不便透露，大范统一不透露ID，星叔�
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1WG4y1Z7ad.mp3" length="20654806" type="audio/mpeg"/>
       <itunes:duration>00:43:02</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1WG4y1Z7ad.jpg"/>
+    </item>
+    <item>
+      <title>【诡话接力】“胆小区”联动来了！真实诡异经历故事6连击</title>
+      <link>https://www.bilibili.com/video/BV1884y1v7cs</link>
+      <guid isPermaLink="false">bili_13577938-BV1884y1v7cs</guid>
+      <pubDate>Thu, 17 Nov 2022 10:30:00 +0000</pubDate>
+      <description>异闻录狠狠归来！为什么说狠，因为邀请到了狠人狸狸一起和我讲故事！你们说狠不狠？
+晚安，好梦各位。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1884y1v7cs.mp3" length="13572906" type="audio/mpeg"/>
+      <itunes:duration>00:28:17</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1884y1v7cs.jpg"/>
     </item>
   </channel>
 </rss>
