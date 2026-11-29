@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 04:36:43 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 04:39:49 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4740,6 +4740,16 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV17J411i7HP.mp3" length="14480713" type="audio/mpeg"/>
       <itunes:duration>00:30:10</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV17J411i7HP.jpg"/>
+    </item>
+    <item>
+      <title>【道听途说】劝你不要随手点开！胆小勿入，来自于B站粉丝投稿的遇鬼事件</title>
+      <link>https://www.bilibili.com/video/BV1MJ411d7Qq</link>
+      <guid isPermaLink="false">28346875-BV1MJ411d7Qq</guid>
+      <pubDate>Fri, 22 Nov 2019 15:16:43 +0000</pubDate>
+      <description>求硬币求收藏求转发，先赞后看，养成习惯</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1MJ411d7Qq.mp3" length="19265301" type="audio/mpeg"/>
+      <itunes:duration>00:40:08</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1MJ411d7Qq.jpg"/>
     </item>
   </channel>
 </rss>
