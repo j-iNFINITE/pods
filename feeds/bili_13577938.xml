@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 08:38:16 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 08:38:55 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -886,6 +886,18 @@ BV1jqKbzGEGp</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1g67bz8ERo.mp3" length="40280297" type="audio/mpeg"/>
       <itunes:duration>01:23:55</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1g67bz8ERo.jpg"/>
+    </item>
+    <item>
+      <title>切勿深入橡树谷穀物农场之下深井！汤姆斯科格惊悚系列丨《农场之下》Reddit怪谈传説</title>
+      <link>https://www.bilibili.com/video/BV1qg7uzEE9p</link>
+      <guid isPermaLink="false">bili_13577938-BV1qg7uzEE9p</guid>
+      <pubDate>Sun, 01 Jun 2025 13:00:00 +0000</pubDate>
+      <description>万物皆有损耗，只是你没有发现罢了...TOMSKOG系列第II季继续，我们继续深挖2013年格林布莱尔谷事件周围地区发生的一系列关联怪事。
+原作&amp;amp;授权：@Saturdead 
+改编&amp;amp;制作：﻿@大范的游戏档案  ﻿ ﻿@一百六十斤的老会长  ﻿</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1qg7uzEE9p.mp3" length="10884183" type="audio/mpeg"/>
+      <itunes:duration>00:22:40</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1qg7uzEE9p.jpg"/>
     </item>
   </channel>
 </rss>
