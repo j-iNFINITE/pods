@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 09:03:08 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 09:03:36 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1029,6 +1029,22 @@ BV1PA4m137Lq</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1H1QBY7EcE.mp3" length="8025334" type="audio/mpeg"/>
       <itunes:duration>00:16:43</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1H1QBY7EcE.jpg"/>
+    </item>
+    <item>
+      <title>我的心理医生给了我一本日记，我的身体好像开始不对劲了...丨《埃米特·拉斯克的日记》Reddit都市传说</title>
+      <link>https://www.bilibili.com/video/BV1rVQHYNEC9</link>
+      <guid isPermaLink="false">bili_13577938-BV1rVQHYNEC9</guid>
+      <pubDate>Thu, 13 Mar 2025 10:30:00 +0000</pubDate>
+      <description>2024的汤姆斯科格档案在各位范友的催促下终于归来！这次我们不仅开啓了新的怪异故事，还再次请到了原作者Saturdead的留言！
+和这期相关的往期怪谈指路：
+BV1DmC9YQEuV
+
+BV1KiiXYdEGd
+
+BV1PA4m137Lq</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1rVQHYNEC9.mp3" length="7431421" type="audio/mpeg"/>
+      <itunes:duration>00:15:29</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1rVQHYNEC9.jpg"/>
     </item>
   </channel>
 </rss>
