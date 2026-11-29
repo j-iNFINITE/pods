@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 15:24:12 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 15:27:30 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2725,6 +2725,16 @@ ps：由于投稿人具体信息不便透露，大范统一不透露ID，星叔�
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1nv4y1g7iJ.mp3" length="14582486" type="audio/mpeg"/>
       <itunes:duration>00:30:23</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1nv4y1g7iJ.jpg"/>
+    </item>
+    <item>
+      <title>你爷爷关注的UP更新了！不然你们以为我上哪去了都</title>
+      <link>https://www.bilibili.com/video/BV1gZ4y187g1</link>
+      <guid isPermaLink="false">bili_13577938-BV1gZ4y187g1</guid>
+      <pubDate>Sun, 15 May 2022 09:45:04 +0000</pubDate>
+      <description>封校，三个主要录制地方都莫得，我也很想你们，再等等吧～</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1gZ4y187g1.mp3" length="3407512" type="audio/mpeg"/>
+      <itunes:duration>00:07:06</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1gZ4y187g1.jpg"/>
     </item>
   </channel>
 </rss>
