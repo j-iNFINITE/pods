@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 13:25:47 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 13:32:08 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2171,6 +2171,16 @@ Ryan Amon | Lullaby for Mergo
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1dz4y1W7rZ.mp3" length="6260292" type="audio/mpeg"/>
       <itunes:duration>00:13:02</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1dz4y1W7rZ.jpg"/>
+    </item>
+    <item>
+      <title>【虚境奇谭】怪鱼、海港寒灾、界外邪物？最纯正克苏鲁诡谈！</title>
+      <link>https://www.bilibili.com/video/BV1kV411L7PS</link>
+      <guid isPermaLink="false">bili_13577938-BV1kV411L7PS</guid>
+      <pubDate>Thu, 27 Jul 2023 10:30:00 +0000</pubDate>
+      <description>这次的故事改编自C.A.史密斯的《白色蠕虫的降临》故事，如果大家喜欢听克苏鲁故事，可以留言告诉我噢！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1kV411L7PS.mp3" length="7861703" type="audio/mpeg"/>
+      <itunes:duration>00:16:23</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1kV411L7PS.jpg"/>
     </item>
   </channel>
 </rss>
