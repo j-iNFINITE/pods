@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 12:58:49 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 13:02:09 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2055,6 +2055,17 @@ Ryan Amon | Lullaby for Mergo
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV11k4y1w7c3.mp3" length="10092986" type="audio/mpeg"/>
       <itunes:duration>00:21:02</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV11k4y1w7c3.jpg"/>
+    </item>
+    <item>
+      <title>【诡画连篇】那个来自空桌的深夜电话又来了，我该接吗...</title>
+      <link>https://www.bilibili.com/video/BV16h4y1Y7cA</link>
+      <guid isPermaLink="false">bili_13577938-BV16h4y1Y7cA</guid>
+      <pubDate>Sat, 16 Sep 2023 10:30:00 +0000</pubDate>
+      <description>【诡画连篇】的第二期，我们转战欧美怪谈。故事的最后，你看懂了吗？
+这次，联手了@诡忌剧场  共同制作本期动画，并且感谢@红薯小熊充电站  的协助！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV16h4y1Y7cA.mp3" length="3299051" type="audio/mpeg"/>
+      <itunes:duration>00:06:52</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV16h4y1Y7cA.jpg"/>
     </item>
   </channel>
 </rss>
