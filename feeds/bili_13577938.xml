@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 13:18:51 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 13:22:27 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2143,6 +2143,23 @@ Ryan Amon | Lullaby for Mergo
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV198411d7hg.mp3" length="24939523" type="audio/mpeg"/>
       <itunes:duration>00:51:57</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV198411d7hg.jpg"/>
+    </item>
+    <item>
+      <title>【汗毛直立】直到第二天，我才意识到昨晚窗外挂着个人?!</title>
+      <link>https://www.bilibili.com/video/BV1w94y1C72b</link>
+      <guid isPermaLink="false">bili_13577938-BV1w94y1C72b</guid>
+      <pubDate>Sat, 05 Aug 2023 10:30:00 +0000</pubDate>
+      <description>本期主题：家中的“不速之客”！
+和@红薯小熊充电站  一起继续给大家讲故事了，台风天就好好呆在家里听故事吧！
+0：00 开头
+0：45 楼道的弹珠声
+8：27 致命梦游
+14：05 窗外的人
+17：51 台风后的夜路
+22：33 结尾</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1w94y1C72b.mp3" length="11215198" type="audio/mpeg"/>
+      <itunes:duration>00:23:22</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1w94y1C72b.jpg"/>
     </item>
   </channel>
 </rss>
