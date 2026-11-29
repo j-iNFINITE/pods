@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 10:52:29 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 10:56:08 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1493,6 +1493,21 @@ BV1is4y1y7Tz</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV14E421N7a4.mp3" length="36877900" type="audio/mpeg"/>
       <itunes:duration>01:16:50</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV14E421N7a4.jpg"/>
+    </item>
+    <item>
+      <title>【古老深穴】朋友农场里藏著使人疯狂的洞穴！源自古老幽暗的恐惧</title>
+      <link>https://www.bilibili.com/video/BV1ZS411A7fP</link>
+      <guid isPermaLink="false">bili_13577938-BV1ZS411A7fP</guid>
+      <pubDate>Thu, 27 Jun 2024 10:30:00 +0000</pubDate>
+      <description>本次改編的故事來自于CIA Herpes的《In the caverns under Frost Hollow, I found the madness of the ancient gods》 https://www.reddit.com/r/nosleep/comments/1cxbcwu/in_the_caverns_under_frost_hollow_i_found_the/
+
+这次录制遇到了重重问题：从麦克风装置到麦克风损坏，来来回回录了三次，但是收音依然不满意，在这里给大家道个歉！下期不会了！！
+
+0：00 正篇
+24：53 《诡丽幻谭》开箱分享</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1ZS411A7fP.mp3" length="14324196" type="audio/mpeg"/>
+      <itunes:duration>00:29:50</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1ZS411A7fP.jpg"/>
     </item>
   </channel>
 </rss>
