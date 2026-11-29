@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 09:50:19 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 09:51:47 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1203,6 +1203,17 @@ https://www.reddit.com/r/nosleep/comments/10a5ij3/warnings_to_the_wannabe_crypti
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1E1BQYmEqN.mp3" length="89687878" type="audio/mpeg"/>
       <itunes:duration>03:06:51</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1E1BQYmEqN.jpg"/>
+    </item>
+    <item>
+      <title>【星之眷族】来自深暗宇宙的惊悚！克苏鲁神话里的华人英雄？</title>
+      <link>https://www.bilibili.com/video/BV1PFByYKEhs</link>
+      <guid isPermaLink="false">bili_13577938-BV1PFByYKEhs</guid>
+      <pubDate>Sat, 23 Nov 2024 12:30:00 +0000</pubDate>
+      <description>改编自《狂想天外》中的德雷斯篇目《星之眷族的巢穴》，克系神话里的宇宙恐怖主义名篇！
+同时特别感谢本期赞助限量亲签版《刘慈欣文集》。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1PFByYKEhs.mp3" length="18009968" type="audio/mpeg"/>
+      <itunes:duration>00:37:31</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1PFByYKEhs.jpg"/>
     </item>
   </channel>
 </rss>
