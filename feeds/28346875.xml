@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 02:57:49 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 02:58:58 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4350,6 +4350,16 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1Ly4y1y7Wn.mp3" length="11336197" type="audio/mpeg"/>
       <itunes:duration>00:23:37</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1Ly4y1y7Wn.jpg"/>
+    </item>
+    <item>
+      <title>【道听途说29】我前男友背着我去新加坡养小鬼？！我都把这一切说出来了，你信吗？</title>
+      <link>https://www.bilibili.com/video/BV1J54y1v7yq</link>
+      <guid isPermaLink="false">28346875-BV1J54y1v7yq</guid>
+      <pubDate>Fri, 04 Sep 2020 01:00:58 +0000</pubDate>
+      <description>先赞后看，养成习惯</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1J54y1v7yq.mp3" length="25148704" type="audio/mpeg"/>
+      <itunes:duration>00:52:24</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1J54y1v7yq.jpg"/>
     </item>
   </channel>
 </rss>
