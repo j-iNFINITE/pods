@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 05:51:49 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 05:55:00 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -188,6 +188,17 @@ BV1fYNu6uEFH</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1zgpJ62Eeb.mp3" length="7036860" type="audio/mpeg"/>
       <itunes:duration>00:14:40</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1zgpJ62Eeb.jpg"/>
+    </item>
+    <item>
+      <title>突然动起来的麦当劳叔叔？CreepyPasta上麦当劳的小丑回魂事件丨OldMcdonalds丨都市传说丨伪人</title>
+      <link>https://www.bilibili.com/video/BV18Laq6zEmk</link>
+      <guid isPermaLink="false">bili_13577938-BV18Laq6zEmk</guid>
+      <pubDate>Mon, 28 Sep 2026 13:00:00 +0000</pubDate>
+      <description>既然上次大家說想看麥當勞，麥當勞來了！
+制作@暗金教徒Kevin</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV18Laq6zEmk.mp3" length="520676" type="audio/mpeg"/>
+      <itunes:duration>00:01:05</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV18Laq6zEmk.jpg"/>
     </item>
   </channel>
 </rss>
