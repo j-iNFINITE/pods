@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 11:57:42 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 12:01:02 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1796,6 +1796,16 @@ Myuu | Haunted House https://www.youtube.com/watch?v=ddUymkZ5a80
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1PA4m137Lq.mp3" length="9572835" type="audio/mpeg"/>
       <itunes:duration>00:19:57</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1PA4m137Lq.jpg"/>
+    </item>
+    <item>
+      <title>怪谈酒馆给大家拜个年！龙年更新计划公开，欢迎新老朋友</title>
+      <link>https://www.bilibili.com/video/BV1fB421B7XV</link>
+      <guid isPermaLink="false">bili_13577938-BV1fB421B7XV</guid>
+      <pubDate>Sat, 10 Feb 2024 10:30:00 +0000</pubDate>
+      <description>新年好啊！给大家拜个年，顺便分享一下自己的龙年更新计划咯！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1fB421B7XV.mp3" length="4253677" type="audio/mpeg"/>
+      <itunes:duration>00:08:52</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1fB421B7XV.jpg"/>
     </item>
   </channel>
 </rss>
