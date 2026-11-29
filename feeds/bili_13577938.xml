@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 05:40:35 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 05:43:52 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -110,6 +110,20 @@ https://youtu.be/90BJbpNM-FU?si=MeMJ2-13Rd0VJh-5</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1rVxk69E4q.mp3" length="6433536" type="audio/mpeg"/>
       <itunes:duration>00:13:24</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1rVxk69E4q.jpg"/>
+    </item>
+    <item>
+      <title>【怪谈合集】游戏预言断头案？黑化版的游戏角色，你听过几个？丨真女神转生丨索尼克EXE丨马力欧MX丨MR.L丨井之头公园事件</title>
+      <link>https://www.bilibili.com/video/BV12zHV6zE5Q</link>
+      <guid isPermaLink="false">bili_13577938-BV12zHV6zE5Q</guid>
+      <pubDate>Sun, 25 Oct 2026 14:00:00 +0000</pubDate>
+      <description>歡迎來到我們的電玩怪談檔案館合集II，在這個影片裏，我們熟悉的游戲可能會讓你看到它們怪異的另一面。
+00:00 真女神轉生怪談
+11:45 馬力歐MX
+17:23 路易吉Mr.L
+21:24 索尼克.EXE</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV12zHV6zE5Q.mp3" length="17296922" type="audio/mpeg"/>
+      <itunes:duration>00:36:02</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV12zHV6zE5Q.jpg"/>
     </item>
   </channel>
 </rss>
