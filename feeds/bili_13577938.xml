@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 05:37:43 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 05:40:35 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -98,6 +98,18 @@ https://youtu.be/90BJbpNM-FU?si=MeMJ2-13Rd0VJh-5</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1yD4z6RE3e.mp3" length="10916775" type="audio/mpeg"/>
       <itunes:duration>00:22:45</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1yD4z6RE3e.jpg"/>
+    </item>
+    <item>
+      <title>女儿当众肢体逐步消失！2014年一段让人掉SAN的家庭监控录像丨ThisHouseHasPeopleinIt丨伪纪录片丨ABsurveillance</title>
+      <link>https://www.bilibili.com/video/BV1rVxk69E4q</link>
+      <guid isPermaLink="false">bili_13577938-BV1rVxk69E4q</guid>
+      <pubDate>Sat, 31 Oct 2026 11:00:00 +0000</pubDate>
+      <description>歡迎來到我們的全新驚悚系列【放映室】。
+在這裏，我們會一起打開那些讓人毛骨悚然的怪異紀實錄像，尋找背後的細節和秘密。
+本期製作：@暗金教徒Kevin</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1rVxk69E4q.mp3" length="6433536" type="audio/mpeg"/>
+      <itunes:duration>00:13:24</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1rVxk69E4q.jpg"/>
     </item>
   </channel>
 </rss>
