@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 06:37:38 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 06:38:42 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -406,6 +406,19 @@ p.s. 只是个ARG，别抬杠啦！
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1UL7y6QEym.mp3" length="7455237" type="audio/mpeg"/>
       <itunes:duration>00:15:32</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1UL7y6QEym.jpg"/>
+    </item>
+    <item>
+      <title>牙线丨这是一桩1978美国内华达的怪异裹尸疑案</title>
+      <link>https://www.bilibili.com/video/BV1ADDZBwE9b</link>
+      <guid isPermaLink="false">bili_13577938-BV1ADDZBwE9b</guid>
+      <pubDate>Fri, 10 Apr 2026 11:30:00 +0000</pubDate>
+      <description>1978年美国内华达卡森，一通深夜的报警电话，牵扯出了一起极度怪异且阴暗的死亡事件，部分真相在不断深挖中浮出水面，但是调查深入却让警探们落入更黑暗的深渊——被牙线捆死的少女、密室密码、高度不正常的尸体内脏...
+策划&amp;amp;配音：@大范的怪谈酒馆  
+制作：@叫我-华生-  
+改编自Nickbotic悬疑小说作品。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1ADDZBwE9b.mp3" length="9471473" type="audio/mpeg"/>
+      <itunes:duration>00:19:44</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1ADDZBwE9b.jpg"/>
     </item>
   </channel>
 </rss>
