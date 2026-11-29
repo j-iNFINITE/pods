@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 03:32:52 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 03:33:52 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4470,6 +4470,16 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1gT4y1E7zs.mp3" length="24033797" type="audio/mpeg"/>
       <itunes:duration>00:50:04</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1gT4y1E7zs.jpg"/>
+    </item>
+    <item>
+      <title>【都市传说】四个畸形怪物和一个女子共处一室，一个来自推特的病态都市怪谈②</title>
+      <link>https://www.bilibili.com/video/BV11t4y1977i</link>
+      <guid isPermaLink="false">28346875-BV11t4y1977i</guid>
+      <pubDate>Fri, 26 Jun 2020 01:00:16 +0000</pubDate>
+      <description>先赞后看，养成习惯（视频中的英语都是常用口语，我就不必翻译了。）</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV11t4y1977i.mp3" length="19617223" type="audio/mpeg"/>
+      <itunes:duration>00:40:52</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV11t4y1977i.jpg"/>
     </item>
   </channel>
 </rss>
