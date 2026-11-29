@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 05:43:52 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 05:47:12 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -124,6 +124,17 @@ https://youtu.be/90BJbpNM-FU?si=MeMJ2-13Rd0VJh-5</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV12zHV6zE5Q.mp3" length="17296922" type="audio/mpeg"/>
       <itunes:duration>00:36:02</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV12zHV6zE5Q.jpg"/>
+    </item>
+    <item>
+      <title>一款古早文字游戏，藏了四十年的抛尸机密丨PALE LUNA白月亮丨SPEED FREAK KILLER丨速度狂杀手</title>
+      <link>https://www.bilibili.com/video/BV1qTn262E5n</link>
+      <guid isPermaLink="false">bili_13577938-BV1qTn262E5n</guid>
+      <pubDate>Thu, 22 Oct 2026 11:00:00 +0000</pubDate>
+      <description>會員影片更新，或許也是【游戲怪談】的倒數第二支影片。
+在這個系列結束前，給各位帶來一個不一樣的、冷門的驚悚游戲傳説——因爲它似乎藏著現實世界裏一系列駭人聽聞的凶殺案！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1qTn262E5n.mp3" length="480552" type="audio/mpeg"/>
+      <itunes:duration>00:01:00</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1qTn262E5n.jpg"/>
     </item>
   </channel>
 </rss>
