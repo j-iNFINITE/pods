@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 07:58:43 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 08:02:24 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -728,6 +728,19 @@ p.s. 只是个ARG，别抬杠啦！
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1G1pazHEc5.mp3" length="12900410" type="audio/mpeg"/>
       <itunes:duration>00:26:53</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1G1pazHEc5.jpg"/>
+    </item>
+    <item>
+      <title>最早的“克味怪谈”！后世洛式小説的宗师蓝本丨《魔猪》幽灵猎人卡纳奇系列怪谈EP.2</title>
+      <link>https://www.bilibili.com/video/BV19spvzaEyn</link>
+      <guid isPermaLink="false">bili_13577938-BV19spvzaEyn</guid>
+      <pubDate>Thu, 18 Sep 2025 10:30:00 +0000</pubDate>
+      <description>惊悚外域古神题材的真正最早先驱！这期我们的《魔猪》继续，幽灵猎人卡纳奇将直面来自人类世界之外的古怪存在，将以肉体凡胎“枪决”古神？！
+原著：【英】威廉·霍普·霍奇森
+配音：@大范的怪谈酒馆  
+文案&amp;amp;制作：@一百六十斤的老会长</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV19spvzaEyn.mp3" length="10483979" type="audio/mpeg"/>
+      <itunes:duration>00:21:50</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV19spvzaEyn.jpg"/>
     </item>
   </channel>
 </rss>
