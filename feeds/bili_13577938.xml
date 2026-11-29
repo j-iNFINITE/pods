@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 15:14:08 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 15:17:26 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2693,6 +2693,16 @@ ps：由于投稿人具体信息不便透露，大范统一不透露ID，星叔�
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1zU4y1q7Pb.mp3" length="9258940" type="audio/mpeg"/>
       <itunes:duration>00:19:17</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1zU4y1q7Pb.jpg"/>
+    </item>
+    <item>
+      <title>范友局#3 | 我22岁了！读个评论玩玩不过分吧？</title>
+      <link>https://www.bilibili.com/video/BV1tY4y1n7xh</link>
+      <guid isPermaLink="false">bili_13577938-BV1tY4y1n7xh</guid>
+      <pubDate>Fri, 01 Jul 2022 03:30:00 +0000</pubDate>
+      <description>生日记录</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1tY4y1n7xh.mp3" length="3138764" type="audio/mpeg"/>
+      <itunes:duration>00:06:32</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1tY4y1n7xh.jpg"/>
     </item>
   </channel>
 </rss>
