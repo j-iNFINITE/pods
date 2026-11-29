@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 04:59:04 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 04:59:39 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4830,6 +4830,16 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1DJ411T7sX.mp3" length="12842731" type="audio/mpeg"/>
       <itunes:duration>00:26:45</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1DJ411T7sX.jpg"/>
+    </item>
+    <item>
+      <title>【都市传说】丛林里全是一堆巨大的蛋？！孵化的是异形？！黑湖镇上的秘密，大结局</title>
+      <link>https://www.bilibili.com/video/BV1vJ41137cc</link>
+      <guid isPermaLink="false">28346875-BV1vJ41137cc</guid>
+      <pubDate>Fri, 20 Sep 2019 10:00:17 +0000</pubDate>
+      <description>喜欢这个视频的小伙伴欢迎素质三连</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1vJ41137cc.mp3" length="9139404" type="audio/mpeg"/>
+      <itunes:duration>00:19:02</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1vJ41137cc.jpg"/>
     </item>
   </channel>
 </rss>
