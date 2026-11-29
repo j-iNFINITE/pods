@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 12:44:37 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 12:45:09 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1974,6 +1974,17 @@ Myuu | Haunted House https://www.youtube.com/watch?v=ddUymkZ5a80
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV14N411x7qX.mp3" length="5319257" type="audio/mpeg"/>
       <itunes:duration>00:11:05</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV14N411x7qX.jpg"/>
+    </item>
+    <item>
+      <title>【阴山小镇（上）】纯粹恐怖！行车森林误闯无人镇！却好像被什么东西困在了这里</title>
+      <link>https://www.bilibili.com/video/BV1u34y1g7F2</link>
+      <guid isPermaLink="false">bili_13577938-BV1u34y1g7F2</guid>
+      <pubDate>Thu, 19 Oct 2023 10:30:00 +0000</pubDate>
+      <description>本期故事改编自Reddit惊悚故事，我很喜欢！很恐怖！很刺激！很对味！
+另外，我的手机就是录了这期之后被偷的...也希望这期多点朋友来看吧！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1u34y1g7F2.mp3" length="8250823" type="audio/mpeg"/>
+      <itunes:duration>00:17:11</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1u34y1g7F2.jpg"/>
     </item>
   </channel>
 </rss>
