@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 14:45:10 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 14:45:40 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2549,6 +2549,16 @@ ps：由于投稿人具体信息不便透露，大范统一不透露ID，星叔�
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1wP411u7Jp.mp3" length="7045846" type="audio/mpeg"/>
       <itunes:duration>00:14:41</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1wP411u7Jp.jpg"/>
+    </item>
+    <item>
+      <title>【古灵精怪】我的家乡有座夜里会“唱戏”的桥？网友语音分享真实灵异经历</title>
+      <link>https://www.bilibili.com/video/BV1AY411f76X</link>
+      <guid isPermaLink="false">bili_13577938-BV1AY411f76X</guid>
+      <pubDate>Sat, 26 Nov 2022 10:30:00 +0000</pubDate>
+      <description>说双更，就双更，耶！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1AY411f76X.mp3" length="6558297" type="audio/mpeg"/>
+      <itunes:duration>00:13:40</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1AY411f76X.jpg"/>
     </item>
   </channel>
 </rss>
