@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 02:15:23 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 02:18:49 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4198,6 +4198,16 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1JA411p7t8.mp3" length="23723045" type="audio/mpeg"/>
       <itunes:duration>00:49:25</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1JA411p7t8.jpg"/>
+    </item>
+    <item>
+      <title>水库边的尸体身上奇怪的孔洞，雪山上的诡异九人遇害，以及大规模的屠牛事件，这之间究竟有何关联？</title>
+      <link>https://www.bilibili.com/video/BV1Ef4y1k7Bw</link>
+      <guid isPermaLink="false">28346875-BV1Ef4y1k7Bw</guid>
+      <pubDate>Fri, 15 Jan 2021 01:00:02 +0000</pubDate>
+      <description>先赞后看，养成习惯</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1Ef4y1k7Bw.mp3" length="7922098" type="audio/mpeg"/>
+      <itunes:duration>00:16:30</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1Ef4y1k7Bw.jpg"/>
     </item>
   </channel>
 </rss>
