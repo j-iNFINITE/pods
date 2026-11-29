@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 14:08:13 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 14:08:42 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2371,6 +2371,17 @@ Ryan Amon | Lullaby for Mergo
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1io4y1h7Jf.mp3" length="18728232" type="audio/mpeg"/>
       <itunes:duration>00:39:01</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1io4y1h7Jf.jpg"/>
+    </item>
+    <item>
+      <title>【恐怖录像】超级烧脑的恐怖事件！集体陷入了时间循环？</title>
+      <link>https://www.bilibili.com/video/BV1Qy4y1f72S</link>
+      <guid isPermaLink="false">bili_13577938-BV1Qy4y1f72S</guid>
+      <pubDate>Thu, 23 Feb 2023 10:30:00 +0000</pubDate>
+      <description>本期带来一个FANDOM上面的都市传说，谢谢【概率社】这位小伙伴的推荐。
+我个人非常喜欢这个故事，立刻把它花两天时间从文案到成品做了出来，而且我觉得这个事件越品越觉得透露出一股诡异气息。废话不多说，今晚一起来烧脑破案吧！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1Qy4y1f72S.mp3" length="6348699" type="audio/mpeg"/>
+      <itunes:duration>00:13:14</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1Qy4y1f72S.jpg"/>
     </item>
   </channel>
 </rss>
