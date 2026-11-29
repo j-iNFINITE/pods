@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 09:55:50 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 09:59:22 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1234,6 +1234,16 @@ https://www.reddit.com/r/nosleep/comments/10a5ij3/warnings_to_the_wannabe_crypti
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1x5DhYaEKZ.mp3" length="12381103" type="audio/mpeg"/>
       <itunes:duration>00:25:48</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1x5DhYaEKZ.jpg"/>
+    </item>
+    <item>
+      <title>【马来恐怖】出没美国的东南亚妖物？20世纪灵异版福尔摩斯神探！</title>
+      <link>https://www.bilibili.com/video/BV1NES4YJEau</link>
+      <guid isPermaLink="false">bili_13577938-BV1NES4YJEau</guid>
+      <pubDate>Thu, 31 Oct 2024 10:30:00 +0000</pubDate>
+      <description>时隔半年，大范和@星际靓仔  将20世纪最富盛名的惊悚杂志《诡丽幻谭》改编系列带回酒馆！在【季壹·百年惊选】听了这么多经典文学大家作品后，【季贰】将给大家带来西伯里·奎因笔下一度大热的德·格朗丹神探系列，让大家感受一下灵异版的夏洛克。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1NES4YJEau.mp3" length="19610543" type="audio/mpeg"/>
+      <itunes:duration>00:40:51</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1NES4YJEau.jpg"/>
     </item>
   </channel>
 </rss>
