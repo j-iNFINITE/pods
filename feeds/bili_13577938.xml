@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 05:47:37 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 05:51:23 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -157,6 +157,26 @@ https://buzzap.jp/news/20140830-william-utermohlen-alzheimer/
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1SKJX6mEA5.mp3" length="5968975" type="audio/mpeg"/>
       <itunes:duration>00:12:26</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1SKJX6mEA5.jpg"/>
+    </item>
+    <item>
+      <title>【超长篇】克苏鲁风掉san悬案三部曲！内脏捆线、缝合遗体、高空悬尸...我们用“真探”风将猎奇脑洞做成了影片</title>
+      <link>https://www.bilibili.com/video/BV1jBpX6qEnB</link>
+      <guid isPermaLink="false">bili_13577938-BV1jBpX6qEnB</guid>
+      <pubDate>Wed, 14 Oct 2026 10:30:00 +0000</pubDate>
+      <description>20世紀下半葉，一位叫卡特·史密斯的新人警探進入了内華達卡森市警局，與老警探曼特·瑟斯頓組成了搭檔，卻不曾想開啓了一段極度怪異魔幻的探案生涯——牙綫捆死的女性遺體、吞噬租客的房屋、高空懸挂的縫合遺體...一切怪誕案件背後，似乎不只是人在作惡，好像還隱藏著更古老、更遙遠的存在。
+* 内容靈感來源自克蘇魯神話伊塔庫亞、小説及真實懸案，致敬《真探》系列。
+改編製作：@叫我-华生-  
+
+00:00 被牙綫捆死的人
+20:01 人娃娃，過家家
+40:09 人娃娃，捉迷藏
+
+更多【真探特辑】惊悚怪案
+BV1A4j46tEjy
+BV1fYNu6uEFH</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1jBpX6qEnB.mp3" length="31482248" type="audio/mpeg"/>
+      <itunes:duration>01:05:35</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1jBpX6qEnB.jpg"/>
     </item>
   </channel>
 </rss>
