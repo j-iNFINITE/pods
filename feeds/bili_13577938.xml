@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 09:59:22 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 10:00:31 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1244,6 +1244,16 @@ https://www.reddit.com/r/nosleep/comments/10a5ij3/warnings_to_the_wannabe_crypti
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1NES4YJEau.mp3" length="19610543" type="audio/mpeg"/>
       <itunes:duration>00:40:51</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1NES4YJEau.jpg"/>
+    </item>
+    <item>
+      <title>【夜路视J】慎点！这次的猎奇经历画面感非常强烈</title>
+      <link>https://www.bilibili.com/video/BV1zhyzYcEBv</link>
+      <guid isPermaLink="false">bili_13577938-BV1zhyzYcEBv</guid>
+      <pubDate>Sat, 26 Oct 2024 10:30:00 +0000</pubDate>
+      <description>把我也有点吓到了，糟糕！！！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1zhyzYcEBv.mp3" length="200728" type="audio/mpeg"/>
+      <itunes:duration>00:00:25</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1zhyzYcEBv.jpg"/>
     </item>
   </channel>
 </rss>
