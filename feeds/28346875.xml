@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 05:10:52 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 05:14:14 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4881,6 +4881,17 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1nt411N75b.mp3" length="9550676" type="audio/mpeg"/>
       <itunes:duration>00:19:54</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1nt411N75b.jpg"/>
+    </item>
+    <item>
+      <title>【灵异故事】B站小伙伴分享的灵异故事，那些细思极恐的诡异经历。</title>
+      <link>https://www.bilibili.com/video/BV1zt411F7fb</link>
+      <guid isPermaLink="false">28346875-BV1zt411F7fb</guid>
+      <pubDate>Thu, 01 Aug 2019 19:00:43 +0000</pubDate>
+      <description>嗯......第一次做这种分享故事视频，可能各方面都做得不好，所以希望小伙伴们能见谅。
+欢迎大家多多关注我的频道，我会在每周五定期更新都市传说系列。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1zt411F7fb.mp3" length="9605429" type="audio/mpeg"/>
+      <itunes:duration>00:20:01</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1zt411F7fb.jpg"/>
     </item>
   </channel>
 </rss>
