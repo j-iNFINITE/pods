@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 09:31:06 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 09:33:35 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1125,6 +1125,17 @@ https://www.reddit.com/r/nosleep/comments/10a5ij3/warnings_to_the_wannabe_crypti
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1XXwueLErk.mp3" length="12177138" type="audio/mpeg"/>
       <itunes:duration>00:25:22</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1XXwueLErk.jpg"/>
+    </item>
+    <item>
+      <title>【故宫守则怪谈】所有紫禁城来客！切勿触犯以下禁忌...</title>
+      <link>https://www.bilibili.com/video/BV1XpcnerEZL</link>
+      <guid isPermaLink="false">bili_13577938-BV1XpcnerEZL</guid>
+      <pubDate>Sat, 11 Jan 2025 13:00:00 +0000</pubDate>
+      <description>2025，新年好！给大家带来一个全新短篇系列【吧台故事】。如果说我是总在酒馆灯光下做夜场show的老闆，那这张吧台就是给各位来客分享你们原创脑洞的地方，故此命名。
+第一期：故宫规则怪谈。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1XpcnerEZL.mp3" length="6904158" type="audio/mpeg"/>
+      <itunes:duration>00:14:23</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1XpcnerEZL.jpg"/>
     </item>
   </channel>
 </rss>
