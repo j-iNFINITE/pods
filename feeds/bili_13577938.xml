@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 06:28:17 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 06:30:31 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -337,6 +337,18 @@ p.s. 只是个ARG，别抬杠啦！
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1gbN96DEEm.mp3" length="7463806" type="audio/mpeg"/>
       <itunes:duration>00:15:33</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1gbN96DEEm.jpg"/>
+    </item>
+    <item>
+      <title>老宅门口惊现断掌！拉斯维加斯20世纪百年碎尸案丨消尸的房客丨美国悬案丨真探特辑03</title>
+      <link>https://www.bilibili.com/video/BV1fYNu6uEFH</link>
+      <guid isPermaLink="false">bili_13577938-BV1fYNu6uEFH</guid>
+      <pubDate>Sun, 12 Jul 2026 11:30:00 +0000</pubDate>
+      <description>20世纪八十年代，赌城拉斯维加斯老宅莫格屋的门前，突然出现了一个轰动警方的东西——一只断手。随着当地警方、FBI和外来警力卡特与沃特警探搭档联合侦察下，发现这只手只是这栋屋子的冰山一角，而屋子里面竟然藏满了...
+改编自亨利.霍华.德霍姆的谋杀屋事件&amp;amp;斯部分灵感来源于Nickbotic小说。
+制作：@叫我-华生-</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1fYNu6uEFH.mp3" length="1360774" type="audio/mpeg"/>
+      <itunes:duration>00:02:50</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1fYNu6uEFH.jpg"/>
     </item>
   </channel>
 </rss>
