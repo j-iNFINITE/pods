@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 06:15:13 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 06:18:27 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -293,6 +293,17 @@ BV1fYNu6uEFH</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1NyMk6QEuU.mp3" length="4955842" type="audio/mpeg"/>
       <itunes:duration>00:10:19</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1NyMk6QEuU.jpg"/>
+    </item>
+    <item>
+      <title>无任何惊悚场景，但让人脊背发凉！日本最诡谲的少妇神隐事件丨岚真由美案丨日本悬案丨真探特辑04</title>
+      <link>https://www.bilibili.com/video/BV1qfMQ6AEJB</link>
+      <guid isPermaLink="false">bili_13577938-BV1qfMQ6AEJB</guid>
+      <pubDate>Mon, 03 Aug 2026 04:00:00 +0000</pubDate>
+      <description>真探特集的特集！帶大家用伊藤潤二的畫風，打開一起30多年前的詭異失蹤事件。
+制作：@叫我-华生-</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1qfMQ6AEJB.mp3" length="880748" type="audio/mpeg"/>
+      <itunes:duration>00:01:50</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1qfMQ6AEJB.jpg"/>
     </item>
   </channel>
 </rss>
