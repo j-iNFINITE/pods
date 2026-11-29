@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 05:31:49 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 05:34:38 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -37,6 +37,25 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1QCsh66EEA.mp3" length="15992681" type="audio/mpeg"/>
       <itunes:duration>00:33:19</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1QCsh66EEA.jpg"/>
+    </item>
+    <item>
+      <title>这是一名女子消失前最后4分钟的影像...丨日本伪纪录片Q丨地下室丨光之圣所</title>
+      <link>https://www.bilibili.com/video/BV1RNsG69EwV</link>
+      <guid isPermaLink="false">bili_13577938-BV1RNsG69EwV</guid>
+      <pubDate>Sun, 15 Nov 2026 11:30:00 +0000</pubDate>
+      <description>這是兩個來自十年前的詭異錄像影片，背後似乎藏著些異象——裏世界？怪異組織？神秘儀式？
+*影片為偽紀錄片《Q》系列解説，純屬虛構，僅供娛樂。
+製作：@暗金教徒Kevin  
+
+00:00 地下室Basement
+06:43 光之聖所Sanctuary
+
+原影片指路：
+https://youtu.be/2Aiv7L34WcQ?si=UxcbA-rWD6aARSeC
+https://youtu.be/90BJbpNM-FU?si=MeMJ2-13Rd0VJh-5</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1RNsG69EwV.mp3" length="7149500" type="audio/mpeg"/>
+      <itunes:duration>00:14:54</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1RNsG69EwV.jpg"/>
     </item>
   </channel>
 </rss>
