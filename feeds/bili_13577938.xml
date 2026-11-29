@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 09:40:57 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 09:41:41 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1167,6 +1167,16 @@ https://www.reddit.com/r/nosleep/comments/10a5ij3/warnings_to_the_wannabe_crypti
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1QbkjYjE9f.mp3" length="65625132" type="audio/mpeg"/>
       <itunes:duration>02:16:43</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1QbkjYjE9f.jpg"/>
+    </item>
+    <item>
+      <title>【恐怖屋】人彘缝合！西伯里笔下最反人类的惊悚悬疑名篇</title>
+      <link>https://www.bilibili.com/video/BV1RCqDYKEfg</link>
+      <guid isPermaLink="false">bili_13577938-BV1RCqDYKEfg</guid>
+      <pubDate>Sat, 14 Dec 2024 13:00:00 +0000</pubDate>
+      <description>今晚要上演的是，一幕恐怖的真相。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1RCqDYKEfg.mp3" length="12681406" type="audio/mpeg"/>
+      <itunes:duration>00:26:25</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1RCqDYKEfg.jpg"/>
     </item>
   </channel>
 </rss>
