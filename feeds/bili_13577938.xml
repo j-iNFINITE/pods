@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 09:11:58 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 09:15:23 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1069,6 +1069,17 @@ BV1PA4m137Lq</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1jWPaeHEV2.mp3" length="9896746" type="audio/mpeg"/>
       <itunes:duration>00:20:37</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1jWPaeHEV2.jpg"/>
+    </item>
+    <item>
+      <title>【酒馆规则怪谈】在我这里，请你遵守以下所有规定...</title>
+      <link>https://www.bilibili.com/video/BV1opAAevEL1</link>
+      <guid isPermaLink="false">bili_13577938-BV1opAAevEL1</guid>
+      <pubDate>Thu, 20 Feb 2025 13:00:00 +0000</pubDate>
+      <description>欢迎各位来到我的小酒馆，今晚的吧檯边上，由@橙色四叶草dream  这位酒馆的朋友给大家带来这一篇守则怪谈。
+欢迎各位也分享你们的原创短篇怪谈，投稿邮箱：vancleefchan@foxmail.com。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1opAAevEL1.mp3" length="7797344" type="audio/mpeg"/>
+      <itunes:duration>00:16:15</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1opAAevEL1.jpg"/>
     </item>
   </channel>
 </rss>
