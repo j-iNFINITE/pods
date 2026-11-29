@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 07:05:12 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 07:11:58 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -506,6 +506,16 @@ p.s. 只是个ARG，别抬杠啦！
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1jsz9BVEca.mp3" length="95057210" type="audio/mpeg"/>
       <itunes:duration>04:24:03</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1jsz9BVEca.jpg"/>
+    </item>
+    <item>
+      <title>【饿鬼】台湾网友亲历！鬼月第一晚夜路跟踪我的竟然是个......</title>
+      <link>https://www.bilibili.com/video/BV1cT6GBBEZt</link>
+      <guid isPermaLink="false">bili_13577938-BV1cT6GBBEZt</guid>
+      <pubDate>Thu, 05 Feb 2026 11:30:00 +0000</pubDate>
+      <description>2026第一個小故事！老范我啊，最近有點累了先復活一下異聞錄。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1cT6GBBEZt.mp3" length="3615029" type="audio/mpeg"/>
+      <itunes:duration>00:07:32</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1cT6GBBEZt.jpg"/>
     </item>
   </channel>
 </rss>
