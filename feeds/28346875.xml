@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 05:00:44 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 05:03:59 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4850,6 +4850,16 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1uJ411N7FC.mp3" length="6348691" type="audio/mpeg"/>
       <itunes:duration>00:13:14</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1uJ411N7FC.jpg"/>
+    </item>
+    <item>
+      <title>【都市传说】黑湖镇上的秘密第一集，我家附近有人在监视我？！她居然没有眼睛......</title>
+      <link>https://www.bilibili.com/video/BV114411y7Se</link>
+      <guid isPermaLink="false">28346875-BV114411y7Se</guid>
+      <pubDate>Fri, 06 Sep 2019 04:00:59 +0000</pubDate>
+      <description>喜欢的朋友麻烦点一下一键三连，谢谢支持</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV114411y7Se.mp3" length="5436286" type="audio/mpeg"/>
+      <itunes:duration>00:11:19</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV114411y7Se.jpg"/>
     </item>
   </channel>
 </rss>
