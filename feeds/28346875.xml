@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 02:40:49 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 02:44:15 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4300,6 +4300,16 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1aK411A7of.mp3" length="20662121" type="audio/mpeg"/>
       <itunes:duration>00:43:03</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1aK411A7of.jpg"/>
+    </item>
+    <item>
+      <title>Soul APP上居然存在时间穿越者？长达两年精准预测未来重大事件！</title>
+      <link>https://www.bilibili.com/video/BV18z4y1o7Gh</link>
+      <guid isPermaLink="false">28346875-BV18z4y1o7Gh</guid>
+      <pubDate>Fri, 23 Oct 2020 01:00:19 +0000</pubDate>
+      <description>先赞后看，养成习惯</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV18z4y1o7Gh.mp3" length="6853167" type="audio/mpeg"/>
+      <itunes:duration>00:14:17</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV18z4y1o7Gh.jpg"/>
     </item>
   </channel>
 </rss>
