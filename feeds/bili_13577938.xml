@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 06:00:05 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 06:00:34 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -223,6 +223,16 @@ BV1fYNu6uEFH</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1CdeT6mEMZ.mp3" length="12221644" type="audio/mpeg"/>
       <itunes:duration>00:25:28</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1CdeT6mEMZ.jpg"/>
+    </item>
+    <item>
+      <title>困着孩童魂体的卡带！玛利欧兄弟最阴暗的都市怪谈丨电玩怪谈丨玛利欧MX丨路易吉Mr.L</title>
+      <link>https://www.bilibili.com/video/BV1zqbN6WEuc</link>
+      <guid isPermaLink="false">bili_13577938-BV1zqbN6WEuc</guid>
+      <pubDate>Mon, 07 Sep 2026 11:35:56 +0000</pubDate>
+      <description>這次的游戲怪談非常獨特，比起講故事，更像講設定——所以我把這次影片稱爲【游戲博物館】！如果你們喜歡這樣的帶點同人設定科普類型的影片，記得留言告訴我！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1zqbN6WEuc.mp3" length="4632550" type="audio/mpeg"/>
+      <itunes:duration>00:09:39</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1zqbN6WEuc.jpg"/>
     </item>
   </channel>
 </rss>
