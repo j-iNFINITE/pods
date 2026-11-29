@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 06:11:56 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 06:15:13 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -283,6 +283,16 @@ BV1fYNu6uEFH</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1xc8y6LEKr.mp3" length="10858888" type="audio/mpeg"/>
       <itunes:duration>00:22:37</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1xc8y6LEKr.jpg"/>
+    </item>
+    <item>
+      <title>从突然出现、影视化到被网红偷走！香港最钉子户的灵异物件传说始末丨铜锣湾无主牌位丨香港怪谈丨杨大胆事件</title>
+      <link>https://www.bilibili.com/video/BV1NyMk6QEuU</link>
+      <guid isPermaLink="false">bili_13577938-BV1NyMk6QEuU</guid>
+      <pubDate>Sat, 08 Aug 2026 11:30:00 +0000</pubDate>
+      <description>2026年年初左右，一個在香港銅鑼灣某酒店后樓梯角落的靈異物件突然「破圈」，進入港媒討論範圍——無主孤魂牌位竟然被内地探靈網紅直接拿走？不過，很多年輕的觀衆和香港的朋友可能甚至都不知道，這塊比他們還大得多的牌位到底從何而來的。這期城市怪談，我們就把這塊牌位的幾十年故事籠統地串一次！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1NyMk6QEuU.mp3" length="4955842" type="audio/mpeg"/>
+      <itunes:duration>00:10:19</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1NyMk6QEuU.jpg"/>
     </item>
   </channel>
 </rss>
