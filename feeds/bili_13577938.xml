@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 10:03:52 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 10:04:34 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1274,6 +1274,25 @@ BV18Z421J7yW</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1DmC9YQEuV.mp3" length="12231884" type="audio/mpeg"/>
       <itunes:duration>00:25:29</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1DmC9YQEuV.jpg"/>
+    </item>
+    <item>
+      <title>【风中物】我们是风暴摄影师，在明尼苏达遇到了极度怪异的天象</title>
+      <link>https://www.bilibili.com/video/BV1jRmVY8ERQ</link>
+      <guid isPermaLink="false">bili_13577938-BV1jRmVY8ERQ</guid>
+      <pubDate>Thu, 17 Oct 2024 10:30:00 +0000</pubDate>
+      <description>来自我们的老朋友Saturdead的在Reddit的汤姆斯科格档案系列作品：Something lives in the storm。
+更多汤姆斯科格档案系列？给大家整理好了👇
+
+BV1tT421k7xN
+
+BV1LK421Y7gp
+
+BV1PA4m137Lq
+
+BV18Z421J7yW</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1jRmVY8ERQ.mp3" length="6184232" type="audio/mpeg"/>
+      <itunes:duration>00:12:53</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1jRmVY8ERQ.jpg"/>
     </item>
   </channel>
 </rss>
