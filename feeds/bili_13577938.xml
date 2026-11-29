@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 06:18:27 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 06:21:41 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -304,6 +304,18 @@ BV1fYNu6uEFH</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1qfMQ6AEJB.mp3" length="880748" type="audio/mpeg"/>
       <itunes:duration>00:01:50</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1qfMQ6AEJB.jpg"/>
+    </item>
+    <item>
+      <title>马力欧游戏的阴间改版！藏在玩家文件裏的无眼女尸丨一号受害者丨游戏ARG怪谈丨</title>
+      <link>https://www.bilibili.com/video/BV1hZGP6AEmZ</link>
+      <guid isPermaLink="false">bili_13577938-BV1hZGP6AEmZ</guid>
+      <pubDate>Fri, 31 Jul 2026 13:17:53 +0000</pubDate>
+      <description>終於，我們把老任旗下的三大游戲怪談集郵完成！這次帶來的是馬利歐游戲的都市傳説Victim#1。原來紅帽子也和黃耗子跟綠帽子一樣，有那麽陰間的怪談呐...
+p.s. 只是个ARG，别抬杠啦！
+制作：@暗金教徒Kevin</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1hZGP6AEmZ.mp3" length="5812240" type="audio/mpeg"/>
+      <itunes:duration>00:12:06</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1hZGP6AEmZ.jpg"/>
     </item>
   </channel>
 </rss>
