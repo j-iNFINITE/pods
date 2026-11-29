@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 13:39:41 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 13:42:40 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2224,6 +2224,17 @@ Ryan Amon | Lullaby for Mergo
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV15F411R76P.mp3" length="5898549" type="audio/mpeg"/>
       <itunes:duration>00:12:17</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV15F411R76P.jpg"/>
+    </item>
+    <item>
+      <title>【雪林亡魂】最温柔的灵异事件？二战时爷爷阿拉斯加求生的诡异经历</title>
+      <link>https://www.bilibili.com/video/BV1e14y1o7kn</link>
+      <guid isPermaLink="false">bili_13577938-BV1e14y1o7kn</guid>
+      <pubDate>Sat, 08 Jul 2023 10:30:00 +0000</pubDate>
+      <description>改编自Reddit的NoSleep社区帖子“Red Lantern”。
+一个我很喜欢的诡异小故事，不新奇不惊悚，但是勾起了很多有趣的回忆，想给大家分享。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1e14y1o7kn.mp3" length="6851495" type="audio/mpeg"/>
+      <itunes:duration>00:14:16</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1e14y1o7kn.jpg"/>
     </item>
   </channel>
 </rss>
