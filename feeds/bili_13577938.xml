@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 14:56:13 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 14:57:27 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2621,6 +2621,17 @@ ps：由于投稿人具体信息不便透露，大范统一不透露ID，星叔�
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1pP411A7Gs.mp3" length="13460266" type="audio/mpeg"/>
       <itunes:duration>00:28:02</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1pP411A7Gs.jpg"/>
+    </item>
+    <item>
+      <title>怪奇名人堂#1丨“超胆小”的恐怖漫画大师！回顾伊藤润二“封神”之路</title>
+      <link>https://www.bilibili.com/video/BV1mV4y1G74c</link>
+      <guid isPermaLink="false">bili_13577938-BV1mV4y1G74c</guid>
+      <pubDate>Thu, 27 Oct 2022 10:30:00 +0000</pubDate>
+      <description>一次全新的尝试，大家多多捧场呀！我们一起来聊聊伊藤润二的漫画！
+晚安。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1mV4y1G74c.mp3" length="18103166" type="audio/mpeg"/>
+      <itunes:duration>00:37:43</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1mV4y1G74c.jpg"/>
     </item>
   </channel>
 </rss>
