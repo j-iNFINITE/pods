@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 11:42:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 11:43:41 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1736,6 +1736,16 @@ Myuu | Haunted House https://www.youtube.com/watch?v=ddUymkZ5a80
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1by421v7Wp.mp3" length="2624890" type="audio/mpeg"/>
       <itunes:duration>00:05:28</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1by421v7Wp.jpg"/>
+    </item>
+    <item>
+      <title>【女佣异闻】渗透感拉满！山茶花庄园的亡灵与命案， 天才悬疑作家的最新短篇</title>
+      <link>https://www.bilibili.com/video/BV1nx4y1D7xV</link>
+      <guid isPermaLink="false">bili_13577938-BV1nx4y1D7xV</guid>
+      <pubDate>Thu, 21 Mar 2024 10:30:00 +0000</pubDate>
+      <description>这可能是我做过的最慢节奏的一个故事，改编自乙一的《女佣异闻》，但是看下去绝对会有惊喜！我一直认为，鼠窝里的一只蟑螂，要远不如一个干净房间中的一只蟑螂可怕的多，同样的一个故事，在恐怖的氛围和在静谧的氛围里带来的冲击完全不同——乙一的这个故事，我想就是后者吧！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1nx4y1D7xV.mp3" length="11640054" type="audio/mpeg"/>
+      <itunes:duration>00:24:15</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1nx4y1D7xV.jpg"/>
     </item>
   </channel>
 </rss>
