@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 08:54:39 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 08:57:57 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -987,6 +987,19 @@ BV1S1421d7vd</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1JEdUYnEZs.mp3" length="7736524" type="audio/mpeg"/>
       <itunes:duration>00:16:07</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1JEdUYnEZs.jpg"/>
+    </item>
+    <item>
+      <title>世俗之外的疯狂密教！后知后觉的惊悚丨《佛骨寺》网友原创怪谈</title>
+      <link>https://www.bilibili.com/video/BV1nqdPY8EDk</link>
+      <guid isPermaLink="false">bili_13577938-BV1nqdPY8EDk</guid>
+      <pubDate>Thu, 10 Apr 2025 13:00:00 +0000</pubDate>
+      <description>这期吧台故事分享来自一位过去的原创怪谈《佛骨寺》，一篇大范久久无法忘怀的诡异传说。
+原创的范友是哪位我已经找不到了，欢迎来认领！
+剪辑：@一百六十斤的老会长  
+投稿方式：vancleefchan@foxmail.com</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1nqdPY8EDk.mp3" length="6398010" type="audio/mpeg"/>
+      <itunes:duration>00:13:20</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1nqdPY8EDk.jpg"/>
     </item>
   </channel>
 </rss>
