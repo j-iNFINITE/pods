@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 01:47:32 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 01:47:55 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4084,6 +4084,16 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1Pv41187AL.mp3" length="16996201" type="audio/mpeg"/>
       <itunes:duration>00:35:24</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1Pv41187AL.jpg"/>
+    </item>
+    <item>
+      <title>什么？！科比去世早在2017年就被预言？解密YouTube诡异频道【粉红之眼】</title>
+      <link>https://www.bilibili.com/video/BV1Uh411Q7yf</link>
+      <guid isPermaLink="false">28346875-BV1Uh411Q7yf</guid>
+      <pubDate>Fri, 19 Mar 2021 03:00:17 +0000</pubDate>
+      <description>先赞后看，养成习惯</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1Uh411Q7yf.mp3" length="5709422" type="audio/mpeg"/>
+      <itunes:duration>00:11:54</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1Uh411Q7yf.jpg"/>
     </item>
   </channel>
 </rss>
