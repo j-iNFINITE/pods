@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/667443335?sort_field=pubtime&amp;oid=117649002531426&amp;bvid=BV18ayxzpESN</link>
     <description>吃咩も</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 17:59:21 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 17:59:51 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_667443335.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>吃咩も</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1056,6 +1056,22 @@ Goldmund - One
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_667443335/BV11oHAz4EQX.mp3" length="17144158" type="audio/mpeg"/>
       <itunes:duration>00:35:43</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_667443335/BV11oHAz4EQX.jpg"/>
+    </item>
+    <item>
+      <title>【请勿打扰26】韩国恐怖体验谈：惊魂快递；人头鬼怪传说；村子殖民时期的诅咒；一时好心引发的恐怖经历。</title>
+      <link>https://www.bilibili.com/video/BV1koJXzXEnm</link>
+      <guid isPermaLink="false">bili_667443335-BV1koJXzXEnm</guid>
+      <pubDate>Wed, 24 Sep 2025 14:11:20 +0000</pubDate>
+      <description>*所有故事都是一些传言讨论，网络怪谈，确切的真实性不可推敲无法考证，也请勿迷信，请大家以娱乐吃瓜的心态观看收听，可能世上确实有无法解释的事情，但实事求是才是尊重鬼神的正确心态。
+*本期内容来自韩国博客。由本人整理筛选并且翻译，有部分润色修改，仅供分享不做他用，版权归属于原作者。
+Aron Bergen - K
+Aron Bergen - Feeling Alone in a Place Full of People
+Goldmund - Door Of Our Home
+Goldmund - One
+増田俊郎 - ナル…シスト</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_667443335/BV1koJXzXEnm.mp3" length="12877840" type="audio/mpeg"/>
+      <itunes:duration>00:26:50</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_667443335/BV1koJXzXEnm.jpg"/>
     </item>
   </channel>
 </rss>
