@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 06:38:42 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 06:41:43 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -419,6 +419,16 @@ p.s. 只是个ARG，别抬杠啦！
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1ADDZBwE9b.mp3" length="9471473" type="audio/mpeg"/>
       <itunes:duration>00:19:44</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1ADDZBwE9b.jpg"/>
+    </item>
+    <item>
+      <title>【寒气】概念超前！洛老爆冷惊悚短篇！这个邻居有点"冷"...</title>
+      <link>https://www.bilibili.com/video/BV1NZAMz4EwM</link>
+      <guid isPermaLink="false">bili_13577938-BV1NZAMz4EwM</guid>
+      <pubDate>Sun, 22 Mar 2026 11:30:00 +0000</pubDate>
+      <description>本期改编自洛夫克拉夫特冷门作品《寒气》，收录于阿拉法《梦境之墙》2026重置版中。目前此书仍在众筹，欢迎各位和我一起加入，克苏鲁创始人的大作全收录！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1NZAMz4EwM.mp3" length="12356436" type="audio/mpeg"/>
+      <itunes:duration>00:25:45</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1NZAMz4EwM.jpg"/>
     </item>
   </channel>
 </rss>
