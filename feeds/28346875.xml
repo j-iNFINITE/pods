@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 00:29:42 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 00:30:38 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -3771,6 +3771,16 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1464y1Y71A.mp3" length="12844612" type="audio/mpeg"/>
       <itunes:duration>00:26:46</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1464y1Y71A.jpg"/>
+    </item>
+    <item>
+      <title>龙猫原本是死神？两姐妹早已经死去，电影中暗含各种信息，竟然出自一件诡异案件——狭山事件</title>
+      <link>https://www.bilibili.com/video/BV1TA411c7qh</link>
+      <guid isPermaLink="false">28346875-BV1TA411c7qh</guid>
+      <pubDate>Fri, 27 Aug 2021 01:00:07 +0000</pubDate>
+      <description>先赞后看，养成习惯</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1TA411c7qh.mp3" length="7162039" type="audio/mpeg"/>
+      <itunes:duration>00:14:55</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1TA411c7qh.jpg"/>
     </item>
   </channel>
 </rss>
