@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 14:45:40 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 14:46:44 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2559,6 +2559,17 @@ ps：由于投稿人具体信息不便透露，大范统一不透露ID，星叔�
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1AY411f76X.mp3" length="6558297" type="audio/mpeg"/>
       <itunes:duration>00:13:40</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1AY411f76X.jpg"/>
+    </item>
+    <item>
+      <title>【医院异闻】二十年前医院里的惊悚事件！多位帖主恐怖经历合集</title>
+      <link>https://www.bilibili.com/video/BV1aP4y1y7CN</link>
+      <guid isPermaLink="false">bili_13577938-BV1aP4y1y7CN</guid>
+      <pubDate>Thu, 24 Nov 2022 10:30:00 +0000</pubDate>
+      <description>本期主题：医院。
+故事来源：（知乎/豆瓣帖主）灵异集中营、BMZOV7、Spring。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1aP4y1y7CN.mp3" length="11290431" type="audio/mpeg"/>
+      <itunes:duration>00:23:31</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1aP4y1y7CN.jpg"/>
     </item>
   </channel>
 </rss>
