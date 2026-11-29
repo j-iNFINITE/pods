@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 07:38:43 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 07:39:37 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -640,6 +640,17 @@ p.s. 只是个ARG，别抬杠啦！
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1UeUnB8ER3.mp3" length="9061037" type="audio/mpeg"/>
       <itunes:duration>00:18:53</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1UeUnB8ER3.jpg"/>
+    </item>
+    <item>
+      <title>【公路规则怪谈】我货运经过的这片森林不太对劲......</title>
+      <link>https://www.bilibili.com/video/BV1XmCFBaEdN</link>
+      <guid isPermaLink="false">bili_13577938-BV1XmCFBaEdN</guid>
+      <pubDate>Thu, 13 Nov 2025 10:30:00 +0000</pubDate>
+      <description>這次我們來講规则怪談，小熊和大家一次推理！
+改編自I&amp;#39;m a trucker on a highway that doesn&amp;#39;t exist. There are rules for surviving the road。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1XmCFBaEdN.mp3" length="6932371" type="audio/mpeg"/>
+      <itunes:duration>00:14:27</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1XmCFBaEdN.jpg"/>
     </item>
   </channel>
 </rss>
