@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 03:08:42 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 03:12:08 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4390,6 +4390,16 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1xk4y1y71X.mp3" length="11345602" type="audio/mpeg"/>
       <itunes:duration>00:23:38</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1xk4y1y71X.jpg"/>
+    </item>
+    <item>
+      <title>【道听途说28】高能慎入！我在广东某地下商场拍摄到了小孩灵体，有视频为证！</title>
+      <link>https://www.bilibili.com/video/BV1o5411879d</link>
+      <guid isPermaLink="false">28346875-BV1o5411879d</guid>
+      <pubDate>Fri, 21 Aug 2020 10:00:10 +0000</pubDate>
+      <description>先赞后看，养成习惯</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1o5411879d.mp3" length="17386157" type="audio/mpeg"/>
+      <itunes:duration>00:36:13</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1o5411879d.jpg"/>
     </item>
   </channel>
 </rss>
