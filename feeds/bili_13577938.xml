@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 14:52:42 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 14:56:13 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2593,6 +2593,34 @@ ps：由于投稿人具体信息不便透露，大范统一不透露ID，星叔�
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1884y1v7cs.mp3" length="13572906" type="audio/mpeg"/>
       <itunes:duration>00:28:17</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1884y1v7cs.jpg"/>
+    </item>
+    <item>
+      <title>后背发凉！你的椅子里藏了个人！“日本推理之父”江户川乱步《人间椅子》故事挑战（第4期）</title>
+      <link>https://www.bilibili.com/video/BV1pP411A7Gs</link>
+      <guid isPermaLink="false">bili_13577938-BV1pP411A7Gs</guid>
+      <pubDate>Fri, 04 Nov 2022 13:00:00 +0000</pubDate>
+      <description>5位up主共同挑战！限时五分钟，分享ta最爱的一个江户川乱步《人间椅子》短篇集里的故事！ 
+
+@-小黑鸟-  背后发凉的《人间椅子》
+你家的大型扶手椅里，可能藏了一个变态……
+
+@猫猪神叨叨  多重反转的《阴兽》
+享受SM、为爱犯罪的阴兽般的女子，最终死于自杀还是他杀？
+
+@叫我小年啊  洛夫克拉夫特式的《镜地狱》
+从小痴迷镜子的富二代，在极致迷恋中走向毁灭。
+
+@李星河LXH  最下饭的《芋虫》
+无手无脚，肉陀螺一般的丈夫，却激发了她无尽的欲望！
+
+@大范小朋友  为数不多温暖底色的《携带贴画旅行的人》
+极致的爱意让他成为了贴画里的人，并在贴画中老去。
+
+发起人@读客熊猫君  感谢各位大佬们的参与！！❤️❤️
+顺便抽有缘人送《人间椅子》5本！！！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1pP411A7Gs.mp3" length="13460266" type="audio/mpeg"/>
+      <itunes:duration>00:28:02</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1pP411A7Gs.jpg"/>
     </item>
   </channel>
 </rss>
