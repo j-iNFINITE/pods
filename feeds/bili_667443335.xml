@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/667443335?sort_field=pubtime&amp;oid=117649002531426&amp;bvid=BV18ayxzpESN</link>
     <description>吃咩も</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 17:02:48 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 17:06:16 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_667443335.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>吃咩も</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -642,6 +642,23 @@ Goldmund - One</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_667443335/BV16gApzREk8.mp3" length="15984740" type="audio/mpeg"/>
       <itunes:duration>00:33:18</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_667443335/BV16gApzREk8.jpg"/>
+    </item>
+    <item>
+      <title>【请勿打扰48】日本恐怖体验谈：邪教的可怕；父亲的朋友竟然是...；走失儿童；紫色的妈妈；树后的人；漂浮的幽影是谁呢？</title>
+      <link>https://www.bilibili.com/video/BV1QdwJzYE5u</link>
+      <guid isPermaLink="false">bili_667443335-BV1QdwJzYE5u</guid>
+      <pubDate>Fri, 13 Mar 2026 13:17:06 +0000</pubDate>
+      <description>*国内的故事如果您愿意授权给我讲述，欢迎投稿到邮箱chichimiemie@163.com（吃吃咩咩的拼音加上163邮箱），只要是恐怖体验和奇闻怪谈，包括不限于神秘力量的都可以。
+*所有故事都是一些传言讨论，网络怪谈，确切的真实性不可推敲无法考证，也请勿迷信，请大家以娱乐吃瓜的心态观看收听，可能世上确实有无法解释的事情，但实事求是才是尊重鬼神的正确心态。
+*本期内容来自日本论坛。由本人整理筛选并且翻译，有部分润色修改，仅供分享不做他用，版权归属于原作者。
+本期故事原贴名《カルト宗教は恐ろしい！ 》《本当に怖かったのは》《「父の友人」と名乗っていた人が実は…》《迷子》《むらさきのママ》《漂いうつる》
+Aron Bergen - K
+Aron Bergen - Feeling Alone in a Place Full of People
+Goldmund - Door Of Our Home
+Goldmund - One</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_667443335/BV1QdwJzYE5u.mp3" length="15644939" type="audio/mpeg"/>
+      <itunes:duration>00:32:36</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_667443335/BV1QdwJzYE5u.jpg"/>
     </item>
   </channel>
 </rss>
