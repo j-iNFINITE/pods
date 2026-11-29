@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 15:17:26 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 15:20:43 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2703,6 +2703,17 @@ ps：由于投稿人具体信息不便透露，大范统一不透露ID，星叔�
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1tY4y1n7xh.mp3" length="3138764" type="audio/mpeg"/>
       <itunes:duration>00:06:32</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1tY4y1n7xh.jpg"/>
+    </item>
+    <item>
+      <title>异闻录#44•下 | 2006年，西北高速路上一闪而过的“老奶奶”</title>
+      <link>https://www.bilibili.com/video/BV1yN4y1u7pb</link>
+      <guid isPermaLink="false">bili_13577938-BV1yN4y1u7pb</guid>
+      <pubDate>Thu, 30 Jun 2022 10:30:00 +0000</pubDate>
+      <description>本期主题：和上期一样咯
+欢迎大家来网抑云捧场，ID大范小朋友！！！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1yN4y1u7pb.mp3" length="5996560" type="audio/mpeg"/>
+      <itunes:duration>00:12:30</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1yN4y1u7pb.jpg"/>
     </item>
   </channel>
 </rss>
