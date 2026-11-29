@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 06:57:52 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 07:05:12 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -496,6 +496,16 @@ p.s. 只是个ARG，别抬杠啦！
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1qXZMBwEPU.mp3" length="15004625" type="audio/mpeg"/>
       <itunes:duration>00:31:16</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1qXZMBwEPU.jpg"/>
+    </item>
+    <item>
+      <title>【超长篇】五大灵异诡案！二十世纪最硬汉神秘学侦探德格朗丹探案集大合集</title>
+      <link>https://www.bilibili.com/video/BV1jsz9BVEca</link>
+      <guid isPermaLink="false">bili_13577938-BV1jsz9BVEca</guid>
+      <pubDate>Sat, 14 Feb 2026 04:30:00 +0000</pubDate>
+      <description>20世纪上半叶《Weird Tales》杂志最热门系列！&amp;quot;波洛探长+范海辛&amp;quot;的灵异侦探朱尔斯·德·格朗丹探案集第二季全收录！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1jsz9BVEca.mp3" length="95057210" type="audio/mpeg"/>
+      <itunes:duration>04:24:03</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1jsz9BVEca.jpg"/>
     </item>
   </channel>
 </rss>
