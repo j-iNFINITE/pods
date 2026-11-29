@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 06:00:34 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 06:01:59 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -233,6 +233,22 @@ BV1fYNu6uEFH</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1zqbN6WEuc.mp3" length="4632550" type="audio/mpeg"/>
       <itunes:duration>00:09:39</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1zqbN6WEuc.jpg"/>
+    </item>
+    <item>
+      <title>【合集】塞尔达、宝可梦与马利欧的都市传说！塞尔达御三家游戏不为人知的一面丨BenDrowned丨月之子MoonChildren丨Victim#1丨紫苑镇综合</title>
+      <link>https://www.bilibili.com/video/BV1Kjt76YEjb</link>
+      <guid isPermaLink="false">bili_13577938-BV1Kjt76YEjb</guid>
+      <pubDate>Wed, 02 Sep 2026 11:24:21 +0000</pubDate>
+      <description>如題，合集。
+
+00:00 薩爾達「溺死的本BenDrowned」
+10:48 薩爾達「月之子MoonChildren」
+26:19 寶可夢「紫苑鎮綜合徵」
+35:07 寶可夢「3D龍事件」
+38:24 馬力歐「受害者一號Victim#1」</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1Kjt76YEjb.mp3" length="24265556" type="audio/mpeg"/>
+      <itunes:duration>00:50:33</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1Kjt76YEjb.jpg"/>
     </item>
   </channel>
 </rss>
