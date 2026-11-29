@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 04:28:45 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 04:30:50 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4680,6 +4680,16 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1i741137Sz.mp3" length="18786738" type="audio/mpeg"/>
       <itunes:duration>00:39:08</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1i741137Sz.jpg"/>
+    </item>
+    <item>
+      <title>【新春特辑】关于我的五十问 害怕鬼吗？如何处理男女关系？什么职业？</title>
+      <link>https://www.bilibili.com/video/BV1f7411a74V</link>
+      <guid isPermaLink="false">28346875-BV1f7411a74V</guid>
+      <pubDate>Thu, 23 Jan 2020 17:55:26 +0000</pubDate>
+      <description>祝大家新年快乐</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1f7411a74V.mp3" length="14182500" type="audio/mpeg"/>
+      <itunes:duration>00:29:33</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1f7411a74V.jpg"/>
     </item>
   </channel>
 </rss>
