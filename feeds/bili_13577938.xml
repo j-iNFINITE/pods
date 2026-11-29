@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 05:55:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 05:56:39 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -199,6 +199,19 @@ BV1fYNu6uEFH</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV18Laq6zEmk.mp3" length="520676" type="audio/mpeg"/>
       <itunes:duration>00:01:05</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV18Laq6zEmk.jpg"/>
+    </item>
+    <item>
+      <title>日本那些不能搜索的网络词条！胆小慎点丨不要寻找威利丨我已无法出嫁丨城岛五右卫门丨妈妈の证明写真</title>
+      <link>https://www.bilibili.com/video/BV1m6h86LEJj</link>
+      <guid isPermaLink="false">bili_13577938-BV1m6h86LEJj</guid>
+      <pubDate>Thu, 24 Sep 2026 11:30:00 +0000</pubDate>
+      <description>這次的影片會有億點不一樣！大範將親自下場，挑戰那些日本早年的互聯網怪談。
+不管什麽嚇人的，都衝我來吧！
+策劃&amp;amp;製作： @暴躁柠檬鸽子亦  
+受害人：大範</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1m6h86LEJj.mp3" length="7178340" type="audio/mpeg"/>
+      <itunes:duration>00:14:57</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1m6h86LEJj.jpg"/>
     </item>
   </channel>
 </rss>
