@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 05:51:23 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 05:51:49 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -177,6 +177,17 @@ BV1fYNu6uEFH</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1jBpX6qEnB.mp3" length="31482248" type="audio/mpeg"/>
       <itunes:duration>01:05:35</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1jBpX6qEnB.jpg"/>
+    </item>
+    <item>
+      <title>游戏史上「最凶残」的怪谈？索尼克黑化为童年邪典的网路传说丨索尼克.EXE丨电玩怪谈</title>
+      <link>https://www.bilibili.com/video/BV1zgpJ62Eeb</link>
+      <guid isPermaLink="false">bili_13577938-BV1zgpJ62Eeb</guid>
+      <pubDate>Sun, 11 Oct 2026 11:30:00 +0000</pubDate>
+      <description>之前大家就留言了不少次，說想聼sonic.exe——雖遲但到！之後還想聼什麽獵奇驚悚的電玩怪談嗎？歡迎留言告訴我！大範爭取有求必應！
+制作：@叫我-华生-</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1zgpJ62Eeb.mp3" length="7036860" type="audio/mpeg"/>
+      <itunes:duration>00:14:40</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1zgpJ62Eeb.jpg"/>
     </item>
   </channel>
 </rss>
