@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 07:33:38 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 07:36:38 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -596,6 +596,17 @@ p.s. 只是个ARG，别抬杠啦！
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1PpmsBhE2G.mp3" length="6634157" type="audio/mpeg"/>
       <itunes:duration>00:13:49</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1PpmsBhE2G.jpg"/>
+    </item>
+    <item>
+      <title>【迷雾】我吸入门外的大雾后，开始看到不对劲的东西...</title>
+      <link>https://www.bilibili.com/video/BV1hY2kB9ETu</link>
+      <guid isPermaLink="false">bili_13577938-BV1hY2kB9ETu</guid>
+      <pubDate>Tue, 09 Dec 2025 10:30:00 +0000</pubDate>
+      <description>这是弥漫整个镇子的大雾，还是我的心魔？
+改编自BlairDaniels的&amp;quot;I woke up to strange fog surrounding our house.&amp;quot;</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1hY2kB9ETu.mp3" length="8292828" type="audio/mpeg"/>
+      <itunes:duration>00:17:17</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1hY2kB9ETu.jpg"/>
     </item>
   </channel>
 </rss>
