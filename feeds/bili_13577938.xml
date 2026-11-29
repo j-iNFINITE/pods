@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 15:45:15 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 15:45:43 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2799,6 +2799,17 @@ ps：由于投稿人具体信息不便透露，大范统一不透露ID，星叔�
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1a3411h7Hy.mp3" length="34181220" type="audio/mpeg"/>
       <itunes:duration>01:11:13</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1a3411h7Hy.jpg"/>
+    </item>
+    <item>
+      <title>遮天的黑雾，吞噬孩子的山丘【平顶山失踪案】</title>
+      <link>https://www.bilibili.com/video/BV17T4y1o7E1</link>
+      <guid isPermaLink="false">bili_13577938-BV17T4y1o7E1</guid>
+      <pubDate>Wed, 13 Oct 2021 16:26:09 +0000</pubDate>
+      <description>《平顶山失踪案》是我今年讲的故事里，我觉得最神奇的一个。从前我都只听说过各种牛鬼蛇神的故事，从没听过“山河之灵”的故事。看到稿件的时候我立即想起了《岸边露伴一动不动》里的山神的房子，现在再看这个故事我又想起了《灵媒》里“花草树木虫鱼万物皆有魂灵”的台词。
+这一桩案子里，可能真的有人类无法抗衡的强大神秘力量在兴风作浪吧。甚是诡谲，也甚是无奈。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV17T4y1o7E1.mp3" length="3322457" type="audio/mpeg"/>
+      <itunes:duration>00:06:55</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV17T4y1o7E1.jpg"/>
     </item>
   </channel>
 </rss>
