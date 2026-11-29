@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 14:13:04 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 14:16:42 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2403,6 +2403,16 @@ Ryan Amon | Lullaby for Mergo
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV11T411X7Ls.mp3" length="5254272" type="audio/mpeg"/>
       <itunes:duration>00:10:57</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV11T411X7Ls.jpg"/>
+    </item>
+    <item>
+      <title>【元宵节夜话剧场】惊悚超长篇！怪谈UP主们的恐怖夜话时间</title>
+      <link>https://www.bilibili.com/video/BV11j411T7CA</link>
+      <guid isPermaLink="false">bili_13577938-BV11j411T7CA</guid>
+      <pubDate>Sun, 05 Feb 2023 10:30:00 +0000</pubDate>
+      <description>2023年的元宵特辑来啦！大范小朋友、听挖掘机讲故事、乖怪钟联合出品，给大家带来份量足足的元宵“诡话”。汤圆得吃，故事也得听！快快落座吧！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV11j411T7CA.mp3" length="27450622" type="audio/mpeg"/>
+      <itunes:duration>00:57:11</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV11j411T7CA.jpg"/>
     </item>
   </channel>
 </rss>
