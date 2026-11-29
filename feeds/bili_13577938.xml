@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 08:07:36 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 08:12:00 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -776,6 +776,17 @@ p.s. 只是个ARG，别抬杠啦！
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1zcYizPEFz.mp3" length="14223460" type="audio/mpeg"/>
       <itunes:duration>00:29:38</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1zcYizPEFz.jpg"/>
+    </item>
+    <item>
+      <title>怪谈+解析！带你深入Reddit最完整怪谈宇宙的神秘冰山丨汤姆斯科格档案系列怪谈第二季总集</title>
+      <link>https://www.bilibili.com/video/BV1zfMZzqEd6</link>
+      <guid isPermaLink="false">bili_13577938-BV1zfMZzqEd6</guid>
+      <pubDate>Sat, 19 Jul 2025 10:30:00 +0000</pubDate>
+      <description>最完整的欧美怪谈宇宙TOMSKOG系列第二季落下帷幕，感谢你们这么久的支持！应大家要求，大合集+解析终于来了——新朋友和不记得故事的可以再聼一遍，想看解析的可以直接空降最后一趴。
+感谢Saturdead的精彩故事和授权，感谢老会长的协助，感谢在座的所有人！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1zfMZzqEd6.mp3" length="63429794" type="audio/mpeg"/>
+      <itunes:duration>02:12:09</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1zfMZzqEd6.jpg"/>
     </item>
   </channel>
 </rss>
