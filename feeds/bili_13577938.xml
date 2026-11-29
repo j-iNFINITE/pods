@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>大范的怪谈酒馆</title>
+    <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
+    <description>大范的怪谈酒馆</description>
+    <language>zh-cn</language>
+    <lastBuildDate>Sun, 29 Nov 2026 05:29:30 +0000</lastBuildDate>
+    <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
+    <itunes:author>大范的怪谈酒馆</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938.jpg"/>
+    <image>
+      <url>https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938.jpg</url>
+      <title>大范的怪谈酒馆</title>
+      <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
+    </image>
+    <item>
+      <title>不要看他的脸！纽约警方档案中最掉SAN的连环杀人案丨倒走人丨克苏鲁风故事丨真探故事</title>
+      <link>https://www.bilibili.com/video/BV1wkyHzFEnh</link>
+      <guid isPermaLink="false">bili_13577938-BV1wkyHzFEnh</guid>
+      <pubDate>Mon, 23 Nov 2026 11:00:00 +0000</pubDate>
+      <description>這次大範和曼特警探以娓娓道來的風格，給各位講一個怪異的驚悚事件...
+*作品内容改編自Nickbotic的網路怪談
+改編：@叫我-华生-</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1wkyHzFEnh.mp3" length="1800676" type="audio/mpeg"/>
+      <itunes:duration>00:03:45</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1wkyHzFEnh.jpg"/>
+    </item>
+  </channel>
+</rss>
