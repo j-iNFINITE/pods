@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 08:26:19 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 08:29:48 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -838,6 +838,19 @@ BV1jqKbzGEGp</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1jqKbzGEGp.mp3" length="12177139" type="audio/mpeg"/>
       <itunes:duration>00:25:22</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1jqKbzGEGp.jpg"/>
+    </item>
+    <item>
+      <title>无人生还！扭曲肉体的恐怖黑色物质席捲城镇！汤姆斯科格惊悚系列丨《无暇质》Reddit怪谈传说</title>
+      <link>https://www.bilibili.com/video/BV1LFN1zUEFn</link>
+      <guid isPermaLink="false">bili_13577938-BV1LFN1zUEFn</guid>
+      <pubDate>Sun, 22 Jun 2025 10:30:00 +0000</pubDate>
+      <description>第二季【汤姆斯科格档案】即将接近尾声，短柄斧、无暇质、蓝色向日葵争相出现，它们好像已经渗透入居民与城镇的每个角落，预示更黑暗恐怖的真相到来......
+原作&amp;amp;授权： @Saturdead  
+改编&amp;amp;制作：@一百六十斤的老会长  
+配音：@大范的游戏档案</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1LFN1zUEFn.mp3" length="12491228" type="audio/mpeg"/>
+      <itunes:duration>00:26:01</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1LFN1zUEFn.jpg"/>
     </item>
   </channel>
 </rss>
