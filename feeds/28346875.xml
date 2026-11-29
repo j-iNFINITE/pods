@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 04:33:45 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 04:34:41 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4700,6 +4700,16 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1LJ411E7b1.mp3" length="16626934" type="audio/mpeg"/>
       <itunes:duration>00:34:38</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1LJ411E7b1.jpg"/>
+    </item>
+    <item>
+      <title>【都市传说】什么？！我玩抖音都可以刷到都市传说？！来自于TIKTOK上的诡异视频</title>
+      <link>https://www.bilibili.com/video/BV1oJ411G7JA</link>
+      <guid isPermaLink="false">28346875-BV1oJ411G7JA</guid>
+      <pubDate>Fri, 10 Jan 2020 01:00:48 +0000</pubDate>
+      <description>先赞后看，养成习惯</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1oJ411G7JA.mp3" length="8694069" type="audio/mpeg"/>
+      <itunes:duration>00:18:07</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1oJ411G7JA.jpg"/>
     </item>
   </channel>
 </rss>
