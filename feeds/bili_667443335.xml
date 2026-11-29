@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/667443335?sort_field=pubtime&amp;oid=117649002531426&amp;bvid=BV18ayxzpESN</link>
     <description>吃咩も</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 18:47:47 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 18:48:50 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_667443335.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>吃咩も</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1420,6 +1420,28 @@ Goldmund - One
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_667443335/BV1Y4JAzcENm.mp3" length="15578700" type="audio/mpeg"/>
       <itunes:duration>00:32:27</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_667443335/BV1Y4JAzcENm.jpg"/>
+    </item>
+    <item>
+      <title>【请勿打扰09】2CH恐怖体验谈：井下亡魂，尘封的真相；绝对不可能的镜头；夜班保安遇到的怪人；走夜路遇到的男人到底是谁呢？</title>
+      <link>https://www.bilibili.com/video/BV1RAJPziEKj</link>
+      <guid isPermaLink="false">bili_667443335-BV1RAJPziEKj</guid>
+      <pubDate>Fri, 23 May 2025 03:00:00 +0000</pubDate>
+      <description>*所有故事都是一些传言讨论，网络怪谈，确切的真实性不可推敲无法考证，也请勿迷信，请大家以娱乐吃瓜的心态观看收听，可能世上确实有无法解释的事情，但实事求是才是尊重鬼神的正确心态。
+
+*本期内容全部来自日本恐怖论坛包括不限于2CH的故事，由本人整理筛选并且翻译，有部分润色修改，仅供分享不做他用，版权归属于原作者。
+
+*本期讲到的故事原贴名《狂気の井戸》《絶対にあり得ない映像、第二のカメラ》《警備員をずっと見ている》《金曜日の夜の男》
+
+*本期音乐：
+Aron Bergen - K
+Goldmund - Door Of Our Home
+Goldmund - One
+高梨康治 - Day and Night
+高梨康治 - Dance of Death
+増田俊郎 - ナル…シスト</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_667443335/BV1RAJPziEKj.mp3" length="16752330" type="audio/mpeg"/>
+      <itunes:duration>00:34:54</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_667443335/BV1RAJPziEKj.jpg"/>
     </item>
   </channel>
 </rss>
