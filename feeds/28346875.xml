@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 01:06:17 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 01:10:07 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -3911,6 +3911,16 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1go4y1C728.mp3" length="6926310" type="audio/mpeg"/>
       <itunes:duration>00:14:26</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1go4y1C728.jpg"/>
+    </item>
+    <item>
+      <title>【道听途说50】福建男子出轨后竟然请杀手杀掉原配？儿时曾经见过龙在江水游走？我学习驾照的时候遇见的离奇经历......</title>
+      <link>https://www.bilibili.com/video/BV1K64y197Nx</link>
+      <guid isPermaLink="false">28346875-BV1K64y197Nx</guid>
+      <pubDate>Fri, 18 Jun 2021 01:00:05 +0000</pubDate>
+      <description>先赞后看，养成习惯</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1K64y197Nx.mp3" length="37940135" type="audio/mpeg"/>
+      <itunes:duration>01:19:02</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1K64y197Nx.jpg"/>
     </item>
   </channel>
 </rss>
