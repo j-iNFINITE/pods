@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 10:56:39 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 11:02:07 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1519,6 +1519,16 @@ BV1is4y1y7Tz</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1DS421d7CM.mp3" length="8287820" type="audio/mpeg"/>
       <itunes:duration>00:17:16</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1DS421d7CM.jpg"/>
+    </item>
+    <item>
+      <title>【民俗怪谈】童年住在四川深山的我，真的见过“熊家婆”</title>
+      <link>https://www.bilibili.com/video/BV17y41187pP</link>
+      <guid isPermaLink="false">bili_13577938-BV17y41187pP</guid>
+      <pubDate>Thu, 13 Jun 2024 10:30:00 +0000</pubDate>
+      <description>本期主题是【民间传说】，都是带着浓浓的乡土味的投稿故事！同时也邀请到了@阿茶诡话  同我一起分享民俗故事！今晚的怪谈酒馆，营业开始！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV17y41187pP.mp3" length="22954844" type="audio/mpeg"/>
+      <itunes:duration>00:47:49</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV17y41187pP.jpg"/>
     </item>
   </channel>
 </rss>
