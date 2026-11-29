@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 05:34:38 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 05:35:41 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -56,6 +56,20 @@ https://youtu.be/90BJbpNM-FU?si=MeMJ2-13Rd0VJh-5</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1RNsG69EwV.mp3" length="7149500" type="audio/mpeg"/>
       <itunes:duration>00:14:54</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1RNsG69EwV.jpg"/>
+    </item>
+    <item>
+      <title>1978年，北美斯托里的杀妻案现场，发现了“一箱”男人...丨骨肉匣丨克苏鲁丨真探特辑07</title>
+      <link>https://www.bilibili.com/video/BV1fmWv68EyP</link>
+      <guid isPermaLink="false">bili_13577938-BV1fmWv68EyP</guid>
+      <pubDate>Fri, 13 Nov 2026 11:00:00 +0000</pubDate>
+      <description>執唸！執唸！無窮無儘的執唸將成爲把我們推向深淵的巨手！
+歡迎回到【真探特輯S2】，我們繼續回到20世紀70年代美洲，揭開讓人SAN值狂掉的詭案真相。
+內容純屬虛構！靈感來源：京極夏彥《魍魎之匣》；NickBotic網絡小説；江戶川亂步《帶着貼畫旅行的人》
+
+改編&amp;amp;製作：﻿@叫我-华生-</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1fmWv68EyP.mp3" length="10607277" type="audio/mpeg"/>
+      <itunes:duration>00:22:06</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1fmWv68EyP.jpg"/>
     </item>
   </channel>
 </rss>
