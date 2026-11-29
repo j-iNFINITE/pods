@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 07:25:43 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 07:29:08 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -562,6 +562,18 @@ p.s. 只是个ARG，别抬杠啦！
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1q2BjBzEQR.mp3" length="8885076" type="audio/mpeg"/>
       <itunes:duration>00:18:31</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1q2BjBzEQR.jpg"/>
+    </item>
+    <item>
+      <title>【𠈌人】我的探灵主播朋友闯入了一座废弃工厂，他是唯一的幸存者......</title>
+      <link>https://www.bilibili.com/video/BV1UuqVB5Efs</link>
+      <guid isPermaLink="false">bili_13577938-BV1UuqVB5Efs</guid>
+      <pubDate>Sat, 20 Dec 2025 10:30:00 +0000</pubDate>
+      <description>湯姆斯科格系列繼續！
+明尼苏达州新闻汇报了一起怪异的青年探灵主播失踪案，但是幸存者暗中透露了，不为人知的怪异真相。
+本期改編自Saturdead的When we met the Foursacrowd。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1UuqVB5Efs.mp3" length="8848922" type="audio/mpeg"/>
+      <itunes:duration>00:18:26</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1UuqVB5Efs.jpg"/>
     </item>
   </channel>
 </rss>
