@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 01:33:43 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 01:36:37 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4032,6 +4032,16 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1yo4y1f7Mf.mp3" length="13029768" type="audio/mpeg"/>
       <itunes:duration>00:27:09</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1yo4y1f7Mf.jpg"/>
+    </item>
+    <item>
+      <title>我的朋友明明已经去世了，可是他每晚还是会来找我！带我去海边，我该怎么办？！</title>
+      <link>https://www.bilibili.com/video/BV1f54y1b7a5</link>
+      <guid isPermaLink="false">28346875-BV1f54y1b7a5</guid>
+      <pubDate>Sat, 24 Apr 2021 01:00:01 +0000</pubDate>
+      <description>先赞后看，养成习惯</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1f54y1b7a5.mp3" length="9216309" type="audio/mpeg"/>
+      <itunes:duration>00:19:12</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1f54y1b7a5.jpg"/>
     </item>
   </channel>
 </rss>
