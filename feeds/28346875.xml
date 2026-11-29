@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 04:34:41 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 04:35:24 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4710,6 +4710,16 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1oJ411G7JA.mp3" length="8694069" type="audio/mpeg"/>
       <itunes:duration>00:18:07</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1oJ411G7JA.jpg"/>
+    </item>
+    <item>
+      <title>【道听途说之圣诞特辑】在圣诞节这一天讲鬼故事是种什么样的体验？！</title>
+      <link>https://www.bilibili.com/video/BV1PJ411W7cr</link>
+      <guid isPermaLink="false">28346875-BV1PJ411W7cr</guid>
+      <pubDate>Tue, 24 Dec 2019 16:10:50 +0000</pubDate>
+      <description>欢迎大家一键三连，所有奖品都会在本期视频发出后进行抽奖，抽奖日期为29号，到时候公布中奖名单，还请给位小伙伴到时候注意查看私信，祝大家圣诞节快乐</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1PJ411W7cr.mp3" length="28050176" type="audio/mpeg"/>
+      <itunes:duration>00:58:26</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1PJ411W7cr.jpg"/>
     </item>
   </channel>
 </rss>
