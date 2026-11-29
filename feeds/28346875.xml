@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 01:57:46 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 02:01:17 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4147,6 +4147,16 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1ch411k7oJ.mp3" length="12708775" type="audio/mpeg"/>
       <itunes:duration>00:26:29</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1ch411k7oJ.jpg"/>
+    </item>
+    <item>
+      <title>【道听途说41上】床下有人？！悄悄钻进了我朋友被子里！马上就要轮到我了！分享身边细思极恐的诡异事儿</title>
+      <link>https://www.bilibili.com/video/BV1Sz4y1U7HT</link>
+      <guid isPermaLink="false">28346875-BV1Sz4y1U7HT</guid>
+      <pubDate>Fri, 19 Feb 2021 01:00:09 +0000</pubDate>
+      <description>先赞后看，养成习惯</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1Sz4y1U7HT.mp3" length="16420880" type="audio/mpeg"/>
+      <itunes:duration>00:34:13</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1Sz4y1U7HT.jpg"/>
     </item>
   </channel>
 </rss>
