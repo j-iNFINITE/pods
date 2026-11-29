@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 05:47:12 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 05:47:37 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -135,6 +135,28 @@ https://youtu.be/90BJbpNM-FU?si=MeMJ2-13Rd0VJh-5</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1qTn262E5n.mp3" length="480552" type="audio/mpeg"/>
       <itunes:duration>00:01:00</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1qTn262E5n.jpg"/>
+    </item>
+    <item>
+      <title>谨慎搜索！日本互联网那些让人起鸡皮的恐怖词条丨灵异直播丨厨师背后的焦尸丨下水道美人鱼</title>
+      <link>https://www.bilibili.com/video/BV1SKJX6mEA5</link>
+      <guid isPermaLink="false">bili_13577938-BV1SKJX6mEA5</guid>
+      <pubDate>Sat, 17 Oct 2026 11:30:00 +0000</pubDate>
+      <description>日本“禁搜詞條”第二彈！這一次會不會也嚇到你們呢？反正我是起了3.2次鷄皮疙瘩！
+制作：@暴躁柠檬鸽子亦  
+
+00:00 引
+00:44 啊真開心（あー楽しかった）
+https://www.instagram.com/p/BHZt0jrhuKY/
+01:47 阿兹海默症畫家（アルツハイマー画家）
+https://buzzap.jp/news/20140830-william-utermohlen-alzheimer/
+03:05 美味愛意便當（おいしさ愛情便）
+05:17 下水道的美人魚（マンホールの中の人魚）
+06:45 斷頭挂軸直播（掛け軸 生放送）
+09:34 嘿健身（セイっ 筋トレ）
+10:27 雪路可怕（雪道コワイ）</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1SKJX6mEA5.mp3" length="5968975" type="audio/mpeg"/>
+      <itunes:duration>00:12:26</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1SKJX6mEA5.jpg"/>
     </item>
   </channel>
 </rss>
