@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 12:06:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 12:07:44 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1826,6 +1826,16 @@ Myuu | Haunted House https://www.youtube.com/watch?v=ddUymkZ5a80
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1UK4y1i7Vs.mp3" length="12143486" type="audio/mpeg"/>
       <itunes:duration>00:25:18</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1UK4y1i7Vs.jpg"/>
+    </item>
+    <item>
+      <title>【巫蛊悬案】长女、遗体、管家轮番失踪！新奥尔良豪族邪案的真相究竟是...</title>
+      <link>https://www.bilibili.com/video/BV1UV411X7UR</link>
+      <guid isPermaLink="false">bili_13577938-BV1UV411X7UR</guid>
+      <pubDate>Thu, 25 Jan 2024 10:30:00 +0000</pubDate>
+      <description>逃离。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1UV411X7UR.mp3" length="13279088" type="audio/mpeg"/>
+      <itunes:duration>00:27:40</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1UV411X7UR.jpg"/>
     </item>
   </channel>
 </rss>
