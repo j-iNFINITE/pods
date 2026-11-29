@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 12:02:50 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 12:06:33 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1816,6 +1816,16 @@ Myuu | Haunted House https://www.youtube.com/watch?v=ddUymkZ5a80
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV15K42117LV.mp3" length="18946196" type="audio/mpeg"/>
       <itunes:duration>00:39:28</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV15K42117LV.jpg"/>
+    </item>
+    <item>
+      <title>【凶案实录】细思极恐的凶案亲历！新手警察侦破连环杀人、惊险九龙旅游、预见十年后的自焚案</title>
+      <link>https://www.bilibili.com/video/BV1UK4y1i7Vs</link>
+      <guid isPermaLink="false">bili_13577938-BV1UK4y1i7Vs</guid>
+      <pubDate>Thu, 01 Feb 2024 10:30:00 +0000</pubDate>
+      <description>这次异闻录的主题是【凶案】，説实话，一想到这些事情和我们擦身而过就瑟瑟发抖哇！下次你们想听什么主题？留言告诉我吧！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1UK4y1i7Vs.mp3" length="12143486" type="audio/mpeg"/>
+      <itunes:duration>00:25:18</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1UK4y1i7Vs.jpg"/>
     </item>
   </channel>
 </rss>
