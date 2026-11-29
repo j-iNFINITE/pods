@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 02:34:27 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 02:35:10 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4269,6 +4269,17 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1H54y167cE.mp3" length="21746098" type="audio/mpeg"/>
       <itunes:duration>00:45:18</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1H54y167cE.jpg"/>
+    </item>
+    <item>
+      <title>扒一扒那些流传在YouTube上的诡异频道，胆小勿入，全是高能</title>
+      <link>https://www.bilibili.com/video/BV1sy4y167Mm</link>
+      <guid isPermaLink="false">28346875-BV1sy4y167Mm</guid>
+      <pubDate>Fri, 20 Nov 2020 01:00:19 +0000</pubDate>
+      <description>先赞后看，养成习惯
+本视频一部分片段引用了YouTube博主Nick Crowley 的片段，特此感谢</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1sy4y167Mm.mp3" length="8053964" type="audio/mpeg"/>
+      <itunes:duration>00:16:47</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1sy4y167Mm.jpg"/>
     </item>
   </channel>
 </rss>
