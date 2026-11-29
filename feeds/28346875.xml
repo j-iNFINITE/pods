@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 03:12:08 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 03:15:30 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4400,6 +4400,16 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1o5411879d.mp3" length="17386157" type="audio/mpeg"/>
       <itunes:duration>00:36:13</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1o5411879d.jpg"/>
+    </item>
+    <item>
+      <title>韩国夫妻家中离奇失踪案，凭空消失？是遭人谋杀？还是绑架，还是神隐事件？！</title>
+      <link>https://www.bilibili.com/video/BV1Pp4y1v7Jw</link>
+      <guid isPermaLink="false">28346875-BV1Pp4y1v7Jw</guid>
+      <pubDate>Wed, 19 Aug 2020 02:42:13 +0000</pubDate>
+      <description>先赞后看，养成习惯</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1Pp4y1v7Jw.mp3" length="8077997" type="audio/mpeg"/>
+      <itunes:duration>00:16:50</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1Pp4y1v7Jw.jpg"/>
     </item>
   </channel>
 </rss>
