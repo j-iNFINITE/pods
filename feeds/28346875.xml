@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 01:03:02 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 01:06:17 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -3901,6 +3901,16 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV12V411W7X7.mp3" length="12161249" type="audio/mpeg"/>
       <itunes:duration>00:25:20</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV12V411W7X7.jpg"/>
+    </item>
+    <item>
+      <title>我又双叒在抖音上刷到恐怖视频了！女子深夜回家被男人跟踪，家里发生奇怪响动，都是网友记录下的诡异视频</title>
+      <link>https://www.bilibili.com/video/BV1go4y1C728</link>
+      <guid isPermaLink="false">28346875-BV1go4y1C728</guid>
+      <pubDate>Fri, 25 Jun 2021 01:00:13 +0000</pubDate>
+      <description>先赞后看，养成习惯</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1go4y1C728.mp3" length="6926310" type="audio/mpeg"/>
+      <itunes:duration>00:14:26</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1go4y1C728.jpg"/>
     </item>
   </channel>
 </rss>
