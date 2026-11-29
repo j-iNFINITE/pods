@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 07:53:37 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 07:57:05 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -705,6 +705,19 @@ p.s. 只是个ARG，别抬杠啦！
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1gH4gzAEAr.mp3" length="8514973" type="audio/mpeg"/>
       <itunes:duration>00:17:44</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1gH4gzAEAr.jpg"/>
+    </item>
+    <item>
+      <title>一战爆发背后的灵异真相？英伦古堡的古神裂隙丨《空屋哨响》幽灵猎人卡纳奇系列怪谈</title>
+      <link>https://www.bilibili.com/video/BV1RZ4cz2EA8</link>
+      <guid isPermaLink="false">bili_13577938-BV1RZ4cz2EA8</guid>
+      <pubDate>Sat, 11 Oct 2025 11:30:00 +0000</pubDate>
+      <description>这期是酒馆最后的故事，也可能是下期，我不太确定。
+
+灵感来源：威廉·霍奇森幽灵猎人卡纳奇系列《吹口哨的房间》
+改编&amp;amp;制作：@一百六十斤的老会长</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1RZ4cz2EA8.mp3" length="16850124" type="audio/mpeg"/>
+      <itunes:duration>00:35:06</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1RZ4cz2EA8.jpg"/>
     </item>
   </channel>
 </rss>
