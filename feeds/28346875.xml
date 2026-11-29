@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 03:38:52 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 03:41:44 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4520,6 +4520,16 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1kK4y1t73b.mp3" length="24658855" type="audio/mpeg"/>
       <itunes:duration>00:51:22</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1kK4y1t73b.jpg"/>
+    </item>
+    <item>
+      <title>【道听途说20】你根本不知道我那天遇到的是人是鬼？！来自于B站小伙伴分享的真实灵异故事！！！</title>
+      <link>https://www.bilibili.com/video/BV1De411p7W9</link>
+      <guid isPermaLink="false">28346875-BV1De411p7W9</guid>
+      <pubDate>Fri, 08 May 2020 01:00:36 +0000</pubDate>
+      <description>本视频内容均属于娱乐向，先赞后看养成习惯、</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1De411p7W9.mp3" length="16521190" type="audio/mpeg"/>
+      <itunes:duration>00:34:25</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1De411p7W9.jpg"/>
     </item>
   </channel>
 </rss>
