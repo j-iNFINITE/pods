@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/667443335?sort_field=pubtime&amp;oid=117649002531426&amp;bvid=BV18ayxzpESN</link>
     <description>吃咩も</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 17:12:47 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 17:16:23 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_667443335.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>吃咩も</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -731,6 +731,24 @@ Goldmund - One
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_667443335/BV1xQFkzmEUx.mp3" length="15480890" type="audio/mpeg"/>
       <itunes:duration>00:32:15</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_667443335/BV1xQFkzmEUx.jpg"/>
+    </item>
+    <item>
+      <title>【请勿打扰43】日本恐怖体验谈：废屋探险惊魂让我留下了心理阴影；穿越多重梦境来嘱咐我的素未谋面的外婆</title>
+      <link>https://www.bilibili.com/video/BV1dp6qBYEKG</link>
+      <guid isPermaLink="false">bili_667443335-BV1dp6qBYEKG</guid>
+      <pubDate>Fri, 30 Jan 2026 12:56:47 +0000</pubDate>
+      <description>*国内的故事如果您愿意授权给我讲述，欢迎投稿到邮箱chichimiemie@163.com（吃吃咩咩的拼音加上163邮箱），只要是恐怖体验和奇闻怪谈，包括不限于神秘力量的都可以。
+*所有故事都是一些传言讨论，网络怪谈，确切的真实性不可推敲无法考证，也请勿迷信，请大家以娱乐吃瓜的心态观看收听，可能世上确实有无法解释的事情，但实事求是才是尊重鬼神的正确心态。
+*本期内容来自日本论坛。由本人整理筛选并且翻译，有部分润色修改，仅供分享不做他用，版权归属于原作者。
+本期故事原贴名《廃屋恐怖症》《なる》
+Aron Bergen - K
+Aron Bergen - Feeling Alone in a Place Full of People
+Goldmund - Door Of Our Home
+Goldmund - One
+高梨康治 - Dance of Death</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_667443335/BV1dp6qBYEKG.mp3" length="15480890" type="audio/mpeg"/>
+      <itunes:duration>00:32:15</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_667443335/BV1dp6qBYEKG.jpg"/>
     </item>
   </channel>
 </rss>
