@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 14:34:49 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 14:38:36 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2467,6 +2467,32 @@ Ryan Amon | Lullaby for Mergo
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1ZD4y1j7fd.mp3" length="18954765" type="audio/mpeg"/>
       <itunes:duration>00:39:29</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1ZD4y1j7fd.jpg"/>
+    </item>
+    <item>
+      <title>【2022跨年故事会】前方核能！8位UP主的恐怖故事接龙</title>
+      <link>https://www.bilibili.com/video/BV1Pe4y1j7vH</link>
+      <guid isPermaLink="false">bili_13577938-BV1Pe4y1j7vH</guid>
+      <pubDate>Sat, 31 Dec 2022 10:30:00 +0000</pubDate>
+      <description>2022年12月31日，转眼间一年又过去了，如果不知道怎么去充满仪式感地度过这个晚上，那么就让8位怪谈UP的故事陪你跨年吧！
+
+@阿茶诡话    你是否有去过荒山野岭的什么地方——比如恐怖的溶洞......沾染了什么可怕的东西带回家里？
+
+@大范小朋友    有时候，我们对言语的不负责，是不是真的会遭到匪夷所思的“天谴”？
+
+@狸狸垣上跑    珍惜眼前每个人，更不要让深爱的身边人被恐怖的东西无情地掠走。
+
+@爱讲故事的劳伦斯    如果你养的动物想要拼命地逃脱它的笼子......你会猜疑是这个房间里有什么东西吗？
+
+@不正经的双黄蛋    两个发生在不同地方的故事，单都告诉我们——独居的你一定要小心谨慎一切暗处的“阿飘”。
+
+@老陈陈逸    行驶在高速路上奔波两地，难免会在路上遇到一些怪异诡谲之事。
+
+@high起来吧喵   日式都市传说！一次假期的旅游，给我带来了一辈子不愿前往海边的心理阴影......
+
+@猫猪神叨叨    有时候，一个不经意间的善举，可能会阴差阳错地将你从古灵精怪手中救出一命！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1Pe4y1j7vH.mp3" length="24215827" type="audio/mpeg"/>
+      <itunes:duration>00:50:27</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1Pe4y1j7vH.jpg"/>
     </item>
   </channel>
 </rss>
