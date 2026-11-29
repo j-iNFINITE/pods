@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 14:08:42 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 14:09:46 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2382,6 +2382,16 @@ Ryan Amon | Lullaby for Mergo
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1Qy4y1f72S.mp3" length="6348699" type="audio/mpeg"/>
       <itunes:duration>00:13:14</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1Qy4y1f72S.jpg"/>
+    </item>
+    <item>
+      <title>【惊悚原图】胆小慎入！我拍下了阿飘留下的痕迹</title>
+      <link>https://www.bilibili.com/video/BV16M411Y7iX</link>
+      <guid isPermaLink="false">bili_13577938-BV16M411Y7iX</guid>
+      <pubDate>Thu, 16 Feb 2023 10:30:00 +0000</pubDate>
+      <description>本期都是些自带图片的投稿，其实还有一些，等我再整理整理给大家吧！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV16M411Y7iX.mp3" length="11216452" type="audio/mpeg"/>
+      <itunes:duration>00:23:22</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV16M411Y7iX.jpg"/>
     </item>
   </channel>
 </rss>
