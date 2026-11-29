@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 09:18:44 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 09:23:24 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1091,6 +1091,16 @@ https://www.reddit.com/r/nosleep/comments/10a5ij3/warnings_to_the_wannabe_crypti
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1gUNGe4E34.mp3" length="8804835" type="audio/mpeg"/>
       <itunes:duration>00:18:21</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1gUNGe4E34.jpg"/>
+    </item>
+    <item>
+      <title>【超长篇】独门惊悚！20世纪灵异悬疑侦探德格朗丹探案集</title>
+      <link>https://www.bilibili.com/video/BV1rePkesEAP</link>
+      <guid isPermaLink="false">bili_13577938-BV1rePkesEAP</guid>
+      <pubDate>Thu, 06 Feb 2025 10:30:00 +0000</pubDate>
+      <description>20世纪美国作家西伯里·奎因曾经塑造了一个红极一时的神秘学侦探角色朱尔斯·德·格朗丹，可纸浆黄金时期的过去，他和这位侦探角色一起消失在了大众视野里。来吧，今晚大范就整理了这颗惊悚推理文学的沧海遗珠，和大家一起侦破诡案！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1rePkesEAP.mp3" length="86277122" type="audio/mpeg"/>
+      <itunes:duration>02:59:45</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1rePkesEAP.jpg"/>
     </item>
   </channel>
 </rss>
