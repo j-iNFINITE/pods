@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 06:41:43 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 06:44:29 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -429,6 +429,16 @@ p.s. 只是个ARG，别抬杠啦！
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1NZAMz4EwM.mp3" length="12356436" type="audio/mpeg"/>
       <itunes:duration>00:25:45</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1NZAMz4EwM.jpg"/>
+    </item>
+    <item>
+      <title>【环球怪谈】成都川大人都知道的校园怪谈？东四教学楼红马甲的夜间传説！</title>
+      <link>https://www.bilibili.com/video/BV1RiPxztEsD</link>
+      <guid isPermaLink="false">bili_13577938-BV1RiPxztEsD</guid>
+      <pubDate>Sat, 07 Mar 2026 04:30:00 +0000</pubDate>
+      <description>這次又是特輯！我和小熊在成都給大家帶來一個成都本地的經典校園怪談！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1RiPxztEsD.mp3" length="480534" type="audio/mpeg"/>
+      <itunes:duration>00:01:00</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1RiPxztEsD.jpg"/>
     </item>
   </channel>
 </rss>
