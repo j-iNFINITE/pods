@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 12:23:44 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 12:27:24 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1871,6 +1871,16 @@ Myuu | Haunted House https://www.youtube.com/watch?v=ddUymkZ5a80
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1iQ4y1E77T.mp3" length="18160016" type="audio/mpeg"/>
       <itunes:duration>00:37:50</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1iQ4y1E77T.jpg"/>
+    </item>
+    <item>
+      <title>【人间怪物】我在日本三年遇到的非人邪物！英国普利茅斯留学的森林惊历</title>
+      <link>https://www.bilibili.com/video/BV1Gg4y1k7RS</link>
+      <guid isPermaLink="false">bili_13577938-BV1Gg4y1k7RS</guid>
+      <pubDate>Thu, 28 Dec 2023 10:30:00 +0000</pubDate>
+      <description>本期主题：怪物。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1Gg4y1k7RS.mp3" length="15777231" type="audio/mpeg"/>
+      <itunes:duration>00:32:52</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1Gg4y1k7RS.jpg"/>
     </item>
   </channel>
 </rss>
