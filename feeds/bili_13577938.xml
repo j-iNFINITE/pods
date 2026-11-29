@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 11:05:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 11:06:47 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1540,6 +1540,16 @@ BV1is4y1y7Tz</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV12J4m137ea.mp3" length="9109945" type="audio/mpeg"/>
       <itunes:duration>00:18:59</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV12J4m137ea.jpg"/>
+    </item>
+    <item>
+      <title>【大洋钟声】来自深海的极致恐惧！克苏鲁灵感来源之作？</title>
+      <link>https://www.bilibili.com/video/BV1Ux4y1H7BM</link>
+      <guid isPermaLink="false">bili_13577938-BV1Ux4y1H7BM</guid>
+      <pubDate>Thu, 23 May 2024 10:30:00 +0000</pubDate>
+      <description>本次分享改编的故事是伯克斯的《大洋钟声》，和大名鼎鼎的《克苏鲁的呼唤》同一年问世，不仅被洛夫克拉夫特高度评价，还一度被误认爲克苏鲁的灵感来源。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1Ux4y1H7BM.mp3" length="15381422" type="audio/mpeg"/>
+      <itunes:duration>00:32:03</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1Ux4y1H7BM.jpg"/>
     </item>
   </channel>
 </rss>
