@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 01:47:55 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 01:51:19 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4094,6 +4094,16 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1Uh411Q7yf.mp3" length="5709422" type="audio/mpeg"/>
       <itunes:duration>00:11:54</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1Uh411Q7yf.jpg"/>
+    </item>
+    <item>
+      <title>【道听途说43·下】豆瓣房间镜像重置，女主人喝农药自杀怨气不散，薛定谔一般的亲戚到底存不存在？</title>
+      <link>https://www.bilibili.com/video/BV1kV411v7Th</link>
+      <guid isPermaLink="false">28346875-BV1kV411v7Th</guid>
+      <pubDate>Sat, 13 Mar 2021 01:00:18 +0000</pubDate>
+      <description>先赞后看，养成习惯</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1kV411v7Th.mp3" length="12296041" type="audio/mpeg"/>
+      <itunes:duration>00:25:37</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1kV411v7Th.jpg"/>
     </item>
   </channel>
 </rss>
