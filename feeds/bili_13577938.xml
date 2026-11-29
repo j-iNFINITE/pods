@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 12:30:58 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 12:34:27 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1892,6 +1892,17 @@ Myuu | Haunted House https://www.youtube.com/watch?v=ddUymkZ5a80
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1Hi4y1a7zU.mp3" length="17184499" type="audio/mpeg"/>
       <itunes:duration>00:35:48</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1Hi4y1a7zU.jpg"/>
+    </item>
+    <item>
+      <title>【民俗奇闻】奶奶带我去的那个民间神坛，贡品竟然是人的...</title>
+      <link>https://www.bilibili.com/video/BV1Wc411B7xY</link>
+      <guid isPermaLink="false">bili_13577938-BV1Wc411B7xY</guid>
+      <pubDate>Thu, 07 Dec 2023 10:30:00 +0000</pubDate>
+      <description>本期主题：民俗。
+最近大范状态不好，暂时不出场，有情他的朋友大胡子老范给大家分享新的故事。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1Wc411B7xY.mp3" length="12112147" type="audio/mpeg"/>
+      <itunes:duration>00:25:14</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1Wc411B7xY.jpg"/>
     </item>
   </channel>
 </rss>
