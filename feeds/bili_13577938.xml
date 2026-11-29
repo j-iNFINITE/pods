@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 11:46:38 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 11:49:46 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1756,6 +1756,16 @@ Myuu | Haunted House https://www.youtube.com/watch?v=ddUymkZ5a80
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1TC411Y7GL.mp3" length="8618418" type="audio/mpeg"/>
       <itunes:duration>00:17:57</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1TC411Y7GL.jpg"/>
+    </item>
+    <item>
+      <title>【异闻电台】太爷爷村里的鸡头人、把我困入梦境的瘦长鬼影？和怪物擦身而过的经历大公开！</title>
+      <link>https://www.bilibili.com/video/BV1wZ421a7rL</link>
+      <guid isPermaLink="false">bili_13577938-BV1wZ421a7rL</guid>
+      <pubDate>Thu, 07 Mar 2024 10:30:00 +0000</pubDate>
+      <description>本期主题：怪物。没错，又是怪物，应大家要求再来一次！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1wZ421a7rL.mp3" length="17422735" type="audio/mpeg"/>
+      <itunes:duration>00:36:18</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1wZ421a7rL.jpg"/>
     </item>
   </channel>
 </rss>
