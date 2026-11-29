@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 09:55:23 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 09:55:50 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1224,6 +1224,16 @@ https://www.reddit.com/r/nosleep/comments/10a5ij3/warnings_to_the_wannabe_crypti
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1vymtYYEu1.mp3" length="14796281" type="audio/mpeg"/>
       <itunes:duration>00:30:49</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1vymtYYEu1.jpg"/>
+    </item>
+    <item>
+      <title>【印斯茅斯】我和古怪陶土女神像之间竟然……德雷斯正统克苏鲁续作！</title>
+      <link>https://www.bilibili.com/video/BV1x5DhYaEKZ</link>
+      <guid isPermaLink="false">bili_13577938-BV1x5DhYaEKZ</guid>
+      <pubDate>Thu, 07 Nov 2024 10:30:00 +0000</pubDate>
+      <description>改编自A.W.德雷斯《印斯茅斯的陶土》，正统克苏鲁世界观续作，发生在阴霾笼罩的印斯茅斯！此外，特别感谢@曹嘉恒Chris  的友情弹奏！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1x5DhYaEKZ.mp3" length="12381103" type="audio/mpeg"/>
+      <itunes:duration>00:25:48</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1x5DhYaEKZ.jpg"/>
     </item>
   </channel>
 </rss>
