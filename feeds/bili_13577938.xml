@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 10:22:02 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 10:25:30 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1358,6 +1358,16 @@ BV1N1421t71x</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1LH4y1F7Ey.mp3" length="4131417" type="audio/mpeg"/>
       <itunes:duration>00:08:36</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1LH4y1F7Ey.jpg"/>
+    </item>
+    <item>
+      <title>【目击症人】21世纪版的《后窗》？一颗人头引发的惊天大案</title>
+      <link>https://www.bilibili.com/video/BV1tw4m167sH</link>
+      <guid isPermaLink="false">bili_13577938-BV1tw4m167sH</guid>
+      <pubDate>Thu, 29 Aug 2024 10:30:00 +0000</pubDate>
+      <description>改编自林伍德·巴克利的同名小説作品。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1tw4m167sH.mp3" length="16802485" type="audio/mpeg"/>
+      <itunes:duration>00:35:00</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1tw4m167sH.jpg"/>
     </item>
   </channel>
 </rss>
