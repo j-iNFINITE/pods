@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 10:41:01 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 10:41:48 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1429,6 +1429,16 @@ BV1is4y1y7Tz</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1Vi421a7ip.mp3" length="30126814" type="audio/mpeg"/>
       <itunes:duration>01:02:46</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1Vi421a7ip.jpg"/>
+    </item>
+    <item>
+      <title>【三伏诡话】从深山冒险到都市骇闻，降暑清凉的恐怖亲历大公开！</title>
+      <link>https://www.bilibili.com/video/BV1dM4m1y7z8</link>
+      <guid isPermaLink="false">bili_13577938-BV1dM4m1y7z8</guid>
+      <pubDate>Thu, 25 Jul 2024 10:30:00 +0000</pubDate>
+      <description>本期就是给大家分享些范友们投稿的故事，给大家清凉一下，毕竟【异闻录】鸽了好久了！它回来了！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1dM4m1y7z8.mp3" length="16896943" type="audio/mpeg"/>
+      <itunes:duration>00:35:12</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1dM4m1y7z8.jpg"/>
     </item>
   </channel>
 </rss>
