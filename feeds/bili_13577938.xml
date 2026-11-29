@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 11:37:30 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 11:41:28 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1694,6 +1694,36 @@ Myuu | Haunted House https://www.youtube.com/watch?v=ddUymkZ5a80
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV14C411t7oZ.mp3" length="160812" type="audio/mpeg"/>
       <itunes:duration>00:00:20</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV14C411t7oZ.jpg"/>
+    </item>
+    <item>
+      <title>【超长篇】怪谈大餐，一次看够！Reddit欧美都市传说大合集！</title>
+      <link>https://www.bilibili.com/video/BV1ux421Q7LG</link>
+      <guid isPermaLink="false">bili_13577938-BV1ux421Q7LG</guid>
+      <pubDate>Thu, 28 Mar 2024 10:30:00 +0000</pubDate>
+      <description>你们喜欢的大合集又来了！这次有彩蛋哦！
+00：02 波士顿的雪夜
+随大雪而来的东西在暗处看着我们
+
+35：52 假姐姐
+不可能之人出现在不该出现之地
+
+44：22 逃离
+纯粹的恶 逃离还是潜入其中
+
+1：12：03 你能躲得起来吗
+是人还是鬼 不一样的赛博恐惧
+
+1：23：13 夜里的超市
+当第一人称都市传说和规则怪谈碰撞
+
+1：32：23 没有脸的夏天
+夏天、诅咒、与家族的秘密
+
+1：51：25 神秘彩蛋
+新老观众都没看过的神秘档案</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1ux421Q7LG.mp3" length="55418360" type="audio/mpeg"/>
+      <itunes:duration>01:55:27</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1ux421Q7LG.jpg"/>
     </item>
   </channel>
 </rss>
