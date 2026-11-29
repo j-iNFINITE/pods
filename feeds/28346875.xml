@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 04:11:38 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 04:15:18 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4630,6 +4630,16 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1w7411w767.mp3" length="20393373" type="audio/mpeg"/>
       <itunes:duration>00:42:29</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1w7411w767.jpg"/>
+    </item>
+    <item>
+      <title>【爱情/高甜剪辑】听❤说</title>
+      <link>https://www.bilibili.com/video/BV1u7411n7kB</link>
+      <guid isPermaLink="false">28346875-BV1u7411n7kB</guid>
+      <pubDate>Sun, 16 Feb 2020 00:25:25 +0000</pubDate>
+      <description>我把温柔设置成了仅你可见</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1u7411n7kB.mp3" length="12549324" type="audio/mpeg"/>
+      <itunes:duration>00:26:09</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1u7411n7kB.jpg"/>
     </item>
   </channel>
 </rss>
