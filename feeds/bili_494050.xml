@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>時雨要</title>
+    <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
+    <description>時雨要</description>
+    <language>zh-cn</language>
+    <lastBuildDate>Sun, 29 Nov 2026 19:09:42 +0000</lastBuildDate>
+    <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
+    <itunes:author>時雨要</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050.jpg"/>
+    <image>
+      <url>https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050.jpg</url>
+      <title>時雨要</title>
+      <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
+    </image>
+    <item>
+      <title>日本统治大明？东洋拿破仑？日本明治时代无脑历史文《丰臣再兴记》介绍·第一回</title>
+      <link>https://www.bilibili.com/video/BV1UjyfzrEQZ</link>
+      <guid isPermaLink="false">bili_494050-BV1UjyfzrEQZ</guid>
+      <pubDate>Tue, 24 Nov 2026 10:56:21 +0000</pubDate>
+      <description>日本统治大明？东洋拿破仑？日本明治时代无脑历史文《丰臣再兴记》介绍·第一回</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1UjyfzrEQZ.mp3" length="9195202" type="audio/mpeg"/>
+      <itunes:duration>00:19:09</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1UjyfzrEQZ.jpg"/>
+    </item>
+  </channel>
+</rss>
