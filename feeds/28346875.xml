@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 02:18:49 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 02:22:38 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4208,6 +4208,17 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1Ef4y1k7Bw.mp3" length="7922098" type="audio/mpeg"/>
       <itunes:duration>00:16:30</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1Ef4y1k7Bw.jpg"/>
+    </item>
+    <item>
+      <title>【道听途说38】2014年春，就是这个女人，把我的表姐逼疯了！深扒豆瓣2016年灵异帖子</title>
+      <link>https://www.bilibili.com/video/BV1Ct4y1r73P</link>
+      <guid isPermaLink="false">28346875-BV1Ct4y1r73P</guid>
+      <pubDate>Fri, 08 Jan 2021 01:00:05 +0000</pubDate>
+      <description>先赞后看，养成习惯。
+如果大家身边有什么细思极恐的故事，又或者是奇闻怪谈欢迎过来投稿，直接b站私信up即可！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1Ct4y1r73P.mp3" length="35928080" type="audio/mpeg"/>
+      <itunes:duration>01:14:51</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1Ct4y1r73P.jpg"/>
     </item>
   </channel>
 </rss>
