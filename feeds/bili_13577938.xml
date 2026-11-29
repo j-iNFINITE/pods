@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 07:39:37 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 07:42:41 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -651,6 +651,17 @@ p.s. 只是个ARG，别抬杠啦！
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1XmCFBaEdN.mp3" length="6932371" type="audio/mpeg"/>
       <itunes:duration>00:14:27</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1XmCFBaEdN.jpg"/>
+    </item>
+    <item>
+      <title>【北极伪人】我们的科考站被极地生物暗中侵入了...</title>
+      <link>https://www.bilibili.com/video/BV1cz2wBtEfT</link>
+      <guid isPermaLink="false">bili_13577938-BV1cz2wBtEfT</guid>
+      <pubDate>Sat, 08 Nov 2025 10:30:00 +0000</pubDate>
+      <description>许久不讲北极怪谈了，2025的该上了。
+改编自I am an arctic researcher for the United States and one of our team members saw things standing in the blizzard。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1cz2wBtEfT.mp3" length="10621696" type="audio/mpeg"/>
+      <itunes:duration>00:22:08</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1cz2wBtEfT.jpg"/>
     </item>
   </channel>
 </rss>
