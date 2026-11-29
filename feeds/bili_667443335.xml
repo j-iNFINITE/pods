@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/667443335?sort_field=pubtime&amp;oid=117649002531426&amp;bvid=BV18ayxzpESN</link>
     <description>吃咩も</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 18:50:55 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 18:53:48 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_667443335.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>吃咩も</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1507,6 +1507,31 @@ Goldmund - One
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_667443335/BV1QVVGzuEte.mp3" length="26151187" type="audio/mpeg"/>
       <itunes:duration>00:54:29</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_667443335/BV1QVVGzuEte.jpg"/>
+    </item>
+    <item>
+      <title>【请勿打扰05】Reddit|NOSLEEP怪谈系列 我的爸爸是把椅子？被退回的包裹里竟然是？我那突然早早下班回家的妻子真的是我的妻子吗？</title>
+      <link>https://www.bilibili.com/video/BV1A4oMY2ED1</link>
+      <guid isPermaLink="false">bili_667443335-BV1A4oMY2ED1</guid>
+      <pubDate>Wed, 16 Apr 2025 11:09:22 +0000</pubDate>
+      <description>*所有故事都是一些传言讨论，网络怪谈，确切的真实性不可推敲无法考证，也请勿迷信，请大家以娱乐吃瓜的心态观看收听，可能世上确实有无法解释的事情，但实事求是才是尊重鬼神的正确心态。
+ *本期内容全部来自REDDIT中NO SLEEP社区的故事，由本人整理筛选并且翻译，有部分润色修改，仅供分享不做他用，版权归属于原作者。
+*本期讲到的故事原贴地址：
+《My Wife Came Home Early》
+https://www.reddit.com/r/nosleep/comments/7z7ci7/my_wife_came_home_early/
+《My Dad is a chair.》
+https://www.reddit.com/r/nosleep/comments/r6cwxv/my_dad_is_a_chair/
+《A Package Marked “Return to sender”》
+https://www.reddit.com/r/nosleep/comments/5j6p8x/a_package_marked_return_to_sender/
+*本期音乐：
+Aron Bergen - K
+Goldmund - Door Of Our Home
+高梨康治 - Day and Night
+増田俊郎 - 不穏
+増田俊郎 - 现象
+増田俊郎 - ナル…シスト</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_667443335/BV1A4oMY2ED1.mp3" length="17391389" type="audio/mpeg"/>
+      <itunes:duration>00:36:14</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_667443335/BV1A4oMY2ED1.jpg"/>
     </item>
   </channel>
 </rss>
