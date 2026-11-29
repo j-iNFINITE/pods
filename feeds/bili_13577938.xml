@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 15:09:34 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 15:10:47 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2672,6 +2672,16 @@ ps：由于投稿人具体信息不便透露，大范统一不透露ID，星叔�
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1fe4y1b7Uy.mp3" length="3088400" type="audio/mpeg"/>
       <itunes:duration>00:06:26</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1fe4y1b7Uy.jpg"/>
+    </item>
+    <item>
+      <title>异闻录#45•下 | 高二住宿的六人间里，似乎多了一个“看不见”的舍友</title>
+      <link>https://www.bilibili.com/video/BV1WS4y1J7Z5</link>
+      <guid isPermaLink="false">bili_13577938-BV1WS4y1J7Z5</guid>
+      <pubDate>Sat, 16 Jul 2022 03:30:00 +0000</pubDate>
+      <description>耶。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1WS4y1J7Z5.mp3" length="13297471" type="audio/mpeg"/>
+      <itunes:duration>00:27:42</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1WS4y1J7Z5.jpg"/>
     </item>
   </channel>
 </rss>
