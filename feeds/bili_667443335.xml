@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/667443335?sort_field=pubtime&amp;oid=117649002531426&amp;bvid=BV18ayxzpESN</link>
     <description>吃咩も</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 17:30:30 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 17:33:51 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_667443335.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>吃咩も</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -822,6 +822,23 @@ Goldmund - One
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_667443335/BV1bti7B9EqX.mp3" length="17606839" type="audio/mpeg"/>
       <itunes:duration>00:36:41</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_667443335/BV1bti7B9EqX.jpg"/>
+    </item>
+    <item>
+      <title>【勿扫旧尘02】间隙女-日本经典都市传说的前世今生</title>
+      <link>https://www.bilibili.com/video/BV1QDvUBLEXQ</link>
+      <guid isPermaLink="false">bili_667443335-BV1QDvUBLEXQ</guid>
+      <pubDate>Thu, 01 Jan 2026 09:28:59 +0000</pubDate>
+      <description>*视频信息来自内外网的网络资料整理结合撰写而来&amp;amp;图片来自网络和AI生成，版权归属原作者。
+*如有错漏请谅解。
+*都市传说请勿轻信，仅供娱乐。
+*视频内因为会讲到怪谈形象可能存在部分令人感到不适的图片。虽然不会突脸也有高能提示但会出现还请做好心理准备。
+*本系列属于加更，不会占请勿打扰系列的排期(＾Ｕ＾)ノ，但也不会每周更。
+本期主要资料来自于：【ずっと見つめている…】都市伝説「隙間女」とは？わずかな隙間から覗く恐怖の視線をやさしく解説！ | ちょげぶろぐ
+本期音乐：岩崎琢 - 人形の館
+阿鲲 - 悬疑感钢琴1</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_667443335/BV1QDvUBLEXQ.mp3" length="3952740" type="audio/mpeg"/>
+      <itunes:duration>00:08:14</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_667443335/BV1QDvUBLEXQ.jpg"/>
     </item>
   </channel>
 </rss>
