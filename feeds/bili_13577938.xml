@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 09:35:54 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 09:39:38 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1146,6 +1146,17 @@ https://www.reddit.com/r/nosleep/comments/10a5ij3/warnings_to_the_wannabe_crypti
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1D36UYcE8L.mp3" length="23556704" type="audio/mpeg"/>
       <itunes:duration>00:49:05</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1D36UYcE8L.jpg"/>
+    </item>
+    <item>
+      <title>【克系恐惧】游戏里走出来的克苏鲁怪谈？灯塔、密教与调查员！</title>
+      <link>https://www.bilibili.com/video/BV1Gck1YFE6i</link>
+      <guid isPermaLink="false">bili_13577938-BV1Gck1YFE6i</guid>
+      <pubDate>Sat, 21 Dec 2024 10:30:00 +0000</pubDate>
+      <description>当他们来临时，必须熄灭吸引他们的火种。我们人类文明是否是潜藏黑暗中的存在虎视眈眈的那座灯塔呢？
+灵感来源：《蠕行的恐惧》游戏。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1Gck1YFE6i.mp3" length="8581846" type="audio/mpeg"/>
+      <itunes:duration>00:17:53</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1Gck1YFE6i.jpg"/>
     </item>
   </channel>
 </rss>
