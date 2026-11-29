@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 07:22:19 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 07:25:43 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -551,6 +551,17 @@ p.s. 只是个ARG，别抬杠啦！
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1rNBaBXEg6.mp3" length="11665549" type="audio/mpeg"/>
       <itunes:duration>00:24:18</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1rNBaBXEg6.jpg"/>
+    </item>
+    <item>
+      <title>【沉默族】我在拍摄纪录片被她强吻，但她的家族其实想拿我做成......</title>
+      <link>https://www.bilibili.com/video/BV1q2BjBzEQR</link>
+      <guid isPermaLink="false">bili_13577938-BV1q2BjBzEQR</guid>
+      <pubDate>Thu, 25 Dec 2025 10:30:00 +0000</pubDate>
+      <description>2025最後的故事屬於SATURDEAD、屬於TOMSKOG！感謝你們全年的陪伴，我們明年再見！
+改編自他的I met the Rikki family。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1q2BjBzEQR.mp3" length="8885076" type="audio/mpeg"/>
+      <itunes:duration>00:18:31</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1q2BjBzEQR.jpg"/>
     </item>
   </channel>
 </rss>
