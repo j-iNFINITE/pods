@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 13:43:47 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 13:44:11 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2246,6 +2246,18 @@ Ryan Amon | Lullaby for Mergo
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV15m4y1J7zu.mp3" length="10623159" type="audio/mpeg"/>
       <itunes:duration>00:22:08</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV15m4y1J7zu.jpg"/>
+    </item>
+    <item>
+      <title>【北极惊魂（上）】我们的阿拉斯加科考似乎放出了冰层里"不干净"的东西...最新Reddit惊悚故事帖</title>
+      <link>https://www.bilibili.com/video/BV1va4y1c7X1</link>
+      <guid isPermaLink="false">bili_13577938-BV1va4y1c7X1</guid>
+      <pubDate>Sat, 01 Jul 2023 10:30:00 +0000</pubDate>
+      <description>我先祝自己生日快乐！今天给大家讲一个改编自REDDIT惊悚帖的北极恐怖故事，我个人是非常钟意这个系列故事的，如果你喜欢，也记得留言告诉我，我们继续做下去。
+
+部分影片素材来源：《The Thing》《The Terror Season 1》</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1va4y1c7X1.mp3" length="8753218" type="audio/mpeg"/>
+      <itunes:duration>00:18:14</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1va4y1c7X1.jpg"/>
     </item>
   </channel>
 </rss>
