@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 08:40:52 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 08:43:58 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -923,6 +923,21 @@ BV1jqKbzGEGp</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1SGE8zhE78.mp3" length="10143551" type="audio/mpeg"/>
       <itunes:duration>00:21:08</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1SGE8zhE78.jpg"/>
+    </item>
+    <item>
+      <title>志怪小说背后的神秘学文化！路易斯安那亡灵传说与黑魔法的秘密丨《向亡者宣誓》怪谭小说文化解析</title>
+      <link>https://www.bilibili.com/video/BV1b9Vhz9EPa</link>
+      <guid isPermaLink="false">bili_13577938-BV1b9Vhz9EPa</guid>
+      <pubDate>Sat, 10 May 2025 13:00:00 +0000</pubDate>
+      <description>20世纪志怪杂志《诡丽幻谭》根据阿萨辛组织的基地名字创建了一个读者的互动板块【鹰巢城】，今天我们以同样的名字创建粉丝向特别系列，来深挖惊悚奇幻杂志背后的文化。
+谁说看怪谈学不到知识的，站出来！！
+文案：@星际靓仔  
+制作：@大范的游戏档案  
+
+BV1S1421d7vd</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1b9Vhz9EPa.mp3" length="2040584" type="audio/mpeg"/>
+      <itunes:duration>00:04:15</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1b9Vhz9EPa.jpg"/>
     </item>
   </channel>
 </rss>
