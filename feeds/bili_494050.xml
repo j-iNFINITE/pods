@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 19:13:02 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 19:13:36 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -34,6 +34,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1M3s66sEjQ.mp3" length="6968942" type="audio/mpeg"/>
       <itunes:duration>00:14:31</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1M3s66sEjQ.jpg"/>
+    </item>
+    <item>
+      <title>社科人文的性压抑时代？欧洲人如何编造出神娼庙妓与性仪式？神圣卖身与圣婚的学术史</title>
+      <link>https://www.bilibili.com/video/BV1SeWU62Evo</link>
+      <guid isPermaLink="false">bili_494050-BV1SeWU62Evo</guid>
+      <pubDate>Sat, 14 Nov 2026 04:05:00 +0000</pubDate>
+      <description>社科人文的性压抑时代？欧洲人如何编造出神娼庙妓与性仪式？神圣卖身与圣婚的学术史</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1SeWU62Evo.mp3" length="7740077" type="audio/mpeg"/>
+      <itunes:duration>00:16:07</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1SeWU62Evo.jpg"/>
     </item>
   </channel>
 </rss>
