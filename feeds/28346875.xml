@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 00:55:45 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 00:56:48 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -3871,6 +3871,16 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV16o4y1X7wu.mp3" length="15864576" type="audio/mpeg"/>
       <itunes:duration>00:33:03</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV16o4y1X7wu.jpg"/>
+    </item>
+    <item>
+      <title>【道听途说51上】村里死去的人竟然复活，还去偷走别人的鞋，被视频拍下整个过程！</title>
+      <link>https://www.bilibili.com/video/BV12V411W7X7</link>
+      <guid isPermaLink="false">28346875-BV12V411W7X7</guid>
+      <pubDate>Fri, 09 Jul 2021 01:00:02 +0000</pubDate>
+      <description>先赞后看，养成习惯</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV12V411W7X7.mp3" length="12161249" type="audio/mpeg"/>
+      <itunes:duration>00:25:20</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV12V411W7X7.jpg"/>
     </item>
   </channel>
 </rss>
