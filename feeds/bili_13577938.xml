@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 07:45:37 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 07:49:50 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -672,6 +672,19 @@ p.s. 只是个ARG，别抬杠啦！
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1gQyBBMEpA.mp3" length="7733807" type="audio/mpeg"/>
       <itunes:duration>00:16:07</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1gQyBBMEpA.jpg"/>
+    </item>
+    <item>
+      <title>【幽灵猎人】这是一位百年前的神秘学侦探...丨卡纳奇怪谈小说超长篇合集</title>
+      <link>https://www.bilibili.com/video/BV1jZspzuEGa</link>
+      <guid isPermaLink="false">bili_13577938-BV1jZspzuEGa</guid>
+      <pubDate>Tue, 28 Oct 2025 10:30:00 +0000</pubDate>
+      <description>這是一位來自20世紀的、也是懸疑文學史最早的探靈偵探之一，為後來的克蘇魯神話、通靈懸疑電影和電視劇等都提供了相當的藉鑒和參考。如今，我們把它從文字的沙海中翻出，以全新風格和視角改編，展現靈異學偵探鼻祖幽靈獵人卡納奇的魅力。
+文案提供：@星际靓仔  
+製作：@一百六十斤的老会长  
+策劃&amp;amp;配音：@大范的怪谈酒馆</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1jZspzuEGa.mp3" length="49854689" type="audio/mpeg"/>
+      <itunes:duration>01:43:52</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1jZspzuEGa.jpg"/>
     </item>
   </channel>
 </rss>
