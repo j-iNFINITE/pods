@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 06:36:34 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 06:36:54 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -384,6 +384,17 @@ p.s. 只是个ARG，别抬杠啦！
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV12HLR66E6u.mp3" length="5384668" type="audio/mpeg"/>
       <itunes:duration>00:11:13</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV12HLR66E6u.jpg"/>
+    </item>
+    <item>
+      <title>半闹鬼的房子丨用黑白漫的方式打开凶宅怪谈！德国亡魂盘踞新泽西？丨经典惊悚小说丨WeirdTales丨UP动画</title>
+      <link>https://www.bilibili.com/video/BV1aTEj67ErR</link>
+      <guid isPermaLink="false">bili_13577938-BV1aTEj67ErR</guid>
+      <pubDate>Wed, 10 Jun 2026 11:35:00 +0000</pubDate>
+      <description>1939年深秋，法国巴黎，特罗布里奇遇到了一位他的同乡：法官普尔苏万，普尔苏万讲述了一件发生在他们家乡哈里森维尔郊区斯科特草地的，怪异凶宅事件——这是一栋“局部闹鬼”的怪房子。
+本期故事改编自曼利·威尔曼的同名作品《半闹鬼的房子》下半部分，属于【特罗布里奇档案】EP.04。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1aTEj67ErR.mp3" length="7444997" type="audio/mpeg"/>
+      <itunes:duration>00:15:31</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1aTEj67ErR.jpg"/>
     </item>
   </channel>
 </rss>
