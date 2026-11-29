@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 13:55:37 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 13:58:54 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2320,6 +2320,17 @@ Ryan Amon | Lullaby for Mergo
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV15a4y1G7wB.mp3" length="6226437" type="audio/mpeg"/>
       <itunes:duration>00:12:58</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV15a4y1G7wB.jpg"/>
+    </item>
+    <item>
+      <title>【林地邪物EP.1】诡谲掉SAN的家族林区！Reddit最佳长篇恐怖帖开启！</title>
+      <link>https://www.bilibili.com/video/BV1ja4y1P7Aj</link>
+      <guid isPermaLink="false">bili_13577938-BV1ja4y1P7Aj</guid>
+      <pubDate>Thu, 27 Apr 2023 10:30:00 +0000</pubDate>
+      <description>这期开始，给大家带来reddit上2020最佳长篇系列帖的改编第一期。
+如果大家喜欢，不要忘记点赞，点赞超过1000我会开始做下一期！如果大家不喜欢，我也会更新其他故事，放心！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1ja4y1P7Aj.mp3" length="5427926" type="audio/mpeg"/>
+      <itunes:duration>00:11:18</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1ja4y1P7Aj.jpg"/>
     </item>
   </channel>
 </rss>
