@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 13:55:05 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 13:55:37 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2310,6 +2310,16 @@ Ryan Amon | Lullaby for Mergo
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1CL411z7ME.mp3" length="5122406" type="audio/mpeg"/>
       <itunes:duration>00:10:40</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1CL411z7ME.jpg"/>
+    </item>
+    <item>
+      <title>【日本妖案】东京市内"女巫猎杀"！尸体犯下连环凶杀案？</title>
+      <link>https://www.bilibili.com/video/BV15a4y1G7wB</link>
+      <guid isPermaLink="false">bili_13577938-BV15a4y1G7wB</guid>
+      <pubDate>Thu, 11 May 2023 10:30:00 +0000</pubDate>
+      <description>本期的故事改编自高也和明的新作《恶徒的救赎》，如果大家喜欢听我讲小说，记得留言告诉我噢！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV15a4y1G7wB.mp3" length="6226437" type="audio/mpeg"/>
+      <itunes:duration>00:12:58</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV15a4y1G7wB.jpg"/>
     </item>
   </channel>
 </rss>
