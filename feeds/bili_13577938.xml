@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 10:41:48 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 10:43:27 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1439,6 +1439,22 @@ BV1is4y1y7Tz</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1dM4m1y7z8.mp3" length="16896943" type="audio/mpeg"/>
       <itunes:duration>00:35:12</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1dM4m1y7z8.jpg"/>
+    </item>
+    <item>
+      <title>【超长篇】克系传説、吸血鬼到悬疑惊案！跨越百年的恐怖奇谭精选大合集</title>
+      <link>https://www.bilibili.com/video/BV1fW421R7pq</link>
+      <guid isPermaLink="false">bili_13577938-BV1fW421R7pq</guid>
+      <pubDate>Thu, 18 Jul 2024 10:30:00 +0000</pubDate>
+      <description>大范讲了这么多久《诡丽幻谭》，就收到了多少次范友们问：什么时候能出大合集啊，睡觉没东西听了。终于！七月！最原汁原味的20世纪恐怖杂志巅峰《诡丽幻谭》的大合集来了！除了整理了之前的几个故事，大范还给老朋友加餐了一个新的经典故事《坟中鼠》。
+
+0：44 坟中鼠
+18：51 虎猫
+55：31 大洋钟声
+1：26：24 蝙蝠钟楼
+1：43：02 马丁海滩的恐怖</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1fW421R7pq.mp3" length="57422684" type="audio/mpeg"/>
+      <itunes:duration>01:59:38</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1fW421R7pq.jpg"/>
     </item>
   </channel>
 </rss>
