@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 06:01:59 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 06:05:21 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -249,6 +249,17 @@ BV1fYNu6uEFH</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1Kjt76YEjb.mp3" length="24265556" type="audio/mpeg"/>
       <itunes:duration>00:50:33</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1Kjt76YEjb.jpg"/>
+    </item>
+    <item>
+      <title>游戏自带“驱邪符纸”！还完美预言日本最残忍分尸悬案？丨真女神转生怪谈丨井之头公园事件丨ATLUS工作室灵异事件</title>
+      <link>https://www.bilibili.com/video/BV13E4Q6KEtp</link>
+      <guid isPermaLink="false">bili_13577938-BV13E4Q6KEtp</guid>
+      <pubDate>Sun, 30 Aug 2026 11:30:00 +0000</pubDate>
+      <description>如果说哪个游戏在诞生之初就让人觉得有点诡异，那《真·女神转生》一定算！本来就涉及大量神话传说元素，工作室还频繁遇到骚灵事件，甚至预言了堪称日本最惊悚的分尸案件？
+制作：@暴躁柠檬鸽子亦</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV13E4Q6KEtp.mp3" length="5701481" type="audio/mpeg"/>
+      <itunes:duration>00:11:53</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV13E4Q6KEtp.jpg"/>
     </item>
   </channel>
 </rss>
