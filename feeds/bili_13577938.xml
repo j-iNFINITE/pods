@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 09:27:31 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 09:31:06 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1111,6 +1111,20 @@ https://www.reddit.com/r/nosleep/comments/10a5ij3/warnings_to_the_wannabe_crypti
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1zPfmYQETV.mp3" length="33750520" type="audio/mpeg"/>
       <itunes:duration>01:10:19</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1zPfmYQETV.jpg"/>
+    </item>
+    <item>
+      <title>【风·雪·夜】2025大寒怪谈特辑！属于深冬的都市传说</title>
+      <link>https://www.bilibili.com/video/BV1XXwueLErk</link>
+      <guid isPermaLink="false">bili_13577938-BV1XXwueLErk</guid>
+      <pubDate>Mon, 20 Jan 2025 13:00:00 +0000</pubDate>
+      <description>我们邀请了几位老朋友一起呈现了这次深冬怪谈传説特辑，在大寒的风雪夜以《风》《雪》《夜》三个故事单元呈现，既是给大家准备的冬天钻被窝睡前故事，也是迟到的2025开年特辑！希望大家喜欢我们这次新尝试，2025不论风雪总能夜归人。
+
+00：00 《风》众人纷纷逃离了这栋刮着古怪妖风的单元楼，为什么...@诡忌剧场  @大范的怪谈酒馆  
+05：16 《雪》我再也出不来了，我被永远困在了那场诡异的冬雪中。@板板志异  
+14：25 《夜》夜间的不速之客，也许带来的不是毛骨悚然，而是寒冷中的温暖。@大小关物语</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1XXwueLErk.mp3" length="12177138" type="audio/mpeg"/>
+      <itunes:duration>00:25:22</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1XXwueLErk.jpg"/>
     </item>
   </channel>
 </rss>
