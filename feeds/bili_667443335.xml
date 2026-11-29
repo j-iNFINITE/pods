@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/667443335?sort_field=pubtime&amp;oid=117649002531426&amp;bvid=BV18ayxzpESN</link>
     <description>吃咩も</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 18:53:48 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 18:56:47 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_667443335.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>吃咩も</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1532,6 +1532,25 @@ Goldmund - Door Of Our Home
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_667443335/BV1A4oMY2ED1.mp3" length="17391389" type="audio/mpeg"/>
       <itunes:duration>00:36:14</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_667443335/BV1A4oMY2ED1.jpg"/>
+    </item>
+    <item>
+      <title>【请勿打扰04】你遇到过现实生活中的病娇吗？无法摆脱的告白 我差点成了前任的殉葬品</title>
+      <link>https://www.bilibili.com/video/BV1GCdnY8E6C</link>
+      <guid isPermaLink="false">bili_667443335-BV1GCdnY8E6C</guid>
+      <pubDate>Tue, 08 Apr 2025 02:21:24 +0000</pubDate>
+      <description>*所有故事都是一些传言讨论，网络怪谈，确切的真实性不可推敲无法考证，也请勿迷信，请大家以娱乐吃瓜的心态观看收听，可能世上确实有无法解释的事情，但实事求是才是尊重鬼神的正确心态。
+ *本期内容全部来自日本论坛2CH帖子，由本人整理并且翻译，有部分润色修改，仅供分享不做他用。
+ *本期故事来源【2chスレ】9年間に渡るメンヘラとの戦いを書いていく
+ *本期音乐：
+川井憲次 - メイン・テーマ-罪
+高梨康治 - Day and Night 
+増田俊郎 - 不穏 
+増田俊郎 - 现象
+増田俊郎 - 密室
+増田俊郎 - ナル…シスト</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_667443335/BV1GCdnY8E6C.mp3" length="18342872" type="audio/mpeg"/>
+      <itunes:duration>00:38:13</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_667443335/BV1GCdnY8E6C.jpg"/>
     </item>
   </channel>
 </rss>
