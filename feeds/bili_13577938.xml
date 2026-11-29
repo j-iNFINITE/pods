@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 06:05:21 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 06:08:35 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -260,6 +260,17 @@ BV1fYNu6uEFH</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV13E4Q6KEtp.mp3" length="5701481" type="audio/mpeg"/>
       <itunes:duration>00:11:53</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV13E4Q6KEtp.jpg"/>
+    </item>
+    <item>
+      <title>内含灵异监控影像！迪士尼最经典的“阴间传说”丨太空山Mr.Oneway丨香港迪士尼小小世界丨东迪都市传说</title>
+      <link>https://www.bilibili.com/video/BV1NMhu6mEHd</link>
+      <guid isPermaLink="false">bili_13577938-BV1NMhu6mEHd</guid>
+      <pubDate>Wed, 26 Aug 2026 11:00:00 +0000</pubDate>
+      <description>今晚我們不講游戲怪談，我們講游樂園怪談！這次帶來兩個迪士尼這麽多年來最經典的都市傳説，如果你們喜歡這個題材，我們以後也繼續帶來更多！
+協助製作：﻿@暗金教徒Kevin</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1NMhu6mEHd.mp3" length="480534" type="audio/mpeg"/>
+      <itunes:duration>00:01:00</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1NMhu6mEHd.jpg"/>
     </item>
   </channel>
 </rss>
