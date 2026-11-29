@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 03:34:35 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 03:35:07 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4490,6 +4490,16 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1ta4y1Y78s.mp3" length="25674078" type="audio/mpeg"/>
       <itunes:duration>00:53:29</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1ta4y1Y78s.jpg"/>
+    </item>
+    <item>
+      <title>【都市传说】慎入 ！长达四年之久的网络怪谈系列，mary和她的诡异怪物们①</title>
+      <link>https://www.bilibili.com/video/BV1Wz4y197iJ</link>
+      <guid isPermaLink="false">28346875-BV1Wz4y197iJ</guid>
+      <pubDate>Fri, 12 Jun 2020 01:00:37 +0000</pubDate>
+      <description>先赞后看，养成习惯</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1Wz4y197iJ.mp3" length="13920021" type="audio/mpeg"/>
+      <itunes:duration>00:29:00</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1Wz4y197iJ.jpg"/>
     </item>
   </channel>
 </rss>
