@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 06:44:29 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 06:48:00 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -439,6 +439,17 @@ p.s. 只是个ARG，别抬杠啦！
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1RiPxztEsD.mp3" length="480534" type="audio/mpeg"/>
       <itunes:duration>00:01:00</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1RiPxztEsD.jpg"/>
+    </item>
+    <item>
+      <title>【异闻电台】来自唐代的中式克苏鲁！崇拜生〇器的神奈川节日？民俗志怪异闻录元宵特辑</title>
+      <link>https://www.bilibili.com/video/BV1AtAdzpEGQ</link>
+      <guid isPermaLink="false">bili_13577938-BV1AtAdzpEGQ</guid>
+      <pubDate>Tue, 03 Mar 2026 11:30:00 +0000</pubDate>
+      <description>过了十五才是真正过完年！这是最后一次和大家说新年好啦，祝大家节日快乐！快来聼故事吧！
+本期剪辑：@叫我-华生-</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1AtAdzpEGQ.mp3" length="19510434" type="audio/mpeg"/>
+      <itunes:duration>00:40:39</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1AtAdzpEGQ.jpg"/>
     </item>
   </channel>
 </rss>
