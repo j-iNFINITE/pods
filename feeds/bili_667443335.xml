@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/667443335?sort_field=pubtime&amp;oid=117649002531426&amp;bvid=BV18ayxzpESN</link>
     <description>吃咩も</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 18:12:14 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 18:12:35 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_667443335.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>吃咩も</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1162,6 +1162,24 @@ Goldmund - One
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_667443335/BV1QcYDz8EmL.mp3" length="15474620" type="audio/mpeg"/>
       <itunes:duration>00:32:14</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_667443335/BV1QcYDz8EmL.jpg"/>
+    </item>
+    <item>
+      <title>【勿扫旧尘01】裂口女-日本经典都市传说的前世今生</title>
+      <link>https://www.bilibili.com/video/BV1ZfYYzoEVx</link>
+      <guid isPermaLink="false">bili_667443335-BV1ZfYYzoEVx</guid>
+      <pubDate>Sat, 16 Aug 2025 05:32:26 +0000</pubDate>
+      <description>*视频信息来自内外网的网络资料整理结合撰写而来&amp;amp;图片来自网络和AI生成，版权归属原作者。
+*如有错漏请谅解。
+*都市传说请勿轻信，仅供娱乐。
+*视频内因为会讲到怪谈形象可能存在部分令人感到不适的图片。虽然不会突脸也有高能提示但会出现还请做好心理准备。
+*本系列属于加更，不会占请勿打扰系列的排期(＾Ｕ＾)ノ，但也不会每周更。
+本期主要资料来自于：https://w.atwiki.jp/aniwotawiki/pages/29129.html
+本期音乐：岩崎琢 - 人形の館
+阿鲲 - 悬疑感钢琴1
+濱本麻央 - 深层の时空</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_667443335/BV1ZfYYzoEVx.mp3" length="4712380" type="audio/mpeg"/>
+      <itunes:duration>00:09:49</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_667443335/BV1ZfYYzoEVx.jpg"/>
     </item>
   </channel>
 </rss>
