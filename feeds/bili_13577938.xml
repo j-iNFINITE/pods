@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 15:41:39 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 15:45:15 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2789,6 +2789,16 @@ ps：由于投稿人具体信息不便透露，大范统一不透露ID，星叔�
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1x341177c2.mp3" length="8090535" type="audio/mpeg"/>
       <itunes:duration>00:16:51</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1x341177c2.jpg"/>
+    </item>
+    <item>
+      <title>卧谈会#1| 大波故事来袭！老陈陈逸在线激情连麦</title>
+      <link>https://www.bilibili.com/video/BV1a3411h7Hy</link>
+      <guid isPermaLink="false">bili_13577938-BV1a3411h7Hy</guid>
+      <pubDate>Thu, 27 Jan 2022 10:30:03 +0000</pubDate>
+      <description>2022.01.22直播录像。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1a3411h7Hy.mp3" length="34181220" type="audio/mpeg"/>
+      <itunes:duration>01:11:13</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1a3411h7Hy.jpg"/>
     </item>
   </channel>
 </rss>
