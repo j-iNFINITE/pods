@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 11:27:09 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 11:33:46 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1664,6 +1664,16 @@ Myuu | Haunted House https://www.youtube.com/watch?v=ddUymkZ5a80
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1mJ4m1H7BM.mp3" length="20214284" type="audio/mpeg"/>
       <itunes:duration>00:42:07</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1mJ4m1H7BM.jpg"/>
+    </item>
+    <item>
+      <title>【虎猫】慎点！监禁、奴役与鞭笞...来自近百年前的重口惊悚小说</title>
+      <link>https://www.bilibili.com/video/BV1S1421d7vd</link>
+      <guid isPermaLink="false">bili_13577938-BV1S1421d7vd</guid>
+      <pubDate>Thu, 18 Apr 2024 10:30:00 +0000</pubDate>
+      <description>本期故事改编自大卫·亨利·凯勒笔下的《虎猫》，可以说是差不多百年前就已经问世的“施虐亚文化+惊悚悬疑”题材的鼻祖级小说，也是当期《诡丽幻谭》杂志的主打。通篇没有怪力乱神，可是却充斥着让人不适的描写和剧情，今晚将给你们听。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1S1421d7vd.mp3" length="17903806" type="audio/mpeg"/>
+      <itunes:duration>00:37:18</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1S1421d7vd.jpg"/>
     </item>
   </channel>
 </rss>
