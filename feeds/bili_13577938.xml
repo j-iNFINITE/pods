@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 05:35:41 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 05:37:05 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -70,6 +70,23 @@ https://youtu.be/90BJbpNM-FU?si=MeMJ2-13Rd0VJh-5</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1fmWv68EyP.mp3" length="10607277" type="audio/mpeg"/>
       <itunes:duration>00:22:06</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1fmWv68EyP.jpg"/>
+    </item>
+    <item>
+      <title>【超长篇】畸形秀、人兽缝合、雪屋凶灵...20世纪CULT级惊悚猎奇怪谈电台丨特罗布里奇档案总集丨WeirdTales丨德格朗丹</title>
+      <link>https://www.bilibili.com/video/BV1jH4x6MEXv</link>
+      <guid isPermaLink="false">bili_13577938-BV1jH4x6MEXv</guid>
+      <pubDate>Tue, 10 Nov 2026 11:30:00 +0000</pubDate>
+      <description>1939年深秋，我为了寻找失踪的老友，毅然决然离开北美，前往气氛紧张压抑的欧洲。在此期间，我遇到了许多老友，他们分享了许多光怪陆离的奇异事件，甚至最后我自己也卷入了一场异象之中...
+故事主角来源于西伯里·奎因《德格朗丹》中角色特罗布里奇；
+故事篇目主要改编自《WeirdTales》杂志志怪小说。
+
+00:00 畸形秀
+31:16 道南的狗群
+1:24:03 半鬧鬼的房子
+1:53:53 嘉維號事件</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1jH4x6MEXv.mp3" length="65577686" type="audio/mpeg"/>
+      <itunes:duration>02:16:37</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1jH4x6MEXv.jpg"/>
     </item>
   </channel>
 </rss>
