@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 04:46:50 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 04:50:18 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4780,6 +4780,16 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1gE41187JZ.mp3" length="20654389" type="audio/mpeg"/>
       <itunes:duration>00:43:02</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1gE41187JZ.jpg"/>
+    </item>
+    <item>
+      <title>【道听途说】胆小的千万别点进来！！从B站搜集而来的惊悚灵异故事合集</title>
+      <link>https://www.bilibili.com/video/BV1gE41117Ac</link>
+      <guid isPermaLink="false">28346875-BV1gE41117Ac</guid>
+      <pubDate>Fri, 25 Oct 2019 04:00:49 +0000</pubDate>
+      <description>【道听途说】胆小的千万别点进来！！从B站搜集而来的惊悚灵异故事合集</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1gE41117Ac.mp3" length="13964534" type="audio/mpeg"/>
+      <itunes:duration>00:29:06</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1gE41117Ac.jpg"/>
     </item>
   </channel>
 </rss>
