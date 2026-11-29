@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/667443335?sort_field=pubtime&amp;oid=117649002531426&amp;bvid=BV18ayxzpESN</link>
     <description>吃咩も</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 19:01:11 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 19:04:41 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_667443335.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>吃咩も</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1584,6 +1584,22 @@ Anti-General - 黑暗童话
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_667443335/BV1U1XuYmEeX.mp3" length="13942180" type="audio/mpeg"/>
       <itunes:duration>00:29:03</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_667443335/BV1U1XuYmEeX.jpg"/>
+    </item>
+    <item>
+      <title>【请勿打扰01】差点被谋杀？的经历；独居时接到的奇怪电话；只有我能听到的声音；中介遇到的怪房子...</title>
+      <link>https://www.bilibili.com/video/BV1poXXYFEqK</link>
+      <guid isPermaLink="false">bili_667443335-BV1poXXYFEqK</guid>
+      <pubDate>Sat, 01 Mar 2025 10:17:49 +0000</pubDate>
+      <description>首期啰嗦一点：
+*hello客人们好，一直以来很喜欢收集观看一些奇闻轶事，恐怖怪谈，所以打算自己也做一个小节目《请勿打扰》， 分享一些我看到的觉得不错的故事，异闻。
+*非全职up，仅为兴趣娱乐，如果流量正常会保持更新，频率大概为每周到两周一更。流量如果太差因为没有太多精力，会随兴趣更新，周期可能会变很长。
+*欢迎友好建议，非常感谢且听劝。但恶言恶语，无故攻击会直接拉黑。
+*本节目所有故事都是一些传言讨论，网络怪谈，封面标题是这类故事的帖子的来源，确切的真实性不可推敲，也请勿迷信，请大家以娱乐吃瓜的心态观看收听，可能世上确实有无法解释的事情，但实事求是才是尊重鬼神的正确心态。
+*本期内容全部来自日本2CH论坛网友的帖子，由本人整理筛选并且翻译，仅供分享。
+《一人暮らしの怖い話》《兄の威厳》《何かが聞こえた》《401号室》《同じ部活にいた外国人》</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_667443335/BV1poXXYFEqK.mp3" length="11727205" type="audio/mpeg"/>
+      <itunes:duration>00:24:26</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_667443335/BV1poXXYFEqK.jpg"/>
     </item>
   </channel>
 </rss>
