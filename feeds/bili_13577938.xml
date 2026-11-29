@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 12:38:32 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 12:41:38 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1924,6 +1924,18 @@ Myuu | Haunted House https://www.youtube.com/watch?v=ddUymkZ5a80
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV14N411T7Gj.mp3" length="2948601" type="audio/mpeg"/>
       <itunes:duration>00:06:09</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV14N411T7Gj.jpg"/>
+    </item>
+    <item>
+      <title>【死灵岛】跨越两代人的噩运，一去不返的洋流！经典克系传说再临</title>
+      <link>https://www.bilibili.com/video/BV1GG411Q7Yh</link>
+      <guid isPermaLink="false">bili_13577938-BV1GG411Q7Yh</guid>
+      <pubDate>Thu, 09 Nov 2023 10:30:00 +0000</pubDate>
+      <description>本期的故事改编自C.A.史密斯《虚境奇谭》中的《纳特的死灵术》！
+原著真的很精彩，喜欢的范友可以看看噢。
+如果你们喜欢听我讲克系故事，别忘了留言告诉我！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1GG411Q7Yh.mp3" length="8233485" type="audio/mpeg"/>
+      <itunes:duration>00:17:09</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1GG411Q7Yh.jpg"/>
     </item>
   </channel>
 </rss>
