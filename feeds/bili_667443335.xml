@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/667443335?sort_field=pubtime&amp;oid=117649002531426&amp;bvid=BV18ayxzpESN</link>
     <description>吃咩も</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 19:00:34 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 19:01:11 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_667443335.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>吃咩も</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1572,6 +1572,18 @@ Anti-General - 黑暗童话
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_667443335/BV1m6ZiYeETn.mp3" length="30652815" type="audio/mpeg"/>
       <itunes:duration>01:03:52</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_667443335/BV1m6ZiYeETn.jpg"/>
+    </item>
+    <item>
+      <title>【请勿打扰02】2CH论坛恐怖体验谈：未知来信牵扯到的怪异家庭 血亲相杀的诅咒背后的真相是什么？还有那些比鬼可怕的人</title>
+      <link>https://www.bilibili.com/video/BV1U1XuYmEeX</link>
+      <guid isPermaLink="false">bili_667443335-BV1U1XuYmEeX</guid>
+      <pubDate>Tue, 18 Mar 2025 02:20:00 +0000</pubDate>
+      <description>*欢迎友好建议，非常感谢且听劝。但恶言恶语，无故攻击会直接拉黑。
+ *所有故事都是一些传言讨论，网络怪谈，确切的真实性不可推敲，也请勿迷信，请大家以娱乐吃瓜的心态观看收听，可能世上确实有无法解释的事情，但实事求是才是尊重鬼神的正确心态。 *本期内容全部来自日本2CH论坛网友的帖子，由本人整理筛选并且翻译，有部分润色修改，仅供分享。
+ 本期故事原标题：《墓石を壊す仕事》《一目惚れしました》《业障》《S 君と俺》《1 通の手紙》</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_667443335/BV1U1XuYmEeX.mp3" length="13942180" type="audio/mpeg"/>
+      <itunes:duration>00:29:03</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_667443335/BV1U1XuYmEeX.jpg"/>
     </item>
   </channel>
 </rss>
