@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 10:05:30 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 10:08:53 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1303,6 +1303,21 @@ BV18Z421J7yW</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1ua2EYoEHS.mp3" length="280767" type="audio/mpeg"/>
       <itunes:duration>00:00:35</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1ua2EYoEHS.jpg"/>
+    </item>
+    <item>
+      <title>【林地邪物EP.1-3】惊典开篇！人外物与异样横生的东北欧林区恐怖怪谈</title>
+      <link>https://www.bilibili.com/video/BV1gb2EYfEbG</link>
+      <guid isPermaLink="false">bili_13577938-BV1gb2EYfEbG</guid>
+      <pubDate>Thu, 10 Oct 2024 13:30:00 +0000</pubDate>
+      <description>不是各位范友说过了太久，已经记不清林地的故事了吗？早期的EP.1-3合集升级版来了！
+改编自：NoSleep板块girl_from_the_crypt的“Warnings to the wannabe cryptid hunters”系列
+
+后续故事：
+BV1N1421t71x
+BV1AoxSeuEZ5</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1gb2EYfEbG.mp3" length="14271115" type="audio/mpeg"/>
+      <itunes:duration>00:29:44</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1gb2EYfEbG.jpg"/>
     </item>
   </channel>
 </rss>
