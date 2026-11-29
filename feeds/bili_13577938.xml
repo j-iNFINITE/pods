@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 06:08:35 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 06:11:56 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -271,6 +271,18 @@ BV1fYNu6uEFH</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1NMhu6mEHd.mp3" length="480534" type="audio/mpeg"/>
       <itunes:duration>00:01:00</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1NMhu6mEHd.jpg"/>
+    </item>
+    <item>
+      <title>1979年平安夜，北美惊现多具“缝合尸”丨人娃娃丨美国悬案丨真探特辑05</title>
+      <link>https://www.bilibili.com/video/BV1xc8y6LEKr</link>
+      <guid isPermaLink="false">bili_13577938-BV1xc8y6LEKr</guid>
+      <pubDate>Sat, 22 Aug 2026 11:30:00 +0000</pubDate>
+      <description>1979年平安夜，内华达太浩湖边惊现一具高挂空中的怪异遗体——曼特与卡特警探开展调查后，发现遗体竟然是由多个不同的人、不同部位缝合而成？更诡异的，是竟然在千里之外也发生了同样的惊悚事件？探案一度陷入僵局，能回答警探的只有不停歇的风。
+灵感来源：阿拉法《梦境之墙·重置版》篇章、Nickbotic小说。
+制作：@叫我-华生-</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1xc8y6LEKr.mp3" length="10858888" type="audio/mpeg"/>
+      <itunes:duration>00:22:37</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1xc8y6LEKr.jpg"/>
     </item>
   </channel>
 </rss>
