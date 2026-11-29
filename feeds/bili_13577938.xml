@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 14:38:36 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 14:39:22 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2493,6 +2493,18 @@ Ryan Amon | Lullaby for Mergo
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1Pe4y1j7vH.mp3" length="24215827" type="audio/mpeg"/>
       <itunes:duration>00:50:27</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1Pe4y1j7vH.jpg"/>
+    </item>
+    <item>
+      <title>【撞客奇闻】丈夫捡了纸人回家，夜里抱着说悄悄话？惊悚经历故事大放送</title>
+      <link>https://www.bilibili.com/video/BV1YM411m7nY</link>
+      <guid isPermaLink="false">bili_13577938-BV1YM411m7nY</guid>
+      <pubDate>Thu, 29 Dec 2022 10:30:00 +0000</pubDate>
+      <description>本期主题：撞客。
+感谢星叔的做客，长视频制作不易啊，大家可要多多支持咱俩噢！
+ps：由于投稿人具体信息不便透露，大范统一不透露ID，星叔则以“小星”指代女生，“小叔”指代男生。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1YM411m7nY.mp3" length="26251706" type="audio/mpeg"/>
+      <itunes:duration>00:54:41</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1YM411m7nY.jpg"/>
     </item>
   </channel>
 </rss>
