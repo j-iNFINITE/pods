@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 00:31:52 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 00:32:41 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -3801,6 +3801,16 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1hA411w7j8.mp3" length="5693957" type="audio/mpeg"/>
       <itunes:duration>00:11:52</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1hA411w7j8.jpg"/>
+    </item>
+    <item>
+      <title>【道听途说53下】儿时的玩伴是残疾人，但似乎真相并不是这样。情侣住酒店，女友被附身？</title>
+      <link>https://www.bilibili.com/video/BV1oA411P7RD</link>
+      <guid isPermaLink="false">28346875-BV1oA411P7RD</guid>
+      <pubDate>Sat, 07 Aug 2021 01:00:15 +0000</pubDate>
+      <description>先赞后看，养成习惯</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1oA411P7RD.mp3" length="11309030" type="audio/mpeg"/>
+      <itunes:duration>00:23:34</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1oA411P7RD.jpg"/>
     </item>
   </channel>
 </rss>
