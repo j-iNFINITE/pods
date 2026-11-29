@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 07:29:08 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 07:31:40 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -574,6 +574,17 @@ p.s. 只是个ARG，别抬杠啦！
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1UuqVB5Efs.mp3" length="8848922" type="audio/mpeg"/>
       <itunes:duration>00:18:26</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1UuqVB5Efs.jpg"/>
+    </item>
+    <item>
+      <title>【独居慎点】我中学到大学独居时，遇见了不计其数的恶性灵异事件...</title>
+      <link>https://www.bilibili.com/video/BV1KzmvB8Ega</link>
+      <guid isPermaLink="false">bili_13577938-BV1KzmvB8Ega</guid>
+      <pubDate>Thu, 18 Dec 2025 10:30:00 +0000</pubDate>
+      <description>投稿人說，在獨居的這些年裏，被那些糾纏她的東西留下了數不清的傷痕。
+2025.12.02直播錄像前半程。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1KzmvB8Ega.mp3" length="9923495" type="audio/mpeg"/>
+      <itunes:duration>00:20:40</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1KzmvB8Ega.jpg"/>
     </item>
   </channel>
 </rss>
