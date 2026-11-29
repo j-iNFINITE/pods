@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 15:39:36 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 15:41:39 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2779,6 +2779,16 @@ ps：由于投稿人具体信息不便透露，大范统一不透露ID，星叔�
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1ar4y167Jn.mp3" length="8205892" type="audio/mpeg"/>
       <itunes:duration>00:17:06</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1ar4y167Jn.jpg"/>
+    </item>
+    <item>
+      <title>异闻录#42•上 | 我和堂妹见到的戏班子里，多出了一个“人”</title>
+      <link>https://www.bilibili.com/video/BV1x341177c2</link>
+      <guid isPermaLink="false">bili_13577938-BV1x341177c2</guid>
+      <pubDate>Thu, 17 Feb 2022 10:30:01 +0000</pubDate>
+      <description>主题：回魂。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1x341177c2.mp3" length="8090535" type="audio/mpeg"/>
+      <itunes:duration>00:16:51</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1x341177c2.jpg"/>
     </item>
   </channel>
 </rss>
