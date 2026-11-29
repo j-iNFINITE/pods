@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 06:32:37 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 06:35:32 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -359,6 +359,18 @@ p.s. 只是个ARG，别抬杠啦！
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1RrTd6TEHD.mp3" length="6088511" type="audio/mpeg"/>
       <itunes:duration>00:12:41</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1RrTd6TEHD.jpg"/>
+    </item>
+    <item>
+      <title>商场内百人路过的弓形尸！非男非女的凶手嫌疑人？丨反弓丨美国20世纪悬案丨真探特集02</title>
+      <link>https://www.bilibili.com/video/BV1A4j46tEjy</link>
+      <guid isPermaLink="false">bili_13577938-BV1A4j46tEjy</guid>
+      <pubDate>Mon, 22 Jun 2026 10:30:00 +0000</pubDate>
+      <description>1993年3月，美國紐約出現了一起讓人瘋狂掉SAN的案子：在人來人往的商場收銀檯附近，竟無人發現一具形體怪異的尸體，甚至報案的嫌疑人還親自報了警。爲何多人經過無人卻在意凶殺事件？爲何尸體形態如此怪異？又爲何嫌疑人的形象在每個目擊證人眼中...都不一樣呢？
+製作：@叫我-华生-  
+*靈感來源：基蒂·吉诺维斯案 &amp;amp; Nickbotic懸疑小說作品。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1A4j46tEjy.mp3" length="1440604" type="audio/mpeg"/>
+      <itunes:duration>00:03:00</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1A4j46tEjy.jpg"/>
     </item>
   </channel>
 </rss>
