@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 10:08:53 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 10:12:25 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1318,6 +1318,26 @@ BV1AoxSeuEZ5</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1gb2EYfEbG.mp3" length="14271115" type="audio/mpeg"/>
       <itunes:duration>00:29:44</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1gb2EYfEbG.jpg"/>
+    </item>
+    <item>
+      <title>【林地邪物EP.5】世代活在林区禁地是什么体验？东北欧森林怪谈！</title>
+      <link>https://www.bilibili.com/video/BV1AoxSeuEZ5</link>
+      <guid isPermaLink="false">bili_13577938-BV1AoxSeuEZ5</guid>
+      <pubDate>Thu, 03 Oct 2024 10:30:00 +0000</pubDate>
+      <description>林地邪物的故事继续！这一期更多的可能是哥特式的惊悚，但是恐怖桥段不多，不过为接下来的暴风雨做了新的铺垫！改编自：NoSleep板块girl_from_the_crypt的“Warnings to the wannabe cryptid hunters”系列
+
+【林地邪物】往期回顾：
+
+BV1ja4y1P7Aj
+
+BV1CL411z7ME
+
+BV1is4y1y7Tz
+
+BV1N1421t71x</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1AoxSeuEZ5.mp3" length="12113393" type="audio/mpeg"/>
+      <itunes:duration>00:25:14</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1AoxSeuEZ5.jpg"/>
     </item>
   </channel>
 </rss>
