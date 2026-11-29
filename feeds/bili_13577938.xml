@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 07:50:25 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 07:53:37 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -695,6 +695,16 @@ p.s. 只是个ARG，别抬杠啦！
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1gPsHz4E1r.mp3" length="8196697" type="audio/mpeg"/>
       <itunes:duration>00:17:05</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1gPsHz4E1r.jpg"/>
+    </item>
+    <item>
+      <title>【湖底物】我们在湖底工程中遇到了无法解释的事情...</title>
+      <link>https://www.bilibili.com/video/BV1gH4gzAEAr</link>
+      <guid isPermaLink="false">bili_13577938-BV1gH4gzAEAr</guid>
+      <pubDate>Mon, 13 Oct 2025 09:30:00 +0000</pubDate>
+      <description>人類最擅長製造謊言，開頭是，中間也是，結尾還是。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1gH4gzAEAr.mp3" length="8514973" type="audio/mpeg"/>
+      <itunes:duration>00:17:44</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1gH4gzAEAr.jpg"/>
     </item>
   </channel>
 </rss>
