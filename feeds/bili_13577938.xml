@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 10:25:30 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 10:29:00 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1368,6 +1368,25 @@ BV1N1421t71x</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1tw4m167sH.mp3" length="16802485" type="audio/mpeg"/>
       <itunes:duration>00:35:00</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1tw4m167sH.jpg"/>
+    </item>
+    <item>
+      <title>【林地邪物EP.4】为了你的性命！绝对不要进入我的家族林区！</title>
+      <link>https://www.bilibili.com/video/BV1N1421t71x</link>
+      <guid isPermaLink="false">bili_13577938-BV1N1421t71x</guid>
+      <pubDate>Thu, 22 Aug 2024 10:30:00 +0000</pubDate>
+      <description>我知道你们盼了很久，我也是一直在纠结要不要……但现在确定了要继续制作这个系列。
+改編自：NoSleep板塊girl_from_the_crypt的“Warnings to the wannabe cryptid hunters: This winter is going to be rough”及其相關系列
+
+【林地邪物】往期回顾：
+
+BV1ja4y1P7Aj
+
+BV1CL411z7ME
+
+BV1is4y1y7Tz</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1N1421t71x.mp3" length="15650798" type="audio/mpeg"/>
+      <itunes:duration>00:32:36</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1N1421t71x.jpg"/>
     </item>
   </channel>
 </rss>
