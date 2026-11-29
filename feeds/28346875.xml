@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 05:03:59 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 05:07:26 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4860,6 +4860,16 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV114411y7Se.mp3" length="5436286" type="audio/mpeg"/>
       <itunes:duration>00:11:19</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV114411y7Se.jpg"/>
+    </item>
+    <item>
+      <title>【道听途说】【睡前读物】B站小伙伴们分享的真实灵异故事</title>
+      <link>https://www.bilibili.com/video/BV1v4411z7tc</link>
+      <guid isPermaLink="false">28346875-BV1v4411z7tc</guid>
+      <pubDate>Wed, 28 Aug 2019 16:18:46 +0000</pubDate>
+      <description>求求你们三连一下吧！！！！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1v4411z7tc.mp3" length="15702199" type="audio/mpeg"/>
+      <itunes:duration>00:32:43</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1v4411z7tc.jpg"/>
     </item>
   </channel>
 </rss>
