@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/667443335?sort_field=pubtime&amp;oid=117649002531426&amp;bvid=BV18ayxzpESN</link>
     <description>吃咩も</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 18:31:26 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 18:34:49 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_667443335.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>吃咩も</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1299,6 +1299,31 @@ Goldmund - One
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_667443335/BV1uj3CzDE6M.mp3" length="11354596" type="audio/mpeg"/>
       <itunes:duration>00:23:39</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_667443335/BV1uj3CzDE6M.jpg"/>
+    </item>
+    <item>
+      <title>【请勿打扰15】日本恐怖体验谈：小时候....遇到了死刑犯宫崎勤......</title>
+      <link>https://www.bilibili.com/video/BV1Z2gzzSEwv</link>
+      <guid isPermaLink="false">bili_667443335-BV1Z2gzzSEwv</guid>
+      <pubDate>Mon, 30 Jun 2025 06:40:07 +0000</pubDate>
+      <description>*所有故事都是一些传言讨论，网络怪谈，确切的真实性不可推敲无法考证，也请勿迷信，请大家以娱乐吃瓜的心态观看收听，可能世上确实有无法解释的事情，但实事求是才是尊重鬼神的正确心态。
+*本期内容来自日本论坛，由本人整理筛选并且翻译，有部分润色修改，仅供分享不做他用，版权归属于原作者。
+*本期讲到的故事原贴名《遭遇》http://anond.hatelabo.jp/20080618134337
+*本期案件信息来源：
+https://zhuanlan.zhihu.com/p/90649203
+https://zh.wikipedia.org/wiki/%E5%AE%AE%E5%B4%8E%E5%8B%A4%E4%BA%8B%E4%BB%B6#
+*新闻视频资料来源：
+https://www.youtube.com/watch?v=uqrwTHMW9dQ
+*本期音乐：
+Aron Bergen - K
+Aron Bergen - Feeling Alone in a Place Full of People
+Goldmund - Door Of Our Home
+Goldmund - One
+高梨康治 - Day and Night
+高梨康治 - Dance of Death
+増田俊郎 - ナル…シスト</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_667443335/BV1Z2gzzSEwv.mp3" length="10086299" type="audio/mpeg"/>
+      <itunes:duration>00:21:01</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_667443335/BV1Z2gzzSEwv.jpg"/>
     </item>
   </channel>
 </rss>
