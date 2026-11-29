@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 14:04:39 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 14:08:13 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2361,6 +2361,16 @@ Ryan Amon | Lullaby for Mergo
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1Fx4y1A7em.mp3" length="7801517" type="audio/mpeg"/>
       <itunes:duration>00:16:15</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1Fx4y1A7em.jpg"/>
+    </item>
+    <item>
+      <title>【夜半茶话】今日目标：吓到在座的各位！晚上就该闲聊“鬼故事”！</title>
+      <link>https://www.bilibili.com/video/BV1io4y1h7Jf</link>
+      <guid isPermaLink="false">bili_13577938-BV1io4y1h7Jf</guid>
+      <pubDate>Sat, 04 Mar 2023 10:30:00 +0000</pubDate>
+      <description>谢谢@逃跑艺术  的再次做客和作画，这一次是个新的尝试，以后希望能够有更多机会和大家一起开【茶话会】呀！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1io4y1h7Jf.mp3" length="18728232" type="audio/mpeg"/>
+      <itunes:duration>00:39:01</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1io4y1h7Jf.jpg"/>
     </item>
   </channel>
 </rss>
