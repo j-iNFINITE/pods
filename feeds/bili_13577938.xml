@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 11:53:40 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 11:57:42 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1786,6 +1786,16 @@ Myuu | Haunted House https://www.youtube.com/watch?v=ddUymkZ5a80
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1Zj421S727.mp3" length="10456609" type="audio/mpeg"/>
       <itunes:duration>00:21:47</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1Zj421S727.jpg"/>
+    </item>
+    <item>
+      <title>【烧脑怪诞】第一人称带你体验年度怪谈！悬疑荒诞的湖边噩梦</title>
+      <link>https://www.bilibili.com/video/BV1PA4m137Lq</link>
+      <guid isPermaLink="false">bili_13577938-BV1PA4m137Lq</guid>
+      <pubDate>Thu, 22 Feb 2024 10:30:00 +0000</pubDate>
+      <description>【奇谈录】的特别企划，大范将和大家分享2023Reddit上NoSleep板块年度恐怖故事单集TOP3！本次故事改编自季军，原帖：https://www.reddit.com/r/nosleep/comments/14bcwmn/that_summer_i_had_no_face/?share_id=tj2pZ3xiGnKsj14yRvII3&amp;amp;utm_content=2&amp;amp;utm_medium=ios_app&amp;amp;utm_name=ioscss&amp;amp;utm_source=share&amp;amp;utm_term=1</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1PA4m137Lq.mp3" length="9572835" type="audio/mpeg"/>
+      <itunes:duration>00:19:57</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1PA4m137Lq.jpg"/>
     </item>
   </channel>
 </rss>
