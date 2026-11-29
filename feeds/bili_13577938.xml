@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 13:11:59 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 13:15:14 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2120,6 +2120,18 @@ Ryan Amon | Lullaby for Mergo
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1RV41137oY.mp3" length="6180052" type="audio/mpeg"/>
       <itunes:duration>00:12:52</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1RV41137oY.jpg"/>
+    </item>
+    <item>
+      <title>【诡画连篇】看完要缩进被窝的一集！夜里访客是白天的暴毙女子？</title>
+      <link>https://www.bilibili.com/video/BV1Zz4y1p72N</link>
+      <guid isPermaLink="false">bili_13577938-BV1Zz4y1p72N</guid>
+      <pubDate>Thu, 10 Aug 2023 10:30:00 +0000</pubDate>
+      <description>本次故事改编自《聊斋志异》中的《尸变》一篇。
+谢谢@幽竹不是竹  献画，希望大家喜欢这个治愈的画风和致郁的小故事！
+我个人总是爱不断尝试新东西新风格，如果你们觉得不错，记得留言告诉我们噢！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1Zz4y1p72N.mp3" length="2837624" type="audio/mpeg"/>
+      <itunes:duration>00:05:55</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1Zz4y1p72N.jpg"/>
     </item>
   </channel>
 </rss>
