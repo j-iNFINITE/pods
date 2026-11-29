@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 08:38:55 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 08:39:47 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -898,6 +898,19 @@ BV1jqKbzGEGp</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1qg7uzEE9p.mp3" length="10884183" type="audio/mpeg"/>
       <itunes:duration>00:22:40</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1qg7uzEE9p.jpg"/>
+    </item>
+    <item>
+      <title>《怪形》原型？20世纪恐怖文学大师超前之作！克系狼人杀丨《大海涡的眷族》德雷斯惊悚悬疑小说</title>
+      <link>https://www.bilibili.com/video/BV1gGJ4zZECv</link>
+      <guid isPermaLink="false">bili_13577938-BV1gGJ4zZECv</guid>
+      <pubDate>Sat, 24 May 2025 13:00:00 +0000</pubDate>
+      <description>本次故事依旧是改编自阿拉法《狂想天外》中的中短篇惊悚作品！几今晚大范带大家翻开早在《怪形》电影诞生几十年前的超前怪异原创怪谭，感受德雷斯超前的脑洞和创意！
+来源出版物：阿拉法《狂想天外》
+原著：【美】德雷斯.W.奥古斯特
+制作：@大范的游戏档案</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1gGJ4zZECv.mp3" length="15155934" type="audio/mpeg"/>
+      <itunes:duration>00:31:34</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1gGJ4zZECv.jpg"/>
     </item>
   </channel>
 </rss>
