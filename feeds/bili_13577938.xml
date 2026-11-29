@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 15:04:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 15:05:36 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2652,6 +2652,16 @@ ps：由于投稿人具体信息不便透露，大范统一不透露ID，星叔�
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1t8411W7Ak.mp3" length="9022584" type="audio/mpeg"/>
       <itunes:duration>00:18:48</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1t8411W7Ak.jpg"/>
+    </item>
+    <item>
+      <title>口袋故事#2丨因为做错了什么，他们家的外公“回来”找他们了...</title>
+      <link>https://www.bilibili.com/video/BV1fe4y1b7Uy</link>
+      <guid isPermaLink="false">bili_13577938-BV1fe4y1b7Uy</guid>
+      <pubDate>Thu, 22 Sep 2022 11:30:00 +0000</pubDate>
+      <description>口袋故事#2丨因为做错了什么，他们家的外公“回来”找他们了...</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1fe4y1b7Uy.mp3" length="3088400" type="audio/mpeg"/>
+      <itunes:duration>00:06:26</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1fe4y1b7Uy.jpg"/>
     </item>
   </channel>
 </rss>
