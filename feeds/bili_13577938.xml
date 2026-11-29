@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 13:48:56 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 13:51:42 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2289,6 +2289,16 @@ Ryan Amon | Lullaby for Mergo
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1Mo4y1u7Lc.mp3" length="28933332" type="audio/mpeg"/>
       <itunes:duration>01:00:17</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1Mo4y1u7Lc.jpg"/>
+    </item>
+    <item>
+      <title>【鸡皮疙瘩】拥有四个家庭的父亲悲凉下场？广州阁楼独居瘆人亲历！</title>
+      <link>https://www.bilibili.com/video/BV14M4y1t7en</link>
+      <guid isPermaLink="false">bili_13577938-BV14M4y1t7en</guid>
+      <pubDate>Thu, 25 May 2023 10:30:00 +0000</pubDate>
+      <description>异闻录改版，这次给大家分享几个新的故事，还多了一位在场听众！看看是你们先被吓到，还是她先被吓到哦！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV14M4y1t7en.mp3" length="15004006" type="audio/mpeg"/>
+      <itunes:duration>00:31:15</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV14M4y1t7en.jpg"/>
     </item>
   </channel>
 </rss>
