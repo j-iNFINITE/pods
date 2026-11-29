@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 06:30:31 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 06:32:37 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -349,6 +349,16 @@ p.s. 只是个ARG，别抬杠啦！
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1fYNu6uEFH.mp3" length="1360774" type="audio/mpeg"/>
       <itunes:duration>00:02:50</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1fYNu6uEFH.jpg"/>
+    </item>
+    <item>
+      <title>灵异事件就发生我现在楼下？冷门韩版天涯传说帖挖掘丨韩国深夜怪谈丨长汉坪拍手女传说丨海云台红伞女人</title>
+      <link>https://www.bilibili.com/video/BV1RrTd6TEHD</link>
+      <guid isPermaLink="false">bili_13577938-BV1RrTd6TEHD</guid>
+      <pubDate>Thu, 09 Jul 2026 11:30:00 +0000</pubDate>
+      <description>沒有什麽比在靈異故事發生的地方講故事更快樂了！我和小熊最近剛剛從首爾看完演唱會后到釜山，這就給大家繼續我們的【44個環球城市怪談】系列！帶來韓國兩座著名城市，它們的冷門靈異傳説。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1RrTd6TEHD.mp3" length="6088511" type="audio/mpeg"/>
+      <itunes:duration>00:12:41</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1RrTd6TEHD.jpg"/>
     </item>
   </channel>
 </rss>
