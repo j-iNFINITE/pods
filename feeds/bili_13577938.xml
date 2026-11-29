@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 08:46:47 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 08:50:41 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -951,6 +951,17 @@ BV1S1421d7vd</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1U1V4zCERe.mp3" length="18305675" type="audio/mpeg"/>
       <itunes:duration>00:38:08</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1U1V4zCERe.jpg"/>
+    </item>
+    <item>
+      <title>特殊族裔才看得到的星球！来自星空的恐怖丨《绿星&amp;血脉》Reddit都市传说</title>
+      <link>https://www.bilibili.com/video/BV1RMGbzXE94</link>
+      <guid isPermaLink="false">bili_13577938-BV1RMGbzXE94</guid>
+      <pubDate>Sat, 03 May 2025 13:00:00 +0000</pubDate>
+      <description>汤姆斯科格系列继续，短柄斧组织归来，新设定公开，带来本期宇宙恐怖与身体恐怖二合一！
+本期特别鸣谢游民星空，速速和大范一块在新游《无星深渊：克苏鲁选集》组舰队暴揍宇宙克系贵物！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1RMGbzXE94.mp3" length="12473263" type="audio/mpeg"/>
+      <itunes:duration>00:25:59</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1RMGbzXE94.jpg"/>
     </item>
   </channel>
 </rss>
