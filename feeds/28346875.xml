@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 04:55:38 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 04:59:04 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4820,6 +4820,16 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV17E411X7Pp.mp3" length="5655094" type="audio/mpeg"/>
       <itunes:duration>00:11:47</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV17E411X7Pp.jpg"/>
+    </item>
+    <item>
+      <title>【道听途说】那些年我所经历的恐怖遇鬼事件！！！来自B站小伙伴的故事分享</title>
+      <link>https://www.bilibili.com/video/BV1DJ411T7sX</link>
+      <guid isPermaLink="false">28346875-BV1DJ411T7sX</guid>
+      <pubDate>Fri, 27 Sep 2019 08:21:09 +0000</pubDate>
+      <description>求求大家素质三连吧</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1DJ411T7sX.mp3" length="12842731" type="audio/mpeg"/>
+      <itunes:duration>00:26:45</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1DJ411T7sX.jpg"/>
     </item>
   </channel>
 </rss>
