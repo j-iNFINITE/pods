@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 11:49:46 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 11:53:04 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1766,6 +1766,16 @@ Myuu | Haunted House https://www.youtube.com/watch?v=ddUymkZ5a80
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1wZ421a7rL.mp3" length="17422735" type="audio/mpeg"/>
       <itunes:duration>00:36:18</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1wZ421a7rL.jpg"/>
+    </item>
+    <item>
+      <title>【骚灵旅行】不知道该害怕还是该笑！阴阳眼下榻台湾垦丁灵异旅馆的奇特经历？</title>
+      <link>https://www.bilibili.com/video/BV1Uy421z7RE</link>
+      <guid isPermaLink="false">bili_13577938-BV1Uy421z7RE</guid>
+      <pubDate>Sat, 02 Mar 2024 10:30:00 +0000</pubDate>
+      <description>啊...我想了一下，如果是我经历了这样的事情，我可能会很无奈但又一直很想笑吧！谁能想到所谓的“灵异地点”会发生 这么有趣的事呢？</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1Uy421z7RE.mp3" length="200727" type="audio/mpeg"/>
+      <itunes:duration>00:00:25</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1Uy421z7RE.jpg"/>
     </item>
   </channel>
 </rss>
