@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 08:50:41 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 08:54:04 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -962,6 +962,20 @@ BV1S1421d7vd</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1RMGbzXE94.mp3" length="12473263" type="audio/mpeg"/>
       <itunes:duration>00:25:59</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1RMGbzXE94.jpg"/>
+    </item>
+    <item>
+      <title>一战怪谈！战壕地底涌出了不明粘稠之物丨《荒》原创怪谈传説</title>
+      <link>https://www.bilibili.com/video/BV1b9LRzfE3V</link>
+      <guid isPermaLink="false">bili_13577938-BV1b9LRzfE3V</guid>
+      <pubDate>Sat, 26 Apr 2025 13:00:00 +0000</pubDate>
+      <description>曾经我和大家讲过二战时期的古怪奇闻，这次带来一篇由我们老范友投递来的一战怪谈《荒》，带大家回到20世纪，开啓一段我从未讲过的新题材怪谈。
+文案：985546152
+制作：@一百六十斤的老会长  
+配音： @大范的游戏档案  
+投稿方式：vancleefchan@foxmail.com</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1b9LRzfE3V.mp3" length="10227352" type="audio/mpeg"/>
+      <itunes:duration>00:21:18</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1b9LRzfE3V.jpg"/>
     </item>
   </channel>
 </rss>
