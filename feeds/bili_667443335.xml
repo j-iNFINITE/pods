@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/667443335?sort_field=pubtime&amp;oid=117649002531426&amp;bvid=BV18ayxzpESN</link>
     <description>吃咩も</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 18:20:45 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 18:24:24 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_667443335.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>吃咩も</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1239,6 +1239,25 @@ Goldmund - One
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_667443335/BV1Zs8DzAEhF.mp3" length="15129595" type="audio/mpeg"/>
       <itunes:duration>00:31:31</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_667443335/BV1Zs8DzAEhF.jpg"/>
+    </item>
+    <item>
+      <title>【请勿打扰18】日本2CH恐怖体验谈：同学家对人体模型的痴迷；半夜的紧急楼梯的低语；生灵的执念投射在我的噩梦中。</title>
+      <link>https://www.bilibili.com/video/BV1UcgBzaExd</link>
+      <guid isPermaLink="false">bili_667443335-BV1UcgBzaExd</guid>
+      <pubDate>Mon, 21 Jul 2025 08:16:14 +0000</pubDate>
+      <description>*所有故事都是一些传言讨论，网络怪谈，确切的真实性不可推敲无法考证，也请勿迷信，请大家以娱乐吃瓜的心态观看收听，可能世上确实有无法解释的事情，但实事求是才是尊重鬼神的正确心态。
+*本期内容来自日本2ch论坛，由本人整理筛选并且翻译，有部分润色修改，仅供分享不做他用，版权归属于原作者。
+*本期讲到的故事原贴名《マネキン》《非常階段》《気持ち悪い経験した話していい？》
+Aron Bergen - K
+Aron Bergen - Feeling Alone in a Place Full of People
+Goldmund - Door Of Our Home
+Goldmund - One
+高梨康治 - Day and Night
+高梨康治 - Dance of Death
+増田俊郎 - ナル…シスト</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_667443335/BV1UcgBzaExd.mp3" length="19373135" type="audio/mpeg"/>
+      <itunes:duration>00:40:22</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_667443335/BV1UcgBzaExd.jpg"/>
     </item>
   </channel>
 </rss>
