@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 06:36:54 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 06:37:38 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -395,6 +395,17 @@ p.s. 只是个ARG，别抬杠啦！
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1aTEj67ErR.mp3" length="7444997" type="audio/mpeg"/>
       <itunes:duration>00:15:31</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1aTEj67ErR.jpg"/>
+    </item>
+    <item>
+      <title>半闹鬼的房子丨1939年初，误入了一幢“局部闹鬼”的房子？丨经典惊悚小说丨WeirdTales</title>
+      <link>https://www.bilibili.com/video/BV1UL7y6QEym</link>
+      <guid isPermaLink="false">bili_13577938-BV1UL7y6QEym</guid>
+      <pubDate>Sat, 06 Jun 2026 13:00:00 +0000</pubDate>
+      <description>大家好，大范我回来了！虽然是早就已经相中的一个故事，但是却用了我从没尝试过的新新风格——我个人把它称为“黑白漫画X文字游戏”质感🕶希望你们喜欢！
+本期故事改编自曼利·威尔曼的同名作品《半闹鬼的房子》上半部分，属于【特罗布里奇档案】EP.03。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1UL7y6QEym.mp3" length="7455237" type="audio/mpeg"/>
+      <itunes:duration>00:15:32</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1UL7y6QEym.jpg"/>
     </item>
   </channel>
 </rss>
