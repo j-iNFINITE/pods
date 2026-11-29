@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/667443335?sort_field=pubtime&amp;oid=117649002531426&amp;bvid=BV18ayxzpESN</link>
     <description>吃咩も</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 18:38:23 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 18:41:52 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_667443335.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>吃咩も</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1341,6 +1341,25 @@ Dance of Death 増田俊郎 - ナル…シスト</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_667443335/BV1EaK6zLEZS.mp3" length="16714504" type="audio/mpeg"/>
       <itunes:duration>00:34:49</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_667443335/BV1EaK6zLEZS.jpg"/>
+    </item>
+    <item>
+      <title>【请勿打扰13】2CH恐怖体验谈：因曾经的朋友的家中太诡异而断绝的友谊；海啸天灾下的隐秘复仇。</title>
+      <link>https://www.bilibili.com/video/BV1TANUz5Eww</link>
+      <guid isPermaLink="false">bili_667443335-BV1TANUz5Eww</guid>
+      <pubDate>Sat, 21 Jun 2025 14:34:27 +0000</pubDate>
+      <description>*所有故事都是一些传言讨论，网络怪谈，确切的真实性不可推敲无法考证，也请勿迷信，请大家以娱乐吃瓜的心态观看收听，可能世上确实有无法解释的事情，但实事求是才是尊重鬼神的正确心态。
+*本期内容全部来自2CH、的故事，由本人整理筛选并且翻译，有部分润色修改，仅供分享不做他用，版权归属于原作者。
+*本期讲到的故事原贴名《家に入れたくない理由》《葬る》
+*本期音乐：
+Aron Bergen - K
+Goldmund - Door Of Our Home
+Goldmund - One
+高梨康治 - Day and Night
+高梨康治 - Dance of Death
+増田俊郎 - ナル…シスト</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_667443335/BV1TANUz5Eww.mp3" length="15364496" type="audio/mpeg"/>
+      <itunes:duration>00:32:01</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_667443335/BV1TANUz5Eww.jpg"/>
     </item>
   </channel>
 </rss>
