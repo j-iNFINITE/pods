@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 13:44:11 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 13:44:38 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2258,6 +2258,16 @@ Ryan Amon | Lullaby for Mergo
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1va4y1c7X1.mp3" length="8753218" type="audio/mpeg"/>
       <itunes:duration>00:18:14</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1va4y1c7X1.jpg"/>
+    </item>
+    <item>
+      <title>【林地邪物EP.3】留在湖面的弟弟发疯傻笑！痴迷林地类人异物？</title>
+      <link>https://www.bilibili.com/video/BV1is4y1y7Tz</link>
+      <guid isPermaLink="false">bili_13577938-BV1is4y1y7Tz</guid>
+      <pubDate>Thu, 22 Jun 2023 10:30:00 +0000</pubDate>
+      <description>这次给大家带来林地怪谈的EP.3，即使你没有看过前两集也没关係，每个故事几乎独立，可以放心观看，感兴趣的话再回头看！也祝大家端午节日快乐！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1is4y1y7Tz.mp3" length="4952924" type="audio/mpeg"/>
+      <itunes:duration>00:10:19</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1is4y1y7Tz.jpg"/>
     </item>
   </channel>
 </rss>
