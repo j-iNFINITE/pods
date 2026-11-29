@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 13:44:38 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 13:45:43 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2268,6 +2268,16 @@ Ryan Amon | Lullaby for Mergo
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1is4y1y7Tz.mp3" length="4952924" type="audio/mpeg"/>
       <itunes:duration>00:10:19</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1is4y1y7Tz.jpg"/>
+    </item>
+    <item>
+      <title>【邪祟入梦】现实版《长梦》?!我在梦中度过了八年人生</title>
+      <link>https://www.bilibili.com/video/BV1So4y1E7RW</link>
+      <guid isPermaLink="false">bili_13577938-BV1So4y1E7RW</guid>
+      <pubDate>Thu, 15 Jun 2023 10:30:00 +0000</pubDate>
+      <description>今晚的故事主题是【梦】。我们每个人都做过噩梦，只是今天故事分享人所经历的噩梦比较特别——但和他们一样的是，生活中那些黑暗邪祟的梦魇，终究被我们的爱和爱我们的人驱散。Love can fight everything。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1So4y1E7RW.mp3" length="11800550" type="audio/mpeg"/>
+      <itunes:duration>00:24:35</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1So4y1E7RW.jpg"/>
     </item>
   </channel>
 </rss>
