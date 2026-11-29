@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 09:51:47 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 09:55:23 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1214,6 +1214,16 @@ https://www.reddit.com/r/nosleep/comments/10a5ij3/warnings_to_the_wannabe_crypti
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1PFByYKEhs.mp3" length="18009968" type="audio/mpeg"/>
       <itunes:duration>00:37:31</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1PFByYKEhs.jpg"/>
+    </item>
+    <item>
+      <title>【白衣女士】欧洲真实案件改编！20世纪荒村孤儿院的黑暗面</title>
+      <link>https://www.bilibili.com/video/BV1vymtYYEu1</link>
+      <guid isPermaLink="false">bili_13577938-BV1vymtYYEu1</guid>
+      <pubDate>Thu, 14 Nov 2024 10:30:00 +0000</pubDate>
+      <description>不论我们多博学，我们对人的心灵知之甚少。一个剧情不是那么出众，却表达了见过恐怖凶案的律师心中真实感受。本次《诡丽幻谭》神探系列，依然由@星际靓仔  提供文案！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1vymtYYEu1.mp3" length="14796281" type="audio/mpeg"/>
+      <itunes:duration>00:30:49</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1vymtYYEu1.jpg"/>
     </item>
   </channel>
 </rss>
