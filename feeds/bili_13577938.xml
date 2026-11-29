@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 08:43:58 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 08:46:47 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -938,6 +938,19 @@ BV1S1421d7vd</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1b9Vhz9EPa.mp3" length="2040584" type="audio/mpeg"/>
       <itunes:duration>00:04:15</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1b9Vhz9EPa.jpg"/>
+    </item>
+    <item>
+      <title>20世纪顶流神秘学侦探！艳遇亡人、巫女诅咒与血誓丨《向亡者宣誓》德格朗丹系列志怪悬疑小说</title>
+      <link>https://www.bilibili.com/video/BV1U1V4zCERe</link>
+      <guid isPermaLink="false">bili_13577938-BV1U1V4zCERe</guid>
+      <pubDate>Thu, 08 May 2025 13:00:00 +0000</pubDate>
+      <description>是那个男人——20世纪享誉欧美的怪奇惊悚杂志《诡丽幻谭》顶流作家西伯裏•奎因笔下的最知名角色德•格朗丹再度归来，这次带来一段浪漫、凄美而忧伤的黑魔法冒险！
+原作：西伯里·奎因《向亡者宣誓》
+改编：@星际靓仔  
+制作：@大范的游戏档案</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1U1V4zCERe.mp3" length="18305675" type="audio/mpeg"/>
+      <itunes:duration>00:38:08</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1U1V4zCERe.jpg"/>
     </item>
   </channel>
 </rss>
