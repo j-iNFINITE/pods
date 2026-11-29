@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 13:42:40 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 13:43:47 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2235,6 +2235,17 @@ Ryan Amon | Lullaby for Mergo
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1e14y1o7kn.mp3" length="6851495" type="audio/mpeg"/>
       <itunes:duration>00:14:16</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1e14y1o7kn.jpg"/>
+    </item>
+    <item>
+      <title>【鬼玩具】宿舍里有百年前的学姐在玩牌？反复闹鬼的武汉恐怖密室</title>
+      <link>https://www.bilibili.com/video/BV15m4y1J7zu</link>
+      <guid isPermaLink="false">bili_13577938-BV15m4y1J7zu</guid>
+      <pubDate>Thu, 06 Jul 2023 10:30:00 +0000</pubDate>
+      <description>本期主题：古怪的玩具。
+扑克、木马、密室逃脱......或者幻想中的儿童玩伴！想象一下你最喜欢的玩具上发生了灵异事件，你还敢玩吗？</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV15m4y1J7zu.mp3" length="10623159" type="audio/mpeg"/>
+      <itunes:duration>00:22:08</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV15m4y1J7zu.jpg"/>
     </item>
   </channel>
 </rss>
