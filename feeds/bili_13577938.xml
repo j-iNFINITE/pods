@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 13:37:41 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 13:39:41 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2213,6 +2213,17 @@ Ryan Amon | Lullaby for Mergo
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1VF41197Cs.mp3" length="12130746" type="audio/mpeg"/>
       <itunes:duration>00:25:16</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1VF41197Cs.jpg"/>
+    </item>
+    <item>
+      <title>【独家事件】真实灵异！南通情侣妖僧缠身？结局反转毁三观</title>
+      <link>https://www.bilibili.com/video/BV15F411R76P</link>
+      <guid isPermaLink="false">bili_13577938-BV15F411R76P</guid>
+      <pubDate>Thu, 13 Jul 2023 10:30:00 +0000</pubDate>
+      <description>非常特别的一期【异闻录】，只给大家带来一个真实事件，就发生在我自己观众身上！
+这个事情或许是在告诉我们，最恶毒莫过人心！也一定要远离邪教、依法办事！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV15F411R76P.mp3" length="5898549" type="audio/mpeg"/>
+      <itunes:duration>00:12:17</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV15F411R76P.jpg"/>
     </item>
   </channel>
 </rss>
