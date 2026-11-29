@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 13:07:43 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 13:08:39 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2098,6 +2098,17 @@ Ryan Amon | Lullaby for Mergo
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1f8411Q7FU.mp3" length="6976682" type="audio/mpeg"/>
       <itunes:duration>00:14:32</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1f8411Q7FU.jpg"/>
+    </item>
+    <item>
+      <title>【多重反转】凶案频发的密室！夜里的谜之脚步声来自伪人二重身？</title>
+      <link>https://www.bilibili.com/video/BV16u411771W</link>
+      <guid isPermaLink="false">bili_13577938-BV16u411771W</guid>
+      <pubDate>Thu, 24 Aug 2023 10:30:00 +0000</pubDate>
+      <description>改编自保罗霍尔特出道巅峰作《第四扇门》。
+这本小说非常有意思，因此本期故事没有给大家透露太多，原著十分精彩，值得大家看看！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV16u411771W.mp3" length="7350539" type="audio/mpeg"/>
+      <itunes:duration>00:15:19</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV16u411771W.jpg"/>
     </item>
   </channel>
 </rss>
