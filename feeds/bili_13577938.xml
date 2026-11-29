@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 13:58:54 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 13:59:43 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2331,6 +2331,16 @@ Ryan Amon | Lullaby for Mergo
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1ja4y1P7Aj.mp3" length="5427926" type="audio/mpeg"/>
       <itunes:duration>00:11:18</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1ja4y1P7Aj.jpg"/>
+    </item>
+    <item>
+      <title>【诡娃回家】怨气惊人!!!小鬼缠身险"失心疯"？</title>
+      <link>https://www.bilibili.com/video/BV1Mk4y1v74j</link>
+      <guid isPermaLink="false">bili_13577938-BV1Mk4y1v74j</guid>
+      <pubDate>Thu, 13 Apr 2023 10:30:00 +0000</pubDate>
+      <description>本期主题：鬼娃回魂。你可见过因为语出不逊，而“小鬼”缠身到心理出问题？！不管真相如何，希望大家“敬鬼神而远之”，投身科学，保护自己！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1Mk4y1v74j.mp3" length="11234006" type="audio/mpeg"/>
+      <itunes:duration>00:23:24</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1Mk4y1v74j.jpg"/>
     </item>
   </channel>
 </rss>
