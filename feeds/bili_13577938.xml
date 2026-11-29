@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 14:27:43 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 14:31:04 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2445,6 +2445,17 @@ Ryan Amon | Lullaby for Mergo
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1v84y1h7J5.mp3" length="20159951" type="audio/mpeg"/>
       <itunes:duration>00:42:00</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1v84y1h7J5.jpg"/>
+    </item>
+    <item>
+      <title>【Reddit灵异】六个月不吃饭的儿子变成了...？每晚出现在家门的神秘公交是？</title>
+      <link>https://www.bilibili.com/video/BV13P4y1k7x6</link>
+      <guid isPermaLink="false">bili_13577938-BV13P4y1k7x6</guid>
+      <pubDate>Thu, 19 Jan 2023 10:30:00 +0000</pubDate>
+      <description>这次还是给大家带来REDDIT上的两则惊悚故事改编。
+也非常感谢【诡忌剧场】，我非常喜欢的动画制作up的参与。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV13P4y1k7x6.mp3" length="5391363" type="audio/mpeg"/>
+      <itunes:duration>00:11:14</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV13P4y1k7x6.jpg"/>
     </item>
   </channel>
 </rss>
