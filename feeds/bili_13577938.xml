@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 13:32:08 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 13:36:11 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2181,6 +2181,27 @@ Ryan Amon | Lullaby for Mergo
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1kV411L7PS.mp3" length="7861703" type="audio/mpeg"/>
       <itunes:duration>00:16:23</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1kV411L7PS.jpg"/>
+    </item>
+    <item>
+      <title>【超长篇】欧美论坛怪谈合集！Reddit惊悚、Fandom灵异、克苏鲁传说...</title>
+      <link>https://www.bilibili.com/video/BV1N8411S7wx</link>
+      <guid isPermaLink="false">bili_13577938-BV1N8411S7wx</guid>
+      <pubDate>Thu, 20 Jul 2023 10:30:00 +0000</pubDate>
+      <description>【世界奇谈录】改版后#9~#18的合集。
+0：00 歌声EP.1
+11：16 歌声EP.2
+20：53 林地邪物EP.1
+31：01 林地邪物EP.2
+40：57 林地邪物EP.3
+50：15 极地模仿者
+1：05：37 断食
+1：10：12 子夜公交
+1：15：26 圣诞林的矿道
+1：27：37 夜勤监控
+1：39：50 掘墓人</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1N8411S7wx.mp3" length="53392303" type="audio/mpeg"/>
+      <itunes:duration>01:51:14</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1N8411S7wx.jpg"/>
     </item>
   </channel>
 </rss>
