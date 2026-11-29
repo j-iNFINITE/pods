@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 15:00:38 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 15:04:00 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2642,6 +2642,16 @@ ps：由于投稿人具体信息不便透露，大范统一不透露ID，星叔�
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1Pd4y1y7eV.mp3" length="8602326" type="audio/mpeg"/>
       <itunes:duration>00:17:55</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1Pd4y1y7eV.jpg"/>
+    </item>
+    <item>
+      <title>异闻录#46丨老营房、战地丛林、破旧基地...细数那些年军旅生活里的奇闻怪谈</title>
+      <link>https://www.bilibili.com/video/BV1t8411W7Ak</link>
+      <guid isPermaLink="false">bili_13577938-BV1t8411W7Ak</guid>
+      <pubDate>Thu, 13 Oct 2022 10:30:00 +0000</pubDate>
+      <description>本期主题：军旅生活。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1t8411W7Ak.mp3" length="9022584" type="audio/mpeg"/>
+      <itunes:duration>00:18:48</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1t8411W7Ak.jpg"/>
     </item>
   </channel>
 </rss>
