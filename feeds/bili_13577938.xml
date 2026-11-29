@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 09:33:35 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 09:35:54 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1136,6 +1136,16 @@ https://www.reddit.com/r/nosleep/comments/10a5ij3/warnings_to_the_wannabe_crypti
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1XpcnerEZL.mp3" length="6904158" type="audio/mpeg"/>
       <itunes:duration>00:14:23</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1XpcnerEZL.jpg"/>
+    </item>
+    <item>
+      <title>【藏地杀机】万字拆解！西藏密宗咒师千里追杀！西伯里笔下最魔幻的强强对决</title>
+      <link>https://www.bilibili.com/video/BV1D36UYcE8L</link>
+      <guid isPermaLink="false">bili_13577938-BV1D36UYcE8L</guid>
+      <pubDate>Sat, 04 Jan 2025 13:00:00 +0000</pubDate>
+      <description>2025新年好！给大家带来可能是最长的一期【德·格朗丹神探系列】作品，包含了正作部分和神秘学知识解析！这样故事+解説也是我和星际靓仔的首次尝试，希望大家喜欢这次影片。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1D36UYcE8L.mp3" length="23556704" type="audio/mpeg"/>
+      <itunes:duration>00:49:05</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1D36UYcE8L.jpg"/>
     </item>
   </channel>
 </rss>
