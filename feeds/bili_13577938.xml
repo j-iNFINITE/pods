@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 06:24:58 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 06:28:17 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -326,6 +326,17 @@ p.s. 只是个ARG，别抬杠啦！
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1Vvg468E2s.mp3" length="5775669" type="audio/mpeg"/>
       <itunes:duration>00:12:02</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1Vvg468E2s.jpg"/>
+    </item>
+    <item>
+      <title>游戏史上的CULT级事件！任天堂卡带背后的网路邪教ARG怪谈丨月之子丨电玩怪谈Moon Children丨BEN drowned后续</title>
+      <link>https://www.bilibili.com/video/BV1gbN96DEEm</link>
+      <guid isPermaLink="false">bili_13577938-BV1gbN96DEEm</guid>
+      <pubDate>Thu, 16 Jul 2026 11:30:00 +0000</pubDate>
+      <description>著名的塞爾達游戲靈異事件《溺死的本Ben Drowned》大家可能都或多或少聽過，但是在那之後的故事你們瞭解嗎？是否知道，它後來還發展成了一個十幾年前的ARG集體網頁解謎呢？
+如今那個網頁已經無法再復原，大範從檔案網站仍然成功搜集到了這個事件的資料，整合了主要部分和大家分享——這就是Moon Children月之子怪談。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1gbN96DEEm.mp3" length="7463806" type="audio/mpeg"/>
+      <itunes:duration>00:15:33</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1gbN96DEEm.jpg"/>
     </item>
   </channel>
 </rss>
