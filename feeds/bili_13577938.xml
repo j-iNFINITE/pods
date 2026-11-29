@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 08:57:57 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 08:59:46 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1000,6 +1000,16 @@ BV1S1421d7vd</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1nqdPY8EDk.mp3" length="6398010" type="audio/mpeg"/>
       <itunes:duration>00:13:20</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1nqdPY8EDk.jpg"/>
+    </item>
+    <item>
+      <title>温迪戈背后的古神传说？祖父与林中之屋的惊悚风声丨《门户彼方》克苏鲁神话怪谈</title>
+      <link>https://www.bilibili.com/video/BV1gbZpYvEbr</link>
+      <guid isPermaLink="false">bili_13577938-BV1gbZpYvEbr</guid>
+      <pubDate>Thu, 03 Apr 2025 13:00:00 +0000</pubDate>
+      <description>许久未见的克苏鲁神话怪谭系列回来了！这次带来改编自A.W.德雷斯《门户彼方》的影片...什么？原来温迪戈也是上古的旧日支配者？！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1gbZpYvEbr.mp3" length="15454774" type="audio/mpeg"/>
+      <itunes:duration>00:32:12</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1gbZpYvEbr.jpg"/>
     </item>
   </channel>
 </rss>
