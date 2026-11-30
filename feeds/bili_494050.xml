@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 14:46:11 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 14:49:18 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -574,6 +574,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1gh6cBpE9w.mp3" length="7460044" type="audio/mpeg"/>
       <itunes:duration>00:15:32</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1gh6cBpE9w.jpg"/>
+    </item>
+    <item>
+      <title>行会并非中世纪特色？农村手工业匹敌城市？神圣罗马帝国施瓦本帝国城市·奥格斯堡和乌尔姆的纺织业经济史</title>
+      <link>https://www.bilibili.com/video/BV1eSkjBGE7T</link>
+      <guid isPermaLink="false">bili_494050-BV1eSkjBGE7T</guid>
+      <pubDate>Tue, 20 Jan 2026 11:57:09 +0000</pubDate>
+      <description>行会并非中世纪特色？农村手工业匹敌城市？神圣罗马帝国施瓦本帝国城市·奥格斯堡和乌尔姆的纺织业经济史</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1eSkjBGE7T.mp3" length="6634157" type="audio/mpeg"/>
+      <itunes:duration>00:13:49</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1eSkjBGE7T.jpg"/>
     </item>
   </channel>
 </rss>
