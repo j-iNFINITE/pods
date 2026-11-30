@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 16:10:38 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 16:11:36 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -932,6 +932,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV17ZG2zVEzj.mp3" length="6810543" type="audio/mpeg"/>
       <itunes:duration>00:14:11</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV17ZG2zVEzj.jpg"/>
+    </item>
+    <item>
+      <title>全网唯一·详解八百比丘尼传说：日本民俗故事生成与历史·兼论人鱼观</title>
+      <link>https://www.bilibili.com/video/BV1AqLBziE8m</link>
+      <guid isPermaLink="false">bili_494050-BV1AqLBziE8m</guid>
+      <pubDate>Sun, 27 Apr 2025 11:59:59 +0000</pubDate>
+      <description>久违更新一期文化民俗类，其实稿子很早就有初稿了，一直没做成视频。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1AqLBziE8m.mp3" length="6136367" type="audio/mpeg"/>
+      <itunes:duration>00:12:47</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1AqLBziE8m.jpg"/>
     </item>
   </channel>
 </rss>
