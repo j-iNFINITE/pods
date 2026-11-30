@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 18:02:39 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 18:05:35 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1342,6 +1342,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV18M4m127k8.mp3" length="8642250" type="audio/mpeg"/>
       <itunes:duration>00:18:00</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV18M4m127k8.jpg"/>
+    </item>
+    <item>
+      <title>成为圣徒的中世纪皇帝：12世纪查理曼在神圣罗马帝国的封圣事件与霍亨施陶芬王朝的统治</title>
+      <link>https://www.bilibili.com/video/BV111421C7vZ</link>
+      <guid isPermaLink="false">bili_494050-BV111421C7vZ</guid>
+      <pubDate>Thu, 27 Jun 2024 10:35:00 +0000</pubDate>
+      <description>成为圣徒的中世纪皇帝：12世纪查理曼在神圣罗马帝国的封圣事件与霍亨施陶芬王朝的统治</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV111421C7vZ.mp3" length="6323203" type="audio/mpeg"/>
+      <itunes:duration>00:13:10</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV111421C7vZ.jpg"/>
     </item>
   </channel>
 </rss>
