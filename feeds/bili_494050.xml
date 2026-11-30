@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 14:18:34 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 14:19:27 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -454,6 +454,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1w2d8BfEge.mp3" length="13121092" type="audio/mpeg"/>
       <itunes:duration>00:27:20</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1w2d8BfEge.jpg"/>
+    </item>
+    <item>
+      <title>革新穿越者？残忍大魔王？“日本曹操”织田信长的形象演变·日本战国武将的真相</title>
+      <link>https://www.bilibili.com/video/BV1TtD4B2EiR</link>
+      <guid isPermaLink="false">bili_494050-BV1TtD4B2EiR</guid>
+      <pubDate>Thu, 09 Apr 2026 11:32:54 +0000</pubDate>
+      <description>革新穿越者？残忍大魔王？“日本曹操”织田信长的形象演变·日本战国武将的真相</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1TtD4B2EiR.mp3" length="6189866" type="audio/mpeg"/>
+      <itunes:duration>00:12:54</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1TtD4B2EiR.jpg"/>
     </item>
   </channel>
 </rss>
