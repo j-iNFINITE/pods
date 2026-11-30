@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 19:12:52 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 19:13:40 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1572,6 +1572,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1Fg4y1C7EE.mp3" length="5105270" type="audio/mpeg"/>
       <itunes:duration>00:10:38</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1Fg4y1C7EE.jpg"/>
+    </item>
+    <item>
+      <title>选举还是继承？中世纪前期神圣罗马帝国君主诞生程序与选帝侯前史</title>
+      <link>https://www.bilibili.com/video/BV1RN4y1h7P1</link>
+      <guid isPermaLink="false">bili_494050-BV1RN4y1h7P1</guid>
+      <pubDate>Fri, 15 Dec 2023 13:26:21 +0000</pubDate>
+      <description>这期开始整选帝侯，还请大家多多支持！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1RN4y1h7P1.mp3" length="10222553" type="audio/mpeg"/>
+      <itunes:duration>00:21:18</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1RN4y1h7P1.jpg"/>
     </item>
   </channel>
 </rss>
