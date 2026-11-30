@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 19:58:20 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 20:01:34 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1762,6 +1762,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV18o4y1s7zZ.mp3" length="4917397" type="audio/mpeg"/>
       <itunes:duration>00:10:15</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV18o4y1s7zZ.jpg"/>
+    </item>
+    <item>
+      <title>江户时代的自来也、石川五右卫门故事——日本忍者史（五）</title>
+      <link>https://www.bilibili.com/video/BV1Nu4y1F7ex</link>
+      <guid isPermaLink="false">bili_494050-BV1Nu4y1F7ex</guid>
+      <pubDate>Sun, 19 Feb 2023 08:41:43 +0000</pubDate>
+      <description>这期讲讲石川五右卫门和自来也，两个典型的与文艺作品关系密切的人物</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1Nu4y1F7ex.mp3" length="5043621" type="audio/mpeg"/>
+      <itunes:duration>00:10:30</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1Nu4y1F7ex.jpg"/>
     </item>
   </channel>
 </rss>
