@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 23:37:46 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 23:41:12 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1242,6 +1242,34 @@ BGM：0:29 Hideyuki Hashimoto – Shizuku
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1cmKEzREHs.mp3" length="16248689" type="audio/mpeg"/>
       <itunes:duration>00:33:51</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1cmKEzREHs.jpg"/>
+    </item>
+    <item>
+      <title>日式恐怖超短篇4则-自杀公寓|老奶奶的呼喊|死于车祸的家庭|送信</title>
+      <link>https://www.bilibili.com/video/BV195NJzGEr8</link>
+      <guid isPermaLink="false">bili_96609715-BV195NJzGEr8</guid>
+      <pubDate>Wed, 18 Jun 2025 13:00:00 +0000</pubDate>
+      <description>原文：https://nazolog.com/blog-entry-2916.html
+http://kowabana.jp/stories/19244
+http://occugaku.com/archives/39980994.html
+https://fumibako.com/kowai/story/1/4.html
+BGM：0:33 濱本麻央 - Mind of frenzy
+2:21 山岡晃 - The Suicidal Clock Chime
+4:04 佐藤史朗 - Gloom 伽椰子テーマ～暗がりにいたもの
+5:07 羽毛田丈史 - 霊魂の交わり
+5:23 三澤康広 - ぎゃああああ
+6:42 Two Steps From Hell – Crawlspace
+8:30 佐藤史朗 - Something 何かいる
+10:26 川井憲次 - 祟り
+12:19 ARTERY VEIN - 不稳 A Ver
+13:15 羽毛田丈史 - 霊魂の交わり
+13:26 Ennio Morricone - Icy Fusion Fizzles (alternate)
+14:56 オムニバス - EV09-3 Conversation with Luka B
+15:25 佐藤史朗 - Distant Trace 遠い面影～ねじれた時空間
+17:13 羽毛田丈史 - 順子の運命
+21:34 Danny Bensi,Saunder Jurriaans - Back to Jane</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV195NJzGEr8.mp3" length="11019384" type="audio/mpeg"/>
+      <itunes:duration>00:22:57</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV195NJzGEr8.jpg"/>
     </item>
   </channel>
 </rss>
