@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 23:24:48 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 23:28:16 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1091,6 +1091,31 @@ BGM：0:21 ゴンチチ - Morning My Home
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1c44izRE3V.mp3" length="21385190" type="audio/mpeg"/>
       <itunes:duration>00:44:33</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1c44izRE3V.jpg"/>
+    </item>
+    <item>
+      <title>半梦半醒间，“切肉刀老妈”问你话，务必如实回答——CreepyPasta都市传说</title>
+      <link>https://www.bilibili.com/video/BV1MHxez4E5w</link>
+      <guid isPermaLink="false">bili_96609715-BV1MHxez4E5w</guid>
+      <pubDate>Wed, 08 Oct 2025 13:00:00 +0000</pubDate>
+      <description>原文：https://creepypasta.fandom.com/wiki/The_Legend_of_Ol%27_Mother_Cleaver
+作者：Shadowswimmer77
+BGM：1:12 Gustavo Santaolalla - Left Behind (Together)
+4:33 the tumbled sea - summer vi
+6:36 Daniel Licht - Welcome to Devil&amp;#39;s Pit
+9:17 Doll Opening-Joseph Bishara
+10:35 张卫帆 – Paranoid
+11:53 濱本麻央 - Mind of frenzy
+13:51 Skyler McGlothlin - Theme of Despair
+17:39 梶浦由記 - 空の境界 Vol.7 殺人考察(後) M13
+18:41 Colin Stetson - Book Burning
+21:14 Ninja Tracks - Lights In The Sky
+24:33 Danny Bensi,Saunder Jurriaans - Face Cloth
+25:58 梶浦由記 - 空の境界 Vol.7 殺人考察(後) M13
+27:06 Mark Korven - Foster The Children
+28:16 Gustavo Santaolalla - Forgotten Memories</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1MHxez4E5w.mp3" length="14113745" type="audio/mpeg"/>
+      <itunes:duration>00:29:24</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1MHxez4E5w.jpg"/>
     </item>
   </channel>
 </rss>
