@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 13:27:28 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 13:30:38 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -234,6 +234,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1Bpg36WELh.mp3" length="7133200" type="audio/mpeg"/>
       <itunes:duration>00:14:52</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1Bpg36WELh.jpg"/>
+    </item>
+    <item>
+      <title>详解中世纪手工业者的夜生活、生产、军事活动：汉萨同盟城市案例·神圣罗马帝国的经济社会史</title>
+      <link>https://www.bilibili.com/video/BV1KKuj62Ezh</link>
+      <guid isPermaLink="false">bili_494050-BV1KKuj62Ezh</guid>
+      <pubDate>Sun, 09 Aug 2026 03:22:31 +0000</pubDate>
+      <description>详解中世纪手工业者的夜生活、生产、军事活动：汉萨同盟城市案例·神圣罗马帝国的经济社会史</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1KKuj62Ezh.mp3" length="6067822" type="audio/mpeg"/>
+      <itunes:duration>00:12:38</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1KKuj62Ezh.jpg"/>
     </item>
   </channel>
 </rss>
