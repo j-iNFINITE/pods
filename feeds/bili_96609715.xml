@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 22:40:10 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 22:40:39 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -630,6 +630,28 @@ BGM：0:33 ゴンチチ - 子供の時間
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1rB9VBGEZB.mp3" length="12719015" type="audio/mpeg"/>
       <itunes:duration>00:26:30</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1rB9VBGEZB.jpg"/>
+    </item>
+    <item>
+      <title>日本怪谈-阴阳眼试胆广岛县著名灵异地点“符咒之家”</title>
+      <link>https://www.bilibili.com/video/BV13cQmBUE1p</link>
+      <guid isPermaLink="false">bili_96609715-BV13cQmBUE1p</guid>
+      <pubDate>Wed, 25 Mar 2026 13:00:00 +0000</pubDate>
+      <description>原文：https://fumibako.com/kowai/story/1/193.html
+BGM：0:28 川井憲次 - 奇怪
+3:58 羽毛田丈史 - 誰もいない研究室
+5:41 张卫帆 - Haunted by the Past
+7:44 中山真斗 - Portrait In Blue
+8:49 神前暁 - 怪谈の恐怖
+9:44 Carter Burwell - Rabbi Sting
+10:13 羽毛田丈史 - 霊魂の交わり &amp;amp; 羽毛田丈史 - そして回路は
+11:51 Doll Opening-Joseph Bishara
+12:56 Proyecto Oniric - Hidden Track G324
+14:50 菅野よう子 - つぼみ
+15:40 冷水ひとみ - 屍人ノ巣I
+20:28 Bobby Krlic - Prophesy</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV13cQmBUE1p.mp3" length="10063930" type="audio/mpeg"/>
+      <itunes:duration>00:20:58</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV13cQmBUE1p.jpg"/>
     </item>
   </channel>
 </rss>
