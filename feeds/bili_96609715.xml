@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 21:52:33 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 21:55:39 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -102,6 +102,27 @@ BGM：0:16 Robert Haigh - Cage of Shadows
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV123x26rEwZ.mp3" length="7005931" type="audio/mpeg"/>
       <itunes:duration>00:14:36</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV123x26rEwZ.jpg"/>
+    </item>
+    <item>
+      <title>一段视频证据，揭露尼斯湖水怪的秘密---CreepyPasta哥特悬疑恐怖故事</title>
+      <link>https://www.bilibili.com/video/BV11JYT6EEHG</link>
+      <guid isPermaLink="false">bili_96609715-BV11JYT6EEHG</guid>
+      <pubDate>Thu, 10 Sep 2026 12:00:01 +0000</pubDate>
+      <description>原文：https://www.creepypasta.com/the-james-currie-film/
+作者：Alex McIntosh
+BGM：0:25 細野晴臣 - Shota &amp;amp; Yuri 2
+1:11 Nox Arcana - Ghost at the Gate
+4:27 Tobias Lilja - Lure of the Maw
+7:52 Dismal - Niveàre
+12:50 Ben Salisbury; Suvi-Eeva Äikäs - Untethered
+16:24 Ben Salisbury; Suvi-Eeva Äikäs - Search Party
+19:18 Marc Streitenfeld - Grandmother&amp;#39;s Equation
+22:05 Samuel Laflamme - I Thought We Were All Dead
+25:42 Samuel Laflamme - Welcome to the Asylum
+27:24 Petri Alanko - Waking Up to a Nightmare</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV11JYT6EEHG.mp3" length="14142375" type="audio/mpeg"/>
+      <itunes:duration>00:29:28</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV11JYT6EEHG.jpg"/>
     </item>
     <item>
       <title>俄罗斯克系恐怖佳作《拼齐碎片》上集---我接了个拼拼图的工作，那些画面和雇主似乎都不太对劲</title>
