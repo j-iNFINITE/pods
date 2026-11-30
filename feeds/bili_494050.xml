@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 21:14:33 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 21:14:50 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2076,6 +2076,16 @@ ZDF纪录片《德国人（Die Deutschen）》片段来自b站：BV16s411Q7  （
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1244y1k79w.mp3" length="5920916" type="audio/mpeg"/>
       <itunes:duration>00:12:20</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1244y1k79w.jpg"/>
+    </item>
+    <item>
+      <title>神圣罗马帝国内的异类——迪特马尔申农民共和国史：危机与胜利</title>
+      <link>https://www.bilibili.com/video/BV1Zo4y1U7bX</link>
+      <guid isPermaLink="false">bili_494050-BV1Zo4y1U7bX</guid>
+      <pubDate>Thu, 19 Aug 2021 12:55:12 +0000</pubDate>
+      <description>迪特马尔申系列第二回。恳请各位朋友三连支持！！！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1Zo4y1U7bX.mp3" length="5996568" type="audio/mpeg"/>
+      <itunes:duration>00:12:30</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1Zo4y1U7bX.jpg"/>
     </item>
   </channel>
 </rss>
