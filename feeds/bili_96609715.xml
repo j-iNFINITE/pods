@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 22:48:45 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 22:52:18 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -728,6 +728,33 @@ BGM：0:38 JD Mayer - Cause and Effect
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1wNFozjEvw.mp3" length="18095642" type="audio/mpeg"/>
       <itunes:duration>00:37:42</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1wNFozjEvw.jpg"/>
+    </item>
+    <item>
+      <title>我们捡到一只狼崽，它以为自己是人--Reddit恐怖故事</title>
+      <link>https://www.bilibili.com/video/BV1cAFFzHE4P</link>
+      <guid isPermaLink="false">bili_96609715-BV1cAFFzHE4P</guid>
+      <pubDate>Wed, 04 Feb 2026 12:58:28 +0000</pubDate>
+      <description>原文：https://www.reddit.com/r/nosleep/comments/1ql71kv/she_thinks_shes_people/
+作者：Saturdead
+BGM：0:20 V.A. - 悠久の月
+2:35 Pocket Mirror Sound Team - Minuten ~ Sekund？r
+5:29 ミツキヨ M2U - Feast of Spring
+8:45 John Morris - The Elephant Man Theme
+12:59 Gustavo Santaolalla - All Gone (Seasons)
+15:30 オムニバス - EV14-2 Confrontation with Jeanne B
+16:16 Doll Opening-Joseph Bishara
+16:58 Colin Stetson - Second Séance Pt. 1
+18:29 Ben Frost - It Was a Mother
+21:59 Gustavo Santaolalla - All Gone (Reunion)
+24:07 Samuel Laflamme - Let’s Step Back into Class, Please
+27:28 Joseph Bishara - Hallway Twins
+28:10 Mark Korven - Follow The Goat
+29:26 Thom Yorke - An Audition
+31:07 Ben Salisbury; Suvi-Eeva Äikäs - She Tricks Me
+33:19 Gustavo Santaolalla - Shadows</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1cAFFzHE4P.mp3" length="16454944" type="audio/mpeg"/>
+      <itunes:duration>00:34:17</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1cAFFzHE4P.jpg"/>
     </item>
   </channel>
 </rss>
