@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 14:08:27 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 14:09:26 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -414,6 +414,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1GudgBpENg.mp3" length="6497066" type="audio/mpeg"/>
       <itunes:duration>00:13:32</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1GudgBpENg.jpg"/>
+    </item>
+    <item>
+      <title>为何欧洲会有女君王？皇后加冕流程是什么样的？以神圣罗马帝国的皇后加冕为脉络剖析欧洲历史</title>
+      <link>https://www.bilibili.com/video/BV1pG9yBhE8K</link>
+      <guid isPermaLink="false">bili_494050-BV1pG9yBhE8K</guid>
+      <pubDate>Sun, 03 May 2026 10:55:00 +0000</pubDate>
+      <description>为何欧洲会有女君王？皇后加冕流程是什么样的？以神圣罗马帝国的皇后加冕为脉络剖析欧洲历史</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1pG9yBhE8K.mp3" length="5524684" type="audio/mpeg"/>
+      <itunes:duration>00:11:31</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1pG9yBhE8K.jpg"/>
     </item>
   </channel>
 </rss>
