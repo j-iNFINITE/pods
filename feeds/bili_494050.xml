@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 21:22:34 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 21:25:52 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2130,6 +2130,18 @@ ZDF纪录片《德国人（Die Deutschen）》片段来自b站：BV16s411Q7  （
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1ob4y1d7ps.mp3" length="8876098" type="audio/mpeg"/>
       <itunes:duration>00:18:29</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1ob4y1d7ps.jpg"/>
+    </item>
+    <item>
+      <title>短暂的商业梦——普鲁士埃姆登公司的出现到结束</title>
+      <link>https://www.bilibili.com/video/BV1eV411x7nV</link>
+      <guid isPermaLink="false">bili_494050-BV1eV411x7nV</guid>
+      <pubDate>Tue, 01 Jun 2021 13:25:13 +0000</pubDate>
+      <description>参考资料：Florian Schui - PRUSSIA&amp;#39;S ‘TRANS-OCEANIC MOMENT’: THE CREATION OF THE PRUSSIAN ASIATIC TRADE COMPANY IN 1750 ；徐健-《“往东方去”16-18世纪德意志与东方贸易》
+
+十分欢迎大家提出建议和批评。恳请各位朋友点个三连和关注！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1eV411x7nV.mp3" length="6358521" type="audio/mpeg"/>
+      <itunes:duration>00:13:15</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1eV411x7nV.jpg"/>
     </item>
   </channel>
 </rss>
