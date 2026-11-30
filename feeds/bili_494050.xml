@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 13:57:47 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 14:00:58 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -344,6 +344,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV16Ejz6HEYB.mp3" length="7239780" type="audio/mpeg"/>
       <itunes:duration>00:15:05</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV16Ejz6HEYB.jpg"/>
+    </item>
+    <item>
+      <title>天下大奸贼还是无双大忠臣？石田三成形象的演变史·日本战国时代武将的历史</title>
+      <link>https://www.bilibili.com/video/BV1LeJE6hEne</link>
+      <guid isPermaLink="false">bili_494050-BV1LeJE6hEne</guid>
+      <pubDate>Sat, 13 Jun 2026 07:05:06 +0000</pubDate>
+      <description>天下大奸贼还是无双大忠臣？石田三成形象的演变史·日本战国时代武将的历史</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1LeJE6hEne.mp3" length="6458614" type="audio/mpeg"/>
+      <itunes:duration>00:13:27</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1LeJE6hEne.jpg"/>
     </item>
   </channel>
 </rss>
