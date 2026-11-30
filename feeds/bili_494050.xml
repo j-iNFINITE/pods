@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 20:38:33 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 20:39:36 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1952,6 +1952,16 @@ ZDF纪录片《德国人（Die Deutschen）》片段来自b站：BV16s411Q7  （
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1L3411H71t.mp3" length="6430827" type="audio/mpeg"/>
       <itunes:duration>00:13:24</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1L3411H71t.jpg"/>
+    </item>
+    <item>
+      <title>日本人祭史（一）：活人献祭的神话故事和国府宫的人祭传说</title>
+      <link>https://www.bilibili.com/video/BV1f44y1K7NF</link>
+      <guid isPermaLink="false">bili_494050-BV1f44y1K7NF</guid>
+      <pubDate>Tue, 15 Mar 2022 12:22:29 +0000</pubDate>
+      <description>做一期日本的活人献祭相关的视频，这个系列估计没有几期，内容不太多。巫女的系列暂时搁置。内容制作不易，请各位朋友给个三连！！！点赞投币收藏三个点一个也好！！！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1f44y1K7NF.mp3" length="6072636" type="audio/mpeg"/>
+      <itunes:duration>00:12:39</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1f44y1K7NF.jpg"/>
     </item>
   </channel>
 </rss>
