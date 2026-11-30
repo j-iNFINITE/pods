@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 14:36:39 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 14:39:49 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -544,6 +544,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1ouZSBkEw7.mp3" length="6349109" type="audio/mpeg"/>
       <itunes:duration>00:13:14</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1ouZSBkEw7.jpg"/>
+    </item>
+    <item>
+      <title>帝国与外敌夹缝间的军队：神圣罗马帝国施瓦本帝国圈军事发展史·近代早期的欧洲冷门军事史</title>
+      <link>https://www.bilibili.com/video/BV13zcvzqEeX</link>
+      <guid isPermaLink="false">bili_494050-BV13zcvzqEeX</guid>
+      <pubDate>Thu, 12 Feb 2026 10:29:59 +0000</pubDate>
+      <description>帝国与外敌夹缝间的军队：神圣罗马帝国施瓦本帝国圈军事发展史·近代早期的欧洲冷门军事史</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV13zcvzqEeX.mp3" length="8155737" type="audio/mpeg"/>
+      <itunes:duration>00:16:59</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV13zcvzqEeX.jpg"/>
     </item>
   </channel>
 </rss>
