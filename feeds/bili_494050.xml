@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 14:55:39 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 14:58:51 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -604,6 +604,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1T6i9BpE1L.mp3" length="7046264" type="audio/mpeg"/>
       <itunes:duration>00:14:41</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1T6i9BpE1L.jpg"/>
+    </item>
+    <item>
+      <title>文史视频的“知识成本”可以有多低？以日本妖怪玉藻前的视频为案例讲讲当今互联网上的信息质量现状</title>
+      <link>https://www.bilibili.com/video/BV1dPiFBjEdW</link>
+      <guid isPermaLink="false">bili_494050-BV1dPiFBjEdW</guid>
+      <pubDate>Fri, 02 Jan 2026 11:39:23 +0000</pubDate>
+      <description>这不只是离谱个案，而是当今互联网上的常态。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1dPiFBjEdW.mp3" length="6658816" type="audio/mpeg"/>
+      <itunes:duration>00:13:52</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1dPiFBjEdW.jpg"/>
     </item>
   </channel>
 </rss>
