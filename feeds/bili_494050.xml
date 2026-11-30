@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 13:38:52 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 13:42:00 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -284,6 +284,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1L4Kr6tEWV.mp3" length="7019515" type="audio/mpeg"/>
       <itunes:duration>00:14:37</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1L4Kr6tEWV.jpg"/>
+    </item>
+    <item>
+      <title>如何搭建一个猎巫大舞台？神圣罗马帝国科隆选侯国的猎巫战争·历史背景篇</title>
+      <link>https://www.bilibili.com/video/BV1deNt6HEeQ</link>
+      <guid isPermaLink="false">bili_494050-BV1deNt6HEeQ</guid>
+      <pubDate>Tue, 14 Jul 2026 12:11:23 +0000</pubDate>
+      <description>如何搭建一个猎巫大舞台？神圣罗马帝国科隆选侯国的猎巫战争·历史背景篇</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1deNt6HEeQ.mp3" length="6423087" type="audio/mpeg"/>
+      <itunes:duration>00:13:23</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1deNt6HEeQ.jpg"/>
     </item>
   </channel>
 </rss>
