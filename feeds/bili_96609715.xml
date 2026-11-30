@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 22:40:39 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 22:41:43 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -652,6 +652,23 @@ BGM：0:28 川井憲次 - 奇怪
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV13cQmBUE1p.mp3" length="10063930" type="audio/mpeg"/>
       <itunes:duration>00:20:58</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV13cQmBUE1p.jpg"/>
+    </item>
+    <item>
+      <title>洛夫克拉夫特冷门恐怖小说《屋中画》</title>
+      <link>https://www.bilibili.com/video/BV1ccwYzUEKN</link>
+      <guid isPermaLink="false">bili_96609715-BV1ccwYzUEKN</guid>
+      <pubDate>Wed, 18 Mar 2026 13:00:00 +0000</pubDate>
+      <description>BGM：0:18 Pocket Mirror Sound Team - Midnight Circus
+	3:10 Ryan Amon - Hunter&amp;#39;s Dream
+	6:56 Nox Arcana - Ghost at the Gate
+	10:09 Burzum - Channeling The Power Of Souls Into A New God
+	15:09 Brian Reitzell - The Wrath of the Lamb Pt 1
+	17:42 狄南 - The Call of Cthulhu
+	23:38 Mortaur - The Lost Souls
+	28:36 Ryan Amon - Omen</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1ccwYzUEKN.mp3" length="14745491" type="audio/mpeg"/>
+      <itunes:duration>00:30:43</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1ccwYzUEKN.jpg"/>
     </item>
   </channel>
 </rss>
