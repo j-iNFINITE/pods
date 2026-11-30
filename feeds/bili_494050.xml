@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 16:30:41 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 16:33:58 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1022,6 +1022,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV19n9zYgELc.mp3" length="8266921" type="audio/mpeg"/>
       <itunes:duration>00:17:13</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV19n9zYgELc.jpg"/>
+    </item>
+    <item>
+      <title>日本战国时代的边界战争：战国大名围绕河流境目的军略——武田、北条、上杉三家的案例</title>
+      <link>https://www.bilibili.com/video/BV183PKeeEpW</link>
+      <guid isPermaLink="false">bili_494050-BV183PKeeEpW</guid>
+      <pubDate>Mon, 24 Feb 2025 10:25:00 +0000</pubDate>
+      <description>日本战国时代的边界战争：战国大名围绕河流境目的军略——武田、北条、上杉三家的案例</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV183PKeeEpW.mp3" length="5435248" type="audio/mpeg"/>
+      <itunes:duration>00:11:19</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV183PKeeEpW.jpg"/>
     </item>
   </channel>
 </rss>
