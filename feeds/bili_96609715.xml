@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 23:12:52 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 23:15:41 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -913,6 +913,33 @@ BGM：0:34 Jack Wall - Mischief In The Marsh
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV11NmtBzE2M.mp3" length="21130026" type="audio/mpeg"/>
       <itunes:duration>00:44:01</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV11NmtBzE2M.jpg"/>
+    </item>
+    <item>
+      <title>日本短篇恐怖故事四则</title>
+      <link>https://www.bilibili.com/video/BV13WS1BMEwM</link>
+      <guid isPermaLink="false">bili_96609715-BV13WS1BMEwM</guid>
+      <pubDate>Wed, 03 Dec 2025 13:00:00 +0000</pubDate>
+      <description>原文：https://sharekowa.biz/archives/%E3%80%90%E6%B4%92%E8%90%BD%E6%80%96%E3%80%91%E9%83%A8%E4%BD%8D%E7%AE%B1.html
+https://okaruto.tumblr.com/post/67728254907/the-village-in-the-attic
+https://nazolog.com/blog-entry-5014.html
+https://nazolog.com/blog-entry-5196.html
+BGM：0:41 増田俊郎 - 雫道(しずくみち)
+3:38 増田俊郎 - 山犬
+4:55 増田俊郎 - 子夜
+7:19 増田俊郎 - 月暈
+8:28 羽毛田丈史 - 別の視点
+9:52 佐藤史朗 - Distant Trace 遠い面影～ねじれた時空間
+10:51 佐藤史朗 - Gloom 伽椰子テーマ～暗がりにいたもの
+12:04 Samuel Laflamme – Explosion
+13:20 神前暁 - 怪谈の恐怖
+13:31 李秉佑 - 혼돈(Chaos)
+14:24 佐藤直紀 - 过去の记忆
+15:38 佐藤史朗 - It Does Not End The Tragedy 终わりなき惨剧
+16:34 羽毛田丈史 - そして回路は
+18:43 Rockid Lee - 妈妈的祝福</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV13WS1BMEwM.mp3" length="10492129" type="audio/mpeg"/>
+      <itunes:duration>00:21:51</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV13WS1BMEwM.jpg"/>
     </item>
   </channel>
 </rss>
