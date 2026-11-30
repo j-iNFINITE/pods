@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 20:55:54 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 20:59:08 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2015,6 +2015,16 @@ ZDF纪录片《德国人（Die Deutschen）》片段来自b站：BV16s411Q7  （
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1uu411S7kN.mp3" length="4243438" type="audio/mpeg"/>
       <itunes:duration>00:08:50</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1uu411S7kN.jpg"/>
+    </item>
+    <item>
+      <title>神圣罗马帝国的运作方式：帝国内各种的集会</title>
+      <link>https://www.bilibili.com/video/BV1M34y197X3</link>
+      <guid isPermaLink="false">bili_494050-BV1M34y197X3</guid>
+      <pubDate>Tue, 14 Dec 2021 09:50:57 +0000</pubDate>
+      <description>这次简单讲讲帝国内的各种集会。恳请各位朋友点个三连！！！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1M34y197X3.mp3" length="5170472" type="audio/mpeg"/>
+      <itunes:duration>00:10:46</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1M34y197X3.jpg"/>
     </item>
   </channel>
 </rss>
