@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 17:26:01 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 17:26:38 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1222,6 +1222,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV16k4ueJETC.mp3" length="9628215" type="audio/mpeg"/>
       <itunes:duration>00:20:03</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV16k4ueJETC.jpg"/>
+    </item>
+    <item>
+      <title>解读日本战国时代的军事教科书：后北条氏《出阵次第》中的战场与军事知识</title>
+      <link>https://www.bilibili.com/video/BV17Ytre6EFe</link>
+      <guid isPermaLink="false">bili_494050-BV17Ytre6EFe</guid>
+      <pubDate>Sun, 22 Sep 2024 02:30:00 +0000</pubDate>
+      <description>简单的搞一期文献介绍。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV17Ytre6EFe.mp3" length="6260718" type="audio/mpeg"/>
+      <itunes:duration>00:13:03</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV17Ytre6EFe.jpg"/>
     </item>
   </channel>
 </rss>
