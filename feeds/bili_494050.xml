@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 20:09:36 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 20:12:38 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1802,6 +1802,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1UW4y1T7MX.mp3" length="6072002" type="audio/mpeg"/>
       <itunes:duration>00:12:39</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1UW4y1T7MX.jpg"/>
+    </item>
+    <item>
+      <title>简单谈谈哈布斯堡-萨法维波斯同盟：近代神圣罗马帝国与波斯的短暂交流</title>
+      <link>https://www.bilibili.com/video/BV1yG411N7aQ</link>
+      <guid isPermaLink="false">bili_494050-BV1yG411N7aQ</guid>
+      <pubDate>Sun, 11 Dec 2022 11:00:00 +0000</pubDate>
+      <description>简单梳理一下哈布斯堡与波斯在近代早期的同盟史。其实相比起法兰西-奥斯曼同盟，哈布斯堡波斯同盟从目的层面来说是比较失败的</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1yG411N7aQ.mp3" length="7259633" type="audio/mpeg"/>
+      <itunes:duration>00:15:07</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1yG411N7aQ.jpg"/>
     </item>
   </channel>
 </rss>
