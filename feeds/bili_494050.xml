@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 19:13:40 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 19:14:33 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1582,6 +1582,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1RN4y1h7P1.mp3" length="10222553" type="audio/mpeg"/>
       <itunes:duration>00:21:18</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1RN4y1h7P1.jpg"/>
+    </item>
+    <item>
+      <title>日本神道史（九）：神道流派意识的创生与中世灌顶仪式</title>
+      <link>https://www.bilibili.com/video/BV14u411F7oB</link>
+      <guid isPermaLink="false">bili_494050-BV14u411F7oB</guid>
+      <pubDate>Fri, 17 Nov 2023 13:24:34 +0000</pubDate>
+      <description>这期讲讲神道逐步变成为教派的一个环节</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV14u411F7oB.mp3" length="5607649" type="audio/mpeg"/>
+      <itunes:duration>00:11:41</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV14u411F7oB.jpg"/>
     </item>
   </channel>
 </rss>
