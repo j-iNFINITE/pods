@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 16:05:37 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 16:08:37 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -892,6 +892,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1if73zWECV.mp3" length="7474472" type="audio/mpeg"/>
       <itunes:duration>00:15:34</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1if73zWECV.jpg"/>
+    </item>
+    <item>
+      <title>日本史上最神秘的女性：倭人女王卑弥呼与其变幻的历史形象·邪马台国</title>
+      <link>https://www.bilibili.com/video/BV16KJHz4E1A</link>
+      <guid isPermaLink="false">bili_494050-BV16KJHz4E1A</guid>
+      <pubDate>Thu, 22 May 2025 13:24:04 +0000</pubDate>
+      <description>卑弥呼一期，专门讲其形象问题。其实其他的比如政权之类没有太多可以挖掘，因为倭人传原文都已述毕</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV16KJHz4E1A.mp3" length="7945504" type="audio/mpeg"/>
+      <itunes:duration>00:16:33</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV16KJHz4E1A.jpg"/>
     </item>
   </channel>
 </rss>
