@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 14:15:26 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 14:18:34 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -444,6 +444,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1YWosBAEuT.mp3" length="7304772" type="audio/mpeg"/>
       <itunes:duration>00:15:13</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1YWosBAEuT.jpg"/>
+    </item>
+    <item>
+      <title>全网最细·考据竹取物语·辉夜姬故事的生成与历史</title>
+      <link>https://www.bilibili.com/video/BV1w2d8BfEge</link>
+      <guid isPermaLink="false">bili_494050-BV1w2d8BfEge</guid>
+      <pubDate>Thu, 16 Apr 2026 10:35:46 +0000</pubDate>
+      <description>全网最细·考据竹取物语·辉夜姬故事的生成与历史</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1w2d8BfEge.mp3" length="13121092" type="audio/mpeg"/>
+      <itunes:duration>00:27:20</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1w2d8BfEge.jpg"/>
     </item>
   </channel>
 </rss>
