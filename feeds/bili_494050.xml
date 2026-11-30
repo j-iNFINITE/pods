@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 16:17:34 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 16:20:53 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -962,6 +962,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1XGdVYqEpx.mp3" length="6044214" type="audio/mpeg"/>
       <itunes:duration>00:12:35</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1XGdVYqEpx.jpg"/>
+    </item>
+    <item>
+      <title>倭字有贬义吗？古代史籍中倭的含义与倭人的早期历史</title>
+      <link>https://www.bilibili.com/video/BV19TZZYiEVn</link>
+      <guid isPermaLink="false">bili_494050-BV19TZZYiEVn</guid>
+      <pubDate>Fri, 04 Apr 2025 12:54:15 +0000</pubDate>
+      <description>倭字有贬义吗？古代史籍中倭的含义与倭人的早期历史</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV19TZZYiEVn.mp3" length="7075313" type="audio/mpeg"/>
+      <itunes:duration>00:14:44</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV19TZZYiEVn.jpg"/>
     </item>
   </channel>
 </rss>
