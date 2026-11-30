@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 18:13:35 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 18:16:27 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -784,6 +784,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1ezeozQE1K.mp3" length="5791133" type="audio/mpeg"/>
       <itunes:duration>00:12:04</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1ezeozQE1K.jpg"/>
+    </item>
+    <item>
+      <title>生活在战争中是什么样的体验？三十年战争中受难者的经历·神圣罗马帝国南部的案例</title>
+      <link>https://www.bilibili.com/video/BV12hY4zQEb7</link>
+      <guid isPermaLink="false">bili_494050-BV12hY4zQEb7</guid>
+      <pubDate>Mon, 18 Aug 2025 11:39:39 +0000</pubDate>
+      <description>生活在战争中是什么样的体验？三十年战争中受难者的经历·神圣罗马帝国南部的案例</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV12hY4zQEb7.mp3" length="6326539" type="audio/mpeg"/>
+      <itunes:duration>00:13:11</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV12hY4zQEb7.jpg"/>
     </item>
     <item>
       <title>接受中国册封的天皇？东亚第二强权？倭五王时代的日本历史</title>
