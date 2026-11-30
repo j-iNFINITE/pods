@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 23:41:38 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 23:45:46 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1291,6 +1291,34 @@ BGM：0:15 ゴンチチ - 歩いても 歩いても -ending version-
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1AsMnzKE37.mp3" length="9630723" type="audio/mpeg"/>
       <itunes:duration>00:20:04</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1AsMnzKE37.jpg"/>
+    </item>
+    <item>
+      <title>我的手心里，长了一张嘴！--日本奇幻微恐短篇集『夜行堂奇谭』--《朗祸希读》</title>
+      <link>https://www.bilibili.com/video/BV1eEjqzXE2c</link>
+      <guid isPermaLink="false">bili_96609715-BV1eEjqzXE2c</guid>
+      <pubDate>Wed, 28 May 2025 13:00:00 +0000</pubDate>
+      <description>感谢听友阿甜帮助联系作者并协助翻译。
+原文：https://note.com/tuguhito/n/n12595d887aad
+作者：嗣人
+BGM：0:01 増田俊郎 - 否応
+2:15 川井憲次 - 怪谈のおしまい
+4:25 羽毛田丈史 - 別の視点 &amp;amp; Nox Arcana - Freaks – Original
+5:33 张英奎 - Pista Bonus (Hidden Track)
+6:38 川井憲次 - 怪谈のおしまい
+7:58 羽毛田丈史 - そして回路は
+8:37 羽毛田丈史 - 別の視点
+8:54 李秉佑 - 혼돈(Chaos)
+10:02 羽毛田丈史 - 沁みのついた壁
+12:07 吴欣颖 - 心有所感
+13:49 増田俊郎 - 異世界・光
+15:15 冷水ひとみ - 屍人ノ巣I
+19:43 増田俊郎 - 月暈
+21:50 高梨康治 - 白い鸟 赤い鸟
+24:54 増田俊郎 - 狂気
+27:55 高梨康治 - 哀 ~aisyu~</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1eEjqzXE2c.mp3" length="14490961" type="audio/mpeg"/>
+      <itunes:duration>00:30:11</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1eEjqzXE2c.jpg"/>
     </item>
   </channel>
 </rss>
