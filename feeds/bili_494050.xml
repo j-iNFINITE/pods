@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 15:59:40 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 16:02:52 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -862,6 +862,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1vPNozyEKu.mp3" length="7603412" type="audio/mpeg"/>
       <itunes:duration>00:15:50</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1vPNozyEKu.jpg"/>
+    </item>
+    <item>
+      <title>汉萨同盟的最终之日：1669年汉萨集会与神圣罗马帝国的政治文化——汉萨同盟史（15）·本系列暂时完结</title>
+      <link>https://www.bilibili.com/video/BV1fPMBzkEos</link>
+      <guid isPermaLink="false">bili_494050-BV1fPMBzkEos</guid>
+      <pubDate>Fri, 13 Jun 2025 15:05:04 +0000</pubDate>
+      <description>汉萨暂时最后一期，这之后先做别的题材。后续还会继续出一些汉萨相关的视频</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1fPMBzkEos.mp3" length="7187334" type="audio/mpeg"/>
+      <itunes:duration>00:14:58</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1fPMBzkEos.jpg"/>
     </item>
   </channel>
 </rss>
