@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 12:43:28 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 12:53:51 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -44,6 +44,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1SeWU62Evo.mp3" length="7740077" type="audio/mpeg"/>
       <itunes:duration>00:16:07</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1SeWU62Evo.jpg"/>
+    </item>
+    <item>
+      <title>细数日本文史三大谣言！鸟居起源、鬼族般若、女武士·日本历史科普</title>
+      <link>https://www.bilibili.com/video/BV14MWu6wERb</link>
+      <guid isPermaLink="false">bili_494050-BV14MWu6wERb</guid>
+      <pubDate>Tue, 10 Nov 2026 10:58:13 +0000</pubDate>
+      <description>对过去内容进行一点小总结。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV14MWu6wERb.mp3" length="4858666" type="audio/mpeg"/>
+      <itunes:duration>00:10:07</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV14MWu6wERb.jpg"/>
     </item>
     <item>
       <title>日本第一伟人？底层逆袭者？丰臣秀吉的形象演变史·日本战国时代武将的历史</title>
