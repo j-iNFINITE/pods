@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 13:05:27 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 13:06:27 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -104,6 +104,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1x1J26oEp2.mp3" length="7734016" type="audio/mpeg"/>
       <itunes:duration>00:16:07</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1x1J26oEp2.jpg"/>
+    </item>
+    <item>
+      <title>中世纪女王吃什么？欧洲贵族饮食的开销有多大？阿拉贡王国的案例·中世纪伊比利亚史</title>
+      <link>https://www.bilibili.com/video/BV1mrpg6eEe6</link>
+      <guid isPermaLink="false">bili_494050-BV1mrpg6eEe6</guid>
+      <pubDate>Sat, 10 Oct 2026 10:52:33 +0000</pubDate>
+      <description>中世纪女王吃什么？欧洲贵族饮食的开销有多大？阿拉贡王国的案例·中世纪伊比利亚史</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1mrpg6eEe6.mp3" length="6364991" type="audio/mpeg"/>
+      <itunes:duration>00:13:16</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1mrpg6eEe6.jpg"/>
     </item>
     <item>
       <title>日本第一伟人？底层逆袭者？丰臣秀吉的形象演变史·日本战国时代武将的历史</title>
