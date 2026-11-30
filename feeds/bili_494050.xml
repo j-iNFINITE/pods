@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 17:56:09 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 17:59:21 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1302,6 +1302,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1wW421R7WM.mp3" length="6340548" type="audio/mpeg"/>
       <itunes:duration>00:13:13</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1wW421R7WM.jpg"/>
+    </item>
+    <item>
+      <title>全网最详细的日本鸟居科普：鸟居的起源和古人的鸟居认知</title>
+      <link>https://www.bilibili.com/video/BV1vi421h7gQ</link>
+      <guid isPermaLink="false">bili_494050-BV1vi421h7gQ</guid>
+      <pubDate>Fri, 26 Jul 2024 11:23:36 +0000</pubDate>
+      <description>主要讲讲鸟居的起源问题和列岛古代人怎么看待鸟居，暂不涉及实际上一坨浆糊的造型分类问题</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1vi421h7gQ.mp3" length="7439982" type="audio/mpeg"/>
+      <itunes:duration>00:15:30</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1vi421h7gQ.jpg"/>
     </item>
     <item>
       <title>帝国自由城市的德意志农民战争：穆尔豪森的起义史</title>
