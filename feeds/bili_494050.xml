@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 14:06:26 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 14:07:27 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -384,6 +384,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1n6VH6aEGx.mp3" length="6321314" type="audio/mpeg"/>
       <itunes:duration>00:13:10</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1n6VH6aEGx.jpg"/>
+    </item>
+    <item>
+      <title>琉球是怎么开始被日本蚕食的？日本战国岛津家与琉球王权的关系史·开端</title>
+      <link>https://www.bilibili.com/video/BV1fiLr69E2k</link>
+      <guid isPermaLink="false">bili_494050-BV1fiLr69E2k</guid>
+      <pubDate>Wed, 20 May 2026 10:35:00 +0000</pubDate>
+      <description>琉球是怎么开始被日本蚕食的？日本战国岛津家与琉球王权的关系史·开端</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1fiLr69E2k.mp3" length="6091646" type="audio/mpeg"/>
+      <itunes:duration>00:12:41</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1fiLr69E2k.jpg"/>
     </item>
   </channel>
 </rss>
