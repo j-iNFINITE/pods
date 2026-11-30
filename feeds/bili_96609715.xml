@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 22:35:15 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 22:36:45 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -586,6 +586,27 @@ BGM：0:25 α波オルゴール - 海の見える街 (映画『魔女の宅急�
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV12GoxBbEZK.mp3" length="15143388" type="audio/mpeg"/>
       <itunes:duration>00:31:33</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV12GoxBbEZK.jpg"/>
+    </item>
+    <item>
+      <title>俄罗斯恐怖故事两则--《水滴》《猎鬼人访谈》</title>
+      <link>https://www.bilibili.com/video/BV1N8DLB1EtZ</link>
+      <guid isPermaLink="false">bili_96609715-BV1N8DLB1EtZ</guid>
+      <pubDate>Wed, 08 Apr 2026 13:00:00 +0000</pubDate>
+      <description>水滴：https://pikabu.ru/story/kapli_7773597
+猎鬼人访谈：https://mrakopedia.net/wiki/%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B2%D1%8C%D1%8E_%D1%81_%D0%BE%D1%85%D0%BE%D1%82%D0%BD%D0%B8%D0%BA%D0%BE%D0%BC_%D0%B7%D0%B0_%D0%BF%D1%80%D0%B8%D0%B2%D0%B8%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F%D0%BC%D0%B8
+BGM：0:33 ゴンチチ - 子供の時間
+2:24 Arkadiusz Reikowski - Paintings On The Walls part 1
+5:14 川井憲次 - 水底の呻吟
+11:00 Daniel Licht - Cablehouse Blues
+13:14 Samuel Laflamme - Surgeon Sneaking Part 3
+15:41 Ninja Tracks – Iodine
+17:58 MA.GR.IG.AL.,Mikhail Glinka - Ноктюрн ＂Разлука＂
+21:11 张卫帆 – Confinement
+25:02 Nate Connelly - Don&amp;#39;t Leave Me Alone
+30:47 Gothic Storm,Christopher Haigh - Tears Of Oppression (Main)_1</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1N8DLB1EtZ.mp3" length="16188495" type="audio/mpeg"/>
+      <itunes:duration>00:33:44</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1N8DLB1EtZ.jpg"/>
     </item>
   </channel>
 </rss>
