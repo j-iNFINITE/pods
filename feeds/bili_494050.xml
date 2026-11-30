@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 13:22:27 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 13:25:38 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -214,6 +214,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1jkhK6oECG.mp3" length="5391982" type="audio/mpeg"/>
       <itunes:duration>00:11:14</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1jkhK6oECG.jpg"/>
+    </item>
+    <item>
+      <title>德意志重口古文学：神罗大初生迪尔·弗伦斯皮格尔的传奇故事</title>
+      <link>https://www.bilibili.com/video/BV17M8P6EE56</link>
+      <guid isPermaLink="false">bili_494050-BV17M8P6EE56</guid>
+      <pubDate>Thu, 20 Aug 2026 14:22:50 +0000</pubDate>
+      <description>德意志重口古文学：神罗大初生迪尔·弗伦斯皮格尔的传奇故事</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV17M8P6EE56.mp3" length="6000113" type="audio/mpeg"/>
+      <itunes:duration>00:12:30</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV17M8P6EE56.jpg"/>
     </item>
   </channel>
 </rss>
