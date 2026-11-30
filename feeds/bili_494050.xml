@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 15:16:26 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 15:19:34 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -714,6 +714,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1R24BzUET2.mp3" length="6459032" type="audio/mpeg"/>
       <itunes:duration>00:13:27</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1R24BzUET2.jpg"/>
+    </item>
+    <item>
+      <title>在神罗收税有多难？帝国骑士的抵抗与神圣罗马帝国的普遍税征收史·普通芬尼额外篇</title>
+      <link>https://www.bilibili.com/video/BV1XQxCzoEPd</link>
+      <guid isPermaLink="false">bili_494050-BV1XQxCzoEPd</guid>
+      <pubDate>Thu, 09 Oct 2025 12:38:49 +0000</pubDate>
+      <description>在神罗收税有多难？帝国骑士的抵抗与神圣罗马帝国的普遍税征收史·普通芬尼额外篇</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1XQxCzoEPd.mp3" length="7346986" type="audio/mpeg"/>
+      <itunes:duration>00:15:18</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1XQxCzoEPd.jpg"/>
     </item>
   </channel>
 </rss>
