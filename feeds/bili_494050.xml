@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 16:09:38 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 16:10:04 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -912,6 +912,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1LwE8zuEmw.mp3" length="6950351" type="audio/mpeg"/>
       <itunes:duration>00:14:29</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1LwE8zuEmw.jpg"/>
+    </item>
+    <item>
+      <title>日本列岛最初的国家·日本史上最大谜团之一：邪马台国与诸倭政权的位置</title>
+      <link>https://www.bilibili.com/video/BV1y2VRz2EoK</link>
+      <guid isPermaLink="false">bili_494050-BV1y2VRz2EoK</guid>
+      <pubDate>Sat, 10 May 2025 04:13:32 +0000</pubDate>
+      <description>日本列岛最初的国家·日本史上最大谜团之一：邪马台国与诸倭政权的位置</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1y2VRz2EoK.mp3" length="9981383" type="audio/mpeg"/>
+      <itunes:duration>00:20:48</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1y2VRz2EoK.jpg"/>
     </item>
   </channel>
 </rss>
