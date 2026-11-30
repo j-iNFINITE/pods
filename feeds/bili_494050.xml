@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 19:37:39 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 19:38:37 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1692,6 +1692,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1jc411w7KP.mp3" length="5126578" type="audio/mpeg"/>
       <itunes:duration>00:10:41</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1jc411w7KP.jpg"/>
+    </item>
+    <item>
+      <title>日本神道史（一）：打破“自古以来的日本民族宗教”的幻想</title>
+      <link>https://www.bilibili.com/video/BV1yu4y1U7sZ</link>
+      <guid isPermaLink="false">bili_494050-BV1yu4y1U7sZ</guid>
+      <pubDate>Sat, 15 Jul 2023 09:53:17 +0000</pubDate>
+      <description>神道第一期。话题庞大，只能勉强讲一个小话题</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1yu4y1U7sZ.mp3" length="6462801" type="audio/mpeg"/>
+      <itunes:duration>00:13:28</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1yu4y1U7sZ.jpg"/>
     </item>
   </channel>
 </rss>
