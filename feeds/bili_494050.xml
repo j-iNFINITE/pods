@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 21:16:32 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 21:19:34 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2106,6 +2106,16 @@ ZDF纪录片《德国人（Die Deutschen）》片段来自b站：BV16s411Q7  （
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV17h411z7ud.mp3" length="6300006" type="audio/mpeg"/>
       <itunes:duration>00:13:07</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV17h411z7ud.jpg"/>
+    </item>
+    <item>
+      <title>简单谈谈阿尔萨斯-洛林问题：民族主义带来的混乱</title>
+      <link>https://www.bilibili.com/video/BV1xf4y1j7rv</link>
+      <guid isPermaLink="false">bili_494050-BV1xf4y1j7rv</guid>
+      <pubDate>Sat, 17 Jul 2021 08:21:04 +0000</pubDate>
+      <description>参考资料都以列在视频内。我恳请各位朋友严谨地对待这个话题，注意考虑过去的历史时代、阿尔萨斯-洛林当地的社会环境，而不要被各种民族主义的说法和现代视角所误导</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1xf4y1j7rv.mp3" length="7337164" type="audio/mpeg"/>
+      <itunes:duration>00:15:17</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1xf4y1j7rv.jpg"/>
     </item>
   </channel>
 </rss>
