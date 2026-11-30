@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 15:50:09 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 15:53:21 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -824,6 +824,24 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1kSGAzfEmm.mp3" length="7842895" type="audio/mpeg"/>
       <itunes:duration>00:16:20</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1kSGAzfEmm.jpg"/>
+    </item>
+    <item>
+      <title>日本作为汉帝国藩属的证物？史上的首位倭王？倭国王帅升与汉委奴国王金印</title>
+      <link>https://www.bilibili.com/video/BV1Wm3MzkED8</link>
+      <guid isPermaLink="false">bili_494050-BV1Wm3MzkED8</guid>
+      <pubDate>Thu, 03 Jul 2025 12:35:01 +0000</pubDate>
+      <description>讲一讲金印和帅升相关的问题。上传完才发现参考忘了放在视频里，这次就放简介吧。
+后汉书
+三国志
+倭面土国  内藤湖南
+志野敏夫　漢の礼制から見た金印「漢委奴国王」
+佐藤法雄 金印再考
+田中弘之 「漢委奴国王金印」と志賀島
+田中弘之「漢委奴国王」 金印の出土に関する一考察　亀井南冥の動静を中心に　
+石川日出志 国宝「漢委奴國王」金印の考古学</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1Wm3MzkED8.mp3" length="6588390" type="audio/mpeg"/>
+      <itunes:duration>00:13:44</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1Wm3MzkED8.jpg"/>
     </item>
   </channel>
 </rss>
