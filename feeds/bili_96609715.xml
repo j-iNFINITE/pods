@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 23:28:16 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 23:28:40 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1116,6 +1116,31 @@ BGM：1:12 Gustavo Santaolalla - Left Behind (Together)
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1MHxez4E5w.mp3" length="14113745" type="audio/mpeg"/>
       <itunes:duration>00:29:24</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1MHxez4E5w.jpg"/>
+    </item>
+    <item>
+      <title>日本2ch恐怖怪谈两则——别跟人偶玩捉迷藏啊！为什么有人总爱对着空气说话呢？</title>
+      <link>https://www.bilibili.com/video/BV1HjHHzqEQb</link>
+      <guid isPermaLink="false">bili_96609715-BV1HjHHzqEQb</guid>
+      <pubDate>Wed, 01 Oct 2025 13:00:00 +0000</pubDate>
+      <description>原文：https://fumibako.com/kowai/story/4/3501.html
+https://kikikaikai.kusuguru.co.jp/2294
+BGM：2:05 张英奎 - Fear I
+4:01 Arkadiusz Reikowski - Scrapes
+6:03 増田俊郎 - 遭遇
+8:11 増田俊郎 - 山犬
+9:32 羽毛田丈史 - 別の視点
+10:20 羽毛田丈史 - 飛び降り
+11:42 菅野よう子 - 紅葉ヶ谷
+12:54 川井憲次 - 兇悪
+15:17 张卫帆 - From One Dream to Another
+16:15 佐藤史朗 - Gloom 伽椰子テーマ～暗がりにいたもの
+17:40 Nate Connelly - Neighbours
+21:17 张英奎 - Elevator III
+22:14 Thom Yorke - An Audition
+22:52 MOSAIC.WAV - 不吉な夢を見る</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1HjHHzqEQb.mp3" length="12208687" type="audio/mpeg"/>
+      <itunes:duration>00:25:26</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1HjHHzqEQb.jpg"/>
     </item>
   </channel>
 </rss>
