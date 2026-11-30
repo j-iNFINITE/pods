@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 14:31:40 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 14:32:26 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -514,6 +514,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1bWNKzfEg9.mp3" length="6389233" type="audio/mpeg"/>
       <itunes:duration>00:13:19</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1bWNKzfEg9.jpg"/>
+    </item>
+    <item>
+      <title>汉萨城市与新生的美国：欧陆巨变下的外交与贸易史·神圣罗马帝国解体时代</title>
+      <link>https://www.bilibili.com/video/BV1aNPjzZEdG</link>
+      <guid isPermaLink="false">bili_494050-BV1aNPjzZEdG</guid>
+      <pubDate>Mon, 02 Mar 2026 10:47:57 +0000</pubDate>
+      <description>汉萨城市与新生的美国：欧陆巨变下的外交与贸易史·神圣罗马帝国解体时代</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1aNPjzZEdG.mp3" length="7253154" type="audio/mpeg"/>
+      <itunes:duration>00:15:07</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1aNPjzZEdG.jpg"/>
     </item>
   </channel>
 </rss>
