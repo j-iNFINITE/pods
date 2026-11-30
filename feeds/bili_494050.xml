@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 18:56:52 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 19:00:07 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1502,6 +1502,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1jm411S7ok.mp3" length="6075763" type="audio/mpeg"/>
       <itunes:duration>00:12:39</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1jm411S7ok.jpg"/>
+    </item>
+    <item>
+      <title>神圣罗马帝国的“性质”：简单谈谈帝国与欧盟、德国、罗马</title>
+      <link>https://www.bilibili.com/video/BV1kZ42117rC</link>
+      <guid isPermaLink="false">bili_494050-BV1kZ42117rC</guid>
+      <pubDate>Sun, 18 Feb 2024 10:20:38 +0000</pubDate>
+      <description>一些话题之后还需要更多视频展开，这里就是粗略谈一下。之前三期国名主题的视频其实也有谈到一点，欢迎大家去观看</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1kZ42117rC.mp3" length="4984270" type="audio/mpeg"/>
+      <itunes:duration>00:10:23</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1kZ42117rC.jpg"/>
     </item>
   </channel>
 </rss>
