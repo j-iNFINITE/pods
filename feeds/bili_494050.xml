@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 16:24:59 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 16:25:36 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -992,6 +992,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1KxX7YeEo2.mp3" length="7822213" type="audio/mpeg"/>
       <itunes:duration>00:16:18</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1KxX7YeEo2.jpg"/>
+    </item>
+    <item>
+      <title>汉萨同盟的夜莺：中世纪城市的性产业与汉萨城市的社会史·吕贝克、卑尔根的案例——汉萨同盟史（9）</title>
+      <link>https://www.bilibili.com/video/BV1YYQyYSEh8</link>
+      <guid isPermaLink="false">bili_494050-BV1YYQyYSEh8</guid>
+      <pubDate>Sat, 15 Mar 2025 03:31:17 +0000</pubDate>
+      <description>汉萨同盟的夜莺：中世纪城市的性产业与汉萨城市的社会史·吕贝克、卑尔根的案例——汉萨同盟史（9）</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1YYQyYSEh8.mp3" length="6620789" type="audio/mpeg"/>
+      <itunes:duration>00:13:48</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1YYQyYSEh8.jpg"/>
     </item>
   </channel>
 </rss>
