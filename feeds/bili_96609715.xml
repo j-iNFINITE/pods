@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 23:17:43 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 23:18:37 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1016,6 +1016,23 @@ BGM：0:32 Arkadiusz Reikowski - Memories From The Child&amp;#39;s Room
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1ey1WBzEa3.mp3" length="9132926" type="audio/mpeg"/>
       <itunes:duration>00:19:02</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1ey1WBzEa3.jpg"/>
+    </item>
+    <item>
+      <title>なつのさん系列日本恐怖怪谈《回声》</title>
+      <link>https://www.bilibili.com/video/BV1u4y2B4Ee9</link>
+      <guid isPermaLink="false">bili_96609715-BV1u4y2B4Ee9</guid>
+      <pubDate>Wed, 29 Oct 2025 13:00:00 +0000</pubDate>
+      <description>原文：https://nazolog.com/blog-entry-5209.html
+BGM：1:26 TOMISIRO - 鬼灯の冷徹 メインテーマ
+3:19 増田俊郎 - 鬼火の童(お囃子バージョン)
+4:07 増田俊郎 - 探索
+5:51 瀬川英史 - 恐怖
+8:24 冷水ひとみ - 屍人ノ巣
+13:59 増田俊郎 - 鬼婆
+14:42 和田薫 - 哀歌 (M-5)</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1u4y2B4Ee9.mp3" length="7869226" type="audio/mpeg"/>
+      <itunes:duration>00:16:24</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1u4y2B4Ee9.jpg"/>
     </item>
   </channel>
 </rss>
