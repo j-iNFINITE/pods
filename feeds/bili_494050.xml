@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 15:19:34 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 15:20:27 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -724,6 +724,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1XQxCzoEPd.mp3" length="7346986" type="audio/mpeg"/>
       <itunes:duration>00:15:18</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1XQxCzoEPd.jpg"/>
+    </item>
+    <item>
+      <title>如何在神圣罗马帝国推行税收？详解神罗的普通芬尼税制的历史</title>
+      <link>https://www.bilibili.com/video/BV1ADH7zZEYA</link>
+      <guid isPermaLink="false">bili_494050-BV1ADH7zZEYA</guid>
+      <pubDate>Thu, 02 Oct 2025 14:00:00 +0000</pubDate>
+      <description>如何在神圣罗马帝国推行税收？详解神罗的普通芬尼税制的历史</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1ADH7zZEYA.mp3" length="6701239" type="audio/mpeg"/>
+      <itunes:duration>00:13:58</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1ADH7zZEYA.jpg"/>
     </item>
   </channel>
 </rss>
