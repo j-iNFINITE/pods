@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 14:32:26 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 14:33:29 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -524,6 +524,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1aNPjzZEdG.mp3" length="7253154" type="audio/mpeg"/>
       <itunes:duration>00:15:07</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1aNPjzZEdG.jpg"/>
+    </item>
+    <item>
+      <title>般若真的是妖怪吗？般若怎么念？详说日本妖怪鬼女与般若面具的文化历史</title>
+      <link>https://www.bilibili.com/video/BV1qmfyBNEAY</link>
+      <guid isPermaLink="false">bili_494050-BV1qmfyBNEAY</guid>
+      <pubDate>Tue, 24 Feb 2026 10:31:04 +0000</pubDate>
+      <description>般若真的是妖怪吗？般若怎么念？详说日本妖怪鬼女与般若面具的文化历史</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1qmfyBNEAY.mp3" length="6942193" type="audio/mpeg"/>
+      <itunes:duration>00:14:28</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1qmfyBNEAY.jpg"/>
     </item>
   </channel>
 </rss>
