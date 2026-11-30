@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 13:54:39 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 13:57:47 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -334,6 +334,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV16Dj26kEzN.mp3" length="5225216" type="audio/mpeg"/>
       <itunes:duration>00:10:53</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV16Dj26kEzN.jpg"/>
+    </item>
+    <item>
+      <title>被遗忘的欧洲毒虫之王：鸡蛇·蛇怪巴西利斯克的文化史·欧洲中世纪经典怪物</title>
+      <link>https://www.bilibili.com/video/BV16Ejz6HEYB</link>
+      <guid isPermaLink="false">bili_494050-BV16Ejz6HEYB</guid>
+      <pubDate>Fri, 19 Jun 2026 08:50:22 +0000</pubDate>
+      <description>被遗忘的欧洲毒虫之王：鸡蛇·蛇怪巴西利斯克的文化史·欧洲中世纪经典怪物</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV16Ejz6HEYB.mp3" length="7239780" type="audio/mpeg"/>
+      <itunes:duration>00:15:05</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV16Ejz6HEYB.jpg"/>
     </item>
   </channel>
 </rss>
