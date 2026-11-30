@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 23:32:42 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 23:36:11 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1190,6 +1190,33 @@ BGM：0:21 川越好博 – SABBATH
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1vFGwz5EL7.mp3" length="9934571" type="audio/mpeg"/>
       <itunes:duration>00:20:42</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1vFGwz5EL7.jpg"/>
+    </item>
+    <item>
+      <title>乡村教师协助大学教授为一户诡异的人家“驱魔”- 克苏鲁经典《女巫谷》</title>
+      <link>https://www.bilibili.com/video/BV1WH3tzwEp6</link>
+      <guid isPermaLink="false">bili_96609715-BV1WH3tzwEp6</guid>
+      <pubDate>Wed, 02 Jul 2025 13:00:00 +0000</pubDate>
+      <description>BGM：0:13 李秉佑 - 에필로그(Epilogue)
+3:53 山岡晃 - Creeping Distress
+6:40 Philip Glass - Music Box： Music Box
+8:29 橙光音乐 - 微笑诅咒 PART.1
+9:48 阿保剛 - SUMO SEAL
+12:15 张卫帆 - Unbearable Truth &amp;amp; Arkadiusz Reikowski - The Walls Are Changing
+13:42 Ninja Tracks - Lights In The Sky
+15:49 Doll Opening-Joseph Bishara
+17:09 Roque Baños - A Predictable Murder
+20:50 Alejandro Amenábar - The Wakey Wakey
+23:02 Petri Alanko - Waking Up to a Nightmare
+25:44 Samuel Laflamme - Outlast - Main Menu
+28:13 Ninja Tracks – Gloom
+30:08 ANANT-GARDE EYES – siren
+31:55 Nox Arcana - Sentinels of Stone – Original
+33:05 Jerry Fielding - The Mechanic
+34:27 植松伸夫,関戸剛,河盛慶次 - 北の大空洞(FF7 AC Version)
+36:39 梶浦由記 - M12 - 空の境界 Vol.7 殺人考察(後)</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1WH3tzwEp6.mp3" length="18135983" type="audio/mpeg"/>
+      <itunes:duration>00:37:47</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1WH3tzwEp6.jpg"/>
     </item>
   </channel>
 </rss>
