@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 23:36:11 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 23:37:46 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1217,6 +1217,31 @@ BGM：0:21 川越好博 – SABBATH
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1WH3tzwEp6.mp3" length="18135983" type="audio/mpeg"/>
       <itunes:duration>00:37:47</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1WH3tzwEp6.jpg"/>
+    </item>
+    <item>
+      <title>外婆每周都带我去森林中寻访精灵 - Reddit nosleep治愈系都市传说</title>
+      <link>https://www.bilibili.com/video/BV1cmKEzREHs</link>
+      <guid isPermaLink="false">bili_96609715-BV1cmKEzREHs</guid>
+      <pubDate>Wed, 25 Jun 2025 13:00:00 +0000</pubDate>
+      <description>原文：https://www.reddit.com/r/nosleep/comments/yx1d75/when_i_was_just_a_kid_my_grandmother_took_me/
+作者：lightingnations
+BGM：0:29 Hideyuki Hashimoto – Shizuku
+2:37 Jessica Curry - The Factory Gates
+4:10 菅野よう子 - 不思議な住人たち
+6:10 Marc Streitenfeld - The Entity
+7:15 Ennio Morricone - Mysterious Meeting (alternate)
+8:65 Gustavo Santaolalla - Vanishing Grace
+11:39 Bruno Coulais - The Supper
+14:05 狂父-Old Doll
+17:31 Adam Young – Southampton
+20:11 Samuel Laflamme - Hide You in Ezekiel’s Blood
+21:49 Samuel Laflamme - Outlast - Main Menu
+24:01 佐藤直紀 – Destiny
+27:29 Jessica Curry - The New Century
+29:32 hideyuki hashimoto - mure (reprise)</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1cmKEzREHs.mp3" length="16248689" type="audio/mpeg"/>
+      <itunes:duration>00:33:51</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1cmKEzREHs.jpg"/>
     </item>
   </channel>
 </rss>
