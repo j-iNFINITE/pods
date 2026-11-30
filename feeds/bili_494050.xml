@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 18:07:39 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 18:10:37 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1354,14 +1354,14 @@
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV111421C7vZ.jpg"/>
     </item>
     <item>
-      <title>神圣罗马帝国选帝侯的奥斯曼奴仆：近代欧洲处理异教土耳其人的案例（德意志-巴伐利亚）</title>
-      <link>https://www.bilibili.com/video/BV17T421e7Hb</link>
-      <guid isPermaLink="false">bili_494050-BV17T421e7Hb</guid>
-      <pubDate>Sat, 15 Jun 2024 03:23:00 +0000</pubDate>
-      <description>神圣罗马帝国选帝侯的奥斯曼奴仆：近代欧洲处理异教土耳其人的案例（德意志-巴伐利亚）</description>
-      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV17T421e7Hb.mp3" length="6035647" type="audio/mpeg"/>
-      <itunes:duration>00:12:34</itunes:duration>
-      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV17T421e7Hb.jpg"/>
+      <title>日本明治维新的阴暗面：长崎浦上基督教徒迫害事件</title>
+      <link>https://www.bilibili.com/video/BV13w4m1v7LW</link>
+      <guid isPermaLink="false">bili_494050-BV13w4m1v7LW</guid>
+      <pubDate>Sun, 09 Jun 2024 10:45:00 +0000</pubDate>
+      <description>讲讲浦上迫害事件。“文明开化”的明治维新同时也是尊皇拜神的明治维新，浦上迫害事件展现了与日本现代宣传的幕末维新期的“进取像”完全不同的、日本近代的实像</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV13w4m1v7LW.mp3" length="6976674" type="audio/mpeg"/>
+      <itunes:duration>00:14:32</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV13w4m1v7LW.jpg"/>
     </item>
   </channel>
 </rss>
