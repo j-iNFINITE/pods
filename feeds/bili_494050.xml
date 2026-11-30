@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 13:00:28 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 13:02:28 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -84,6 +84,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1Wjno6nETh.mp3" length="7456909" type="audio/mpeg"/>
       <itunes:duration>00:15:32</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1Wjno6nETh.jpg"/>
+    </item>
+    <item>
+      <title>欧洲贵族也算命？占卜术如何实施？神圣罗马帝国萨克森选帝侯的案例·近代早期的神秘学史</title>
+      <link>https://www.bilibili.com/video/BV1oDn26jEyk</link>
+      <guid isPermaLink="false">bili_494050-BV1oDn26jEyk</guid>
+      <pubDate>Thu, 22 Oct 2026 10:36:53 +0000</pubDate>
+      <description>欧洲贵族也算命？占卜术如何实施？神圣罗马帝国萨克森选帝侯的案例·近代早期的神秘学史</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1oDn26jEyk.mp3" length="5087081" type="audio/mpeg"/>
+      <itunes:duration>00:10:36</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1oDn26jEyk.jpg"/>
     </item>
     <item>
       <title>日本第一伟人？底层逆袭者？丰臣秀吉的形象演变史·日本战国时代武将的历史</title>
