@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 20:01:34 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 20:04:50 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1772,6 +1772,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1Nu4y1F7ex.mp3" length="5043621" type="audio/mpeg"/>
       <itunes:duration>00:10:30</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1Nu4y1F7ex.jpg"/>
+    </item>
+    <item>
+      <title>女忍者为什么是不存在的？又是如何被虚构的？日本忍者史（四）</title>
+      <link>https://www.bilibili.com/video/BV1R84y1j7X8</link>
+      <guid isPermaLink="false">bili_494050-BV1R84y1j7X8</guid>
+      <pubDate>Tue, 24 Jan 2023 03:53:03 +0000</pubDate>
+      <description>为了搞这期特意从日本买了书，网络上大部分的“忍者”信息是无效的、和学术界脱轨的。之前做了三期视频介绍忍者的史实情况，其实那三期多少有为这一期做铺垫的意思</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1R84y1j7X8.mp3" length="6080988" type="audio/mpeg"/>
+      <itunes:duration>00:12:40</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1R84y1j7X8.jpg"/>
     </item>
   </channel>
 </rss>
