@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 17:26:38 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 17:29:57 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1232,6 +1232,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV17Ytre6EFe.mp3" length="6260718" type="audio/mpeg"/>
       <itunes:duration>00:13:03</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV17Ytre6EFe.jpg"/>
+    </item>
+    <item>
+      <title>超越时代的先驱或是狂热神学者？闵采尔思想的真实情况与末路——托马斯·闵采尔（2）</title>
+      <link>https://www.bilibili.com/video/BV1z241epEDU</link>
+      <guid isPermaLink="false">bili_494050-BV1z241epEDU</guid>
+      <pubDate>Sun, 15 Sep 2024 04:51:57 +0000</pubDate>
+      <description>闵采尔第二期。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1z241epEDU.mp3" length="8547373" type="audio/mpeg"/>
+      <itunes:duration>00:17:48</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1z241epEDU.jpg"/>
     </item>
   </channel>
 </rss>
