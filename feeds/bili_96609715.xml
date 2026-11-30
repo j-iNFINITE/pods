@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 21:55:39 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 21:58:44 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -123,6 +123,29 @@ BGM：0:25 細野晴臣 - Shota &amp;amp; Yuri 2
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV11JYT6EEHG.mp3" length="14142375" type="audio/mpeg"/>
       <itunes:duration>00:29:28</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV11JYT6EEHG.jpg"/>
+    </item>
+    <item>
+      <title>俄罗斯克系恐怖佳作《拼齐碎片》下集</title>
+      <link>https://www.bilibili.com/video/BV1dit76UEaA</link>
+      <guid isPermaLink="false">bili_96609715-BV1dit76UEaA</guid>
+      <pubDate>Wed, 02 Sep 2026 13:00:00 +0000</pubDate>
+      <description>原文：https://mrakopedia.net/wiki/%D0%A1%D0%BE%D0%B1%D0%B5%D1%80%D0%B8_%D0%BA%D1%83%D1%81%D0%BE%D1%87%D0%BA%D0%B8
+作者：Sallivan
+BGM：0:10 Proyecto Oniric - Hidden Track G324
+2:19 阿保剛 - SHADY AMBIENCE
+4:16 光田康典 - poker face
+6:22 内山修作,千本木操 - A Strange Pasture
+9:03 Samuel Laflamme - Finding Key
+10:00 Ben Salisbury; Suvi-Eeva Äikäs – Untethered
+12:58 Samuel Laflamme - Surgeon Sneaking Part 2
+14:13 Samuel Laflamme – Pyromaniac
+16:46 Daniel Licht - Welcome to Devil&amp;#39;s Pit
+18:52 Ben Salisbury; Suvi-Eeva Äikäs - Search Party
+21:29 山岡晃 - Promise(Reprise)
+23:39 Daniel Licht - The Truth</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1dit76UEaA.mp3" length="12223107" type="audio/mpeg"/>
+      <itunes:duration>00:25:28</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1dit76UEaA.jpg"/>
     </item>
     <item>
       <title>俄罗斯克系恐怖佳作《拼齐碎片》上集---我接了个拼拼图的工作，那些画面和雇主似乎都不太对劲</title>
