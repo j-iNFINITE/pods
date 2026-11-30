@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 17:21:42 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 17:22:38 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1202,6 +1202,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1smCoYJEAk.mp3" length="6285169" type="audio/mpeg"/>
       <itunes:duration>00:13:06</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1smCoYJEAk.jpg"/>
+    </item>
+    <item>
+      <title>帝国海军计划与中欧、北欧争霸：近代早期神圣罗马帝国的政治结构与帝国海军计划（2）</title>
+      <link>https://www.bilibili.com/video/BV1ky2tYzEWh</link>
+      <guid isPermaLink="false">bili_494050-BV1ky2tYzEWh</guid>
+      <pubDate>Sat, 12 Oct 2024 09:20:20 +0000</pubDate>
+      <description>帝国海军第二期</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1ky2tYzEWh.mp3" length="8337557" type="audio/mpeg"/>
+      <itunes:duration>00:17:22</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1ky2tYzEWh.jpg"/>
     </item>
   </channel>
 </rss>
