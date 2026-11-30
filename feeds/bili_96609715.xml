@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 23:15:41 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 23:16:42 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -940,6 +940,34 @@ BGM：0:41 増田俊郎 - 雫道(しずくみち)
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV13WS1BMEwM.mp3" length="10492129" type="audio/mpeg"/>
       <itunes:duration>00:21:51</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV13WS1BMEwM.jpg"/>
+    </item>
+    <item>
+      <title>Reddit恐怖故事--银行收房人的离奇见闻</title>
+      <link>https://www.bilibili.com/video/BV1pHUbBrEKh</link>
+      <guid isPermaLink="false">bili_96609715-BV1pHUbBrEKh</guid>
+      <pubDate>Wed, 26 Nov 2025 13:00:00 +0000</pubDate>
+      <description>原文：https://www.reddit.com/r/nosleep/comments/131wsvw/i_inspect_foreclosed_houses_and_im_haunted_by_the/
+作者：Christian Wallis
+出版方：Velox Books
+出版方官网：veloxbooks.com
+BGM：0:35 Ben Salisbury; Suvi-Eeva Äikäs - Somewhere In Space Hangs My Heart
+2:15 Gustavo Santaolalla - The Last of Us (Astray)
+6:29 Arkadiusz Reikowski - Memories From The Child&amp;#39;s Room
+8:42 Ninja Tracks - Adore Alt Mix
+10:04 Gustavo Santaolalla - All Gone (Seasons)
+11:42 张英奎 - Fear I
+13:09 Ninja Tracks - Lights In The Sky
+14:51 Daniel Licht - Don&amp;#39;t Go In The Basement
+17:06 Arkadiusz Reikowski - Something In The Dark
+18:31 Arkadiusz Reikowski - These Thoughts Are Killing Me
+19:08 Arkadiusz Reikowski - The Walls Are Changing
+20:14 Colin Stetson - Second Séance Pt. 1
+21:12 Samuel Laflamme - That Lake Is Wrong
+23:20 Bobby Krlic - Jeeves Attacks
+25:21 Disasterpeace - Detroit</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1pHUbBrEKh.mp3" length="12807623" type="audio/mpeg"/>
+      <itunes:duration>00:26:41</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1pHUbBrEKh.jpg"/>
     </item>
   </channel>
 </rss>
