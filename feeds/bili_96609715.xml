@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 22:20:39 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 22:23:39 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -441,6 +441,28 @@ BGM：0:22 ヘクとパスカル - fish in the pool ・花屋敷
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1LWEQ6WEyP.mp3" length="10547926" type="audio/mpeg"/>
       <itunes:duration>00:21:58</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1LWEQ6WEyP.jpg"/>
+    </item>
+    <item>
+      <title>Reddit科幻恐怖--海洋比我们想象中更深邃 P2</title>
+      <link>https://www.bilibili.com/video/BV1jGVU6iEXj</link>
+      <guid isPermaLink="false">bili_96609715-BV1jGVU6iEXj</guid>
+      <pubDate>Wed, 03 Jun 2026 13:00:00 +0000</pubDate>
+      <description>原文：	https://old.reddit.com/r/nosleep/comments/c0ysyy/the_ocean_is_much_deeper_than_we_thought_part_2/
+作者：	Richard Saxon
+BGM：0:10 橙光音乐 - 心灵感应
+1:14 Gustavo Santaolalla - Vanishing Grace (Innocence)
+2:50 羽毛田丈史 - 誰もいない研究室
+5:45 Marc Streitenfeld - Begin Simulation
+9:38 Samuel Laflamme - Stealth Part 4
+10:08 Various Artists - Tyrant-1
+11:43 Marc Streitenfeld - Anything Is Better Than This
+13:17 Hildur Guðnadóttir - The Door
+15:32 Marc Streitenfeld - Bio Bomb
+17:26 Marc Streitenfeld - Serpent Skin18:56 Ben Frost - You Are Atheists
+19:31 Samuel Laflamme - Hide You in Ezekiel’s Blood</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1jGVU6iEXj.mp3" length="9994131" type="audio/mpeg"/>
+      <itunes:duration>00:20:49</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1jGVU6iEXj.jpg"/>
     </item>
   </channel>
 </rss>
