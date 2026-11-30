@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 14:07:27 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 14:07:35 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -394,6 +394,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1fiLr69E2k.mp3" length="6091646" type="audio/mpeg"/>
       <itunes:duration>00:12:41</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1fiLr69E2k.jpg"/>
+    </item>
+    <item>
+      <title>中世纪君王如何治国：神圣罗马帝国的巡游王权、城堡与行宫</title>
+      <link>https://www.bilibili.com/video/BV1M85X6eEBP</link>
+      <guid isPermaLink="false">bili_494050-BV1M85X6eEBP</guid>
+      <pubDate>Thu, 14 May 2026 11:41:30 +0000</pubDate>
+      <description>中世纪君王如何治国：神圣罗马帝国的巡游王权、城堡与行宫</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1M85X6eEBP.mp3" length="4406643" type="audio/mpeg"/>
+      <itunes:duration>00:09:11</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1M85X6eEBP.jpg"/>
     </item>
   </channel>
 </rss>
