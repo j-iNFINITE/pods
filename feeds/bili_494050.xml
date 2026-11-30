@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 17:35:36 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 17:36:39 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1272,6 +1272,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1aQWCehE6k.mp3" length="6730295" type="audio/mpeg"/>
       <itunes:duration>00:14:01</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1aQWCehE6k.jpg"/>
+    </item>
+    <item>
+      <title>周朝与神圣罗马帝国有何异同？两者能够被视为相似的政权吗？</title>
+      <link>https://www.bilibili.com/video/BV1dT421k7ak</link>
+      <guid isPermaLink="false">bili_494050-BV1dT421k7ak</guid>
+      <pubDate>Sat, 17 Aug 2024 03:27:10 +0000</pubDate>
+      <description>做一期简单的对比视频。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1dT421k7ak.mp3" length="7610099" type="audio/mpeg"/>
+      <itunes:duration>00:15:51</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1dT421k7ak.jpg"/>
     </item>
   </channel>
 </rss>
