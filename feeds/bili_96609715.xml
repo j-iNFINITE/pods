@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 22:14:44 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 22:15:42 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -311,6 +311,26 @@ BGM：0:21 Marc Streitenfeld - Father Is Shot
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV11HTv68E1s.mp3" length="16351499" type="audio/mpeg"/>
       <itunes:duration>00:34:04</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV11HTv68E1s.jpg"/>
+    </item>
+    <item>
+      <title>Reddit经典黑色幽默怪谈小说《加油站的故事》P1</title>
+      <link>https://www.bilibili.com/video/BV1FCj96hEjr</link>
+      <guid isPermaLink="false">bili_96609715-BV1FCj96hEjr</guid>
+      <pubDate>Wed, 24 Jun 2026 13:00:00 +0000</pubDate>
+      <description>原文：https://www.creepypasta.com/tales-from-the-gas-station/
+作者：Jack Townsend
+BGM：0:45 Tunguska Electronic Music Society - Empiric – Mist
+6:29 Tobias Lilja - The Nome in the Attic
+10:03 Ennio Morricone - A Faustian Bargain (alternate)
+12:22 Samuel Laflamme - Man Speaking
+13:55 Skyler McGlothlin - Last Lullaby
+18:28 Jóhann Jóhannsson - It&amp;#39;s Not Your Fault
+22:40 Ninja Tracks – Consequence
+25:25 Mark Korven - I Am The Witch Mercy
+26:46 Disasterpeace - Lakeward</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1FCj96hEjr.mp3" length="13906020" type="audio/mpeg"/>
+      <itunes:duration>00:28:58</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1FCj96hEjr.jpg"/>
     </item>
   </channel>
 </rss>
