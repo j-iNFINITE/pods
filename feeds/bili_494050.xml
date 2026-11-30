@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 15:37:34 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 15:40:44 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -794,6 +794,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1r8bNzuEpU.mp3" length="7106033" type="audio/mpeg"/>
       <itunes:duration>00:14:48</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1r8bNzuEpU.jpg"/>
+    </item>
+    <item>
+      <title>满山遍野的神罗小贵族和同盟：14世纪神圣罗马帝国的贵族会社和地方骑士团</title>
+      <link>https://www.bilibili.com/video/BV1FdhuzREva</link>
+      <guid isPermaLink="false">bili_494050-BV1FdhuzREva</guid>
+      <pubDate>Sun, 03 Aug 2025 03:29:10 +0000</pubDate>
+      <description>满山遍野的神罗小贵族和同盟：14世纪神圣罗马帝国的贵族会社和地方骑士团</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1FdhuzREva.mp3" length="8170575" type="audio/mpeg"/>
+      <itunes:duration>00:17:01</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1FdhuzREva.jpg"/>
     </item>
   </channel>
 </rss>
