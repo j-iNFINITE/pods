@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 18:22:31 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 18:23:26 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -806,16 +806,6 @@
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1r8bNzuEpU.jpg"/>
     </item>
     <item>
-      <title>满山遍野的神罗小贵族和同盟：14世纪神圣罗马帝国的贵族会社和地方骑士团</title>
-      <link>https://www.bilibili.com/video/BV1FdhuzREva</link>
-      <guid isPermaLink="false">bili_494050-BV1FdhuzREva</guid>
-      <pubDate>Sun, 03 Aug 2025 03:29:10 +0000</pubDate>
-      <description>满山遍野的神罗小贵族和同盟：14世纪神圣罗马帝国的贵族会社和地方骑士团</description>
-      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1FdhuzREva.mp3" length="8170575" type="audio/mpeg"/>
-      <itunes:duration>00:17:01</itunes:duration>
-      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1FdhuzREva.jpg"/>
-    </item>
-    <item>
       <title>神判、抢地、村斗：日本江户时代的农村山间领地与法律体系</title>
       <link>https://www.bilibili.com/video/BV1grbkz4E3B</link>
       <guid isPermaLink="false">bili_494050-BV1grbkz4E3B</guid>
@@ -1382,6 +1372,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV17T421e7Hb.mp3" length="6035647" type="audio/mpeg"/>
       <itunes:duration>00:12:34</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV17T421e7Hb.jpg"/>
+    </item>
+    <item>
+      <title>日本明治维新的阴暗面：长崎浦上基督教徒迫害事件</title>
+      <link>https://www.bilibili.com/video/BV13w4m1v7LW</link>
+      <guid isPermaLink="false">bili_494050-BV13w4m1v7LW</guid>
+      <pubDate>Sun, 09 Jun 2024 10:45:00 +0000</pubDate>
+      <description>讲讲浦上迫害事件。“文明开化”的明治维新同时也是尊皇拜神的明治维新，浦上迫害事件展现了与日本现代宣传的幕末维新期的“进取像”完全不同的、日本近代的实像</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV13w4m1v7LW.mp3" length="6976674" type="audio/mpeg"/>
+      <itunes:duration>00:14:32</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV13w4m1v7LW.jpg"/>
     </item>
     <item>
       <title>近代欧洲的内陆渔业：神圣罗马帝国修道院的案例</title>
