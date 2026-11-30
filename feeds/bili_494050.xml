@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 16:14:35 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 16:17:34 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -952,6 +952,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1vC5qzUEDk.mp3" length="5666589" type="audio/mpeg"/>
       <itunes:duration>00:11:48</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1vC5qzUEDk.jpg"/>
+    </item>
+    <item>
+      <title>黑死病阴影下的城市：14世纪神圣罗马帝国大瘟疫与汉萨城市·中世纪吕贝克等文德城市的案例——汉萨同盟史（11）</title>
+      <link>https://www.bilibili.com/video/BV1XGdVYqEpx</link>
+      <guid isPermaLink="false">bili_494050-BV1XGdVYqEpx</guid>
+      <pubDate>Thu, 10 Apr 2025 10:55:01 +0000</pubDate>
+      <description>黑死病阴影下的城市：14世纪神圣罗马帝国大瘟疫与汉萨城市·中世纪吕贝克等文德城市的案例——汉萨同盟史（11）</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1XGdVYqEpx.mp3" length="6044214" type="audio/mpeg"/>
+      <itunes:duration>00:12:35</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1XGdVYqEpx.jpg"/>
     </item>
   </channel>
 </rss>
