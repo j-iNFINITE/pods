@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 23:16:42 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 23:17:15 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -968,6 +968,35 @@ BGM：0:35 Ben Salisbury; Suvi-Eeva Äikäs - Somewhere In Space Hangs My Heart
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1pHUbBrEKh.mp3" length="12807623" type="audio/mpeg"/>
       <itunes:duration>00:26:41</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1pHUbBrEKh.jpg"/>
+    </item>
+    <item>
+      <title>CreepyPasta高分克苏鲁神话--雅库特事件</title>
+      <link>https://www.bilibili.com/video/BV1HSyjBFEpY</link>
+      <guid isPermaLink="false">bili_96609715-BV1HSyjBFEpY</guid>
+      <pubDate>Wed, 19 Nov 2025 13:00:00 +0000</pubDate>
+      <description>原文：https://www.creepypasta.com/the-yakutia-incident/
+作者：Andrew Layden
+BGM：0:40 Pocket Mirror Sound Team - Midnight Circus
+3:24 Various Artists - Tears For Remembrance
+7:25 Ben Salisbury; Suvi-Eeva Äikäs - The Truth
+10:01 Samuel Laflamme - Welcome to the Asylum
+11:07 Ben Frost - Sim Ambush
+14:02 Ben Salisbury; Suvi-Eeva Äikäs - Jo&amp;#39;s Theme
+16:49 Marc Streitenfeld - What Happened to Sue
+19:31 Samuel Laflamme - Female Ward
+20:21 Disasterpeace - Old Maid
+23:42 Proyecto Oniric - Hidden Track G324
+25:07 Marc Streitenfeld - Trust Cylinder
+28:29 Marc Streitenfeld - Mother Puts On the Veil
+31:13 Samuel Laflamme - I Thought We Were All Dead
+34:44 Mark Korven - A Witch Stole Sam
+37:38 梶浦由記 - M13 - 空の境界 Vol.7 殺人考察(後)
+38:05 Samuel Laflamme - That Lake Is Wrong
+39:29 Ben Frost - Mother Fights
+42:29 Thom Yorke - The Jumps</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1HSyjBFEpY.mp3" length="21524371" type="audio/mpeg"/>
+      <itunes:duration>00:44:51</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1HSyjBFEpY.jpg"/>
     </item>
   </channel>
 </rss>
