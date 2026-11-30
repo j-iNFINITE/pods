@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 23:17:15 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 23:17:43 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -997,6 +997,25 @@ BGM：0:40 Pocket Mirror Sound Team - Midnight Circus
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1HSyjBFEpY.mp3" length="21524371" type="audio/mpeg"/>
       <itunes:duration>00:44:51</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1HSyjBFEpY.jpg"/>
+    </item>
+    <item>
+      <title>【CreepyPasta】你可能想不起记忆发生改变的时间点，但我记得</title>
+      <link>https://www.bilibili.com/video/BV1ey1WBzEa3</link>
+      <guid isPermaLink="false">bili_96609715-BV1ey1WBzEa3</guid>
+      <pubDate>Wed, 05 Nov 2025 13:00:00 +0000</pubDate>
+      <description>原文：https://creepypasta.fandom.com/wiki/The_Mandela_Effect
+作者：Shadowswimmer77
+BGM：0:32 Arkadiusz Reikowski - Memories From The Child&amp;#39;s Room
+2:49 John Morris - The Elephant Man Theme
+7:08 ミツキヨ M2U - Feast of Spring
+9:56 山岡晃 - The Tainted Town
+10:45 Ben Frost - Welcome to Fortitude
+12:50 Proyecto Oniric - Hidden Track G324
+14:43 Daniel Licht - The Truth
+16:54 Ben Salisbury; Suvi-Eeva Äikäs - Jo&amp;#39;s Theme Reprise</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1ey1WBzEa3.mp3" length="9132926" type="audio/mpeg"/>
+      <itunes:duration>00:19:02</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1ey1WBzEa3.jpg"/>
     </item>
   </channel>
 </rss>
