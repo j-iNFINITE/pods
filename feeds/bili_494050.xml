@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 15:32:36 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 15:33:27 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -774,6 +774,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1BGhzziEZL.mp3" length="6233752" type="audio/mpeg"/>
       <itunes:duration>00:12:59</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1BGhzziEZL.jpg"/>
+    </item>
+    <item>
+      <title>御守是什么？御守是神道教的物件吗？日本御守的千年历史</title>
+      <link>https://www.bilibili.com/video/BV1ezeozQE1K</link>
+      <guid isPermaLink="false">bili_494050-BV1ezeozQE1K</guid>
+      <pubDate>Mon, 25 Aug 2025 11:07:25 +0000</pubDate>
+      <description>-</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1ezeozQE1K.mp3" length="5791133" type="audio/mpeg"/>
+      <itunes:duration>00:12:04</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1ezeozQE1K.jpg"/>
     </item>
   </channel>
 </rss>
