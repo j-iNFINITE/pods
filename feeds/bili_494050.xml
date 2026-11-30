@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 17:39:58 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 17:43:08 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1284,14 +1284,14 @@
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1dT421k7ak.jpg"/>
     </item>
     <item>
-      <title>神社结婚是被发明的传统？神前结婚式和白无垢背后的日本历史和文化</title>
-      <link>https://www.bilibili.com/video/BV1fZ421N7Af</link>
-      <guid isPermaLink="false">bili_494050-BV1fZ421N7Af</guid>
-      <pubDate>Fri, 09 Aug 2024 13:29:14 +0000</pubDate>
-      <description>简单讲讲神前结婚相关的话题</description>
-      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1fZ421N7Af.mp3" length="6411601" type="audio/mpeg"/>
-      <itunes:duration>00:13:21</itunes:duration>
-      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1fZ421N7Af.jpg"/>
+      <title>小贵族如何应对农民战争？一位神圣罗马帝国伯爵在图林根地区的经历</title>
+      <link>https://www.bilibili.com/video/BV1wW421R7WM</link>
+      <guid isPermaLink="false">bili_494050-BV1wW421R7WM</guid>
+      <pubDate>Sat, 03 Aug 2024 03:32:21 +0000</pubDate>
+      <description>小贵族如何应对农民战争？一位神圣罗马帝国伯爵在图林根地区的经历</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1wW421R7WM.mp3" length="6340548" type="audio/mpeg"/>
+      <itunes:duration>00:13:13</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1wW421R7WM.jpg"/>
     </item>
   </channel>
 </rss>
