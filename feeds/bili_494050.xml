@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 15:24:27 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 15:27:34 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -754,6 +754,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1UopRzGEuz.mp3" length="6345347" type="audio/mpeg"/>
       <itunes:duration>00:13:13</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1UopRzGEuz.jpg"/>
+    </item>
+    <item>
+      <title>臣民不交税？污蔑为异教徒后发动十字军征讨！神圣罗马帝国的自由民施泰丁人的历史</title>
+      <link>https://www.bilibili.com/video/BV1MhpJzVEkQ</link>
+      <guid isPermaLink="false">bili_494050-BV1MhpJzVEkQ</guid>
+      <pubDate>Sat, 13 Sep 2025 10:20:15 +0000</pubDate>
+      <description>臣民不交税？污蔑为异教徒后发动十字军征讨！神圣罗马帝国的自由民施泰丁人的历史</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1MhpJzVEkQ.mp3" length="8050411" type="audio/mpeg"/>
+      <itunes:duration>00:16:46</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1MhpJzVEkQ.jpg"/>
     </item>
   </channel>
 </rss>
