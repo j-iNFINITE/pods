@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 17:52:53 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 17:56:09 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1312,6 +1312,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1ZE4m1R7yK.mp3" length="8299523" type="audio/mpeg"/>
       <itunes:duration>00:17:17</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1ZE4m1R7yK.jpg"/>
+    </item>
+    <item>
+      <title>普罗大众的反抗与冲突的根源：德意志农民战争与16世纪神圣罗马帝国的社会</title>
+      <link>https://www.bilibili.com/video/BV176421f7qt</link>
+      <guid isPermaLink="false">bili_494050-BV176421f7qt</guid>
+      <pubDate>Sat, 13 Jul 2024 03:00:19 +0000</pubDate>
+      <description>讲讲农民战争发生的原因和涉及群体。这个“事件”并不是一个事件，也不是短期的事件，所以很难用一种线性叙述的方式直接讲述。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV176421f7qt.mp3" length="7855650" type="audio/mpeg"/>
+      <itunes:duration>00:16:22</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV176421f7qt.jpg"/>
     </item>
   </channel>
 </rss>
