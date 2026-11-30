@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 15:09:27 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 15:10:26 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -684,6 +684,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1fTC7BXE9G.mp3" length="7287636" type="audio/mpeg"/>
       <itunes:duration>00:15:11</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1fTC7BXE9G.jpg"/>
+    </item>
+    <item>
+      <title>全网最详细解说·日本妖怪鬼王酒吞童子的传说与演化</title>
+      <link>https://www.bilibili.com/video/BV1i71CBfErA</link>
+      <guid isPermaLink="false">bili_494050-BV1i71CBfErA</guid>
+      <pubDate>Tue, 04 Nov 2025 11:17:54 +0000</pubDate>
+      <description>讲一下酒吞童子的传说。这次尤其讲一下版本的问题（网络上大部分流传的版本都是夹杂各种错误消息）、酒吞童子故事诞生的基础、各种后世错误说法（比如酒吞童子是盗贼、是外国人等）</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1i71CBfErA.mp3" length="9966127" type="audio/mpeg"/>
+      <itunes:duration>00:20:46</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1i71CBfErA.jpg"/>
     </item>
   </channel>
 </rss>
