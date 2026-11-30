@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 22:15:42 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 22:16:17 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -331,6 +331,39 @@ BGM：0:45 Tunguska Electronic Music Society - Empiric – Mist
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1FCj96hEjr.mp3" length="13906020" type="audio/mpeg"/>
       <itunes:duration>00:28:58</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1FCj96hEjr.jpg"/>
+    </item>
+    <item>
+      <title>Reddit恐怖故事--我受雇修复一座废弃教堂里的壁画，可画中似乎有活物</title>
+      <link>https://www.bilibili.com/video/BV1n3L96bEZ9</link>
+      <guid isPermaLink="false">bili_96609715-BV1n3L96bEZ9</guid>
+      <pubDate>Wed, 17 Jun 2026 13:05:00 +0000</pubDate>
+      <description>原文：https://www.reddit.com/user/ChristianWallis/comments/1ffb9vd/i_was_hired_to_restore_a_mural_in_an_abandoned/
+作者：ChristianWallis
+出版方：Velox Books
+出版方官网：veloxbooks.com
+BGM：0:26 Bobby Krlic – Notes
+2:37 Bobby Krlic - Ritual In Transfigured Time
+4:04 Colin Stetson – Charlie
+7:52 Mark Korven - Hare In The Woods
+9:33 山岡晃 – Witchcraft
+13:42 ANANT-GARDE EYES - alter ego
+15:42 Thom Yorke - The Balance of Things
+17:22 Bobby Krlic - Three Things
+19:30 Skyler McGlothlin - Last Lullaby
+25:10 Marc Streitenfeld - Wolves Extreme
+27:04 Marc Streitenfeld – Grandmother
+29:21 JD Mayer – Convergence
+33:24 森水垚 - 扭曲的梦境
+34:18 Mark Korven - A Witch Stole Sam
+36:47 Marc Streitenfeld - King of This World
+38:39 Colin Stetson – Classroom
+40:42 Samuel Laflamme - Cannibal Chase
+41:37 Disasterpeace – Heels
+44:36 Jóhann Jóhannsson - It&amp;#39;s Not Your Fault
+48:20 菅野よう子 - 両足使い</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1n3L96bEZ9.mp3" length="23317206" type="audio/mpeg"/>
+      <itunes:duration>00:48:35</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1n3L96bEZ9.jpg"/>
     </item>
   </channel>
 </rss>
