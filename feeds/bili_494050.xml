@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 20:42:52 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 20:46:08 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1973,6 +1973,18 @@ ZDF纪录片《德国人（Die Deutschen）》片段来自b站：BV16s411Q7  （
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1CY411V7nr.mp3" length="6552454" type="audio/mpeg"/>
       <itunes:duration>00:13:39</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1CY411V7nr.jpg"/>
+    </item>
+    <item>
+      <title>神圣罗马帝国的帝国村庄：关于自治的几个角度、地图展现的观念、消亡</title>
+      <link>https://www.bilibili.com/video/BV16F411H7s3</link>
+      <guid isPermaLink="false">bili_494050-BV16F411H7s3</guid>
+      <pubDate>Tue, 01 Feb 2022 08:36:08 +0000</pubDate>
+      <description>帝国村庄第二期。视频中途有一段声音可能较小，暂时调不起来……
+这期之后应该就先做别的话题了。
+感谢各位朋友的观看，恳请各位朋友点个三连！！！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV16F411H7s3.mp3" length="5425210" type="audio/mpeg"/>
+      <itunes:duration>00:11:18</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV16F411H7s3.jpg"/>
     </item>
   </channel>
 </rss>
