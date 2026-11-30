@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 17:11:35 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 17:12:36 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1162,6 +1162,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1ygDBY7Emk.mp3" length="6035856" type="audio/mpeg"/>
       <itunes:duration>00:12:34</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1ygDBY7Emk.jpg"/>
+    </item>
+    <item>
+      <title>忍者需要用武器吗？忍者的最大谣言之一：忍者镰刀、忍刀、手里剑</title>
+      <link>https://www.bilibili.com/video/BV1YUSBYtEuR</link>
+      <guid isPermaLink="false">bili_494050-BV1YUSBYtEuR</guid>
+      <pubDate>Sat, 02 Nov 2024 12:47:18 +0000</pubDate>
+      <description>讲讲武器忍具的问题。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1YUSBYtEuR.mp3" length="5363151" type="audio/mpeg"/>
+      <itunes:duration>00:11:10</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1YUSBYtEuR.jpg"/>
     </item>
   </channel>
 </rss>
