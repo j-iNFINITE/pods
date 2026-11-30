@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 23:09:26 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 23:10:39 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -863,6 +863,29 @@ BGM：0:16 Alembic – baby
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV142BLBDEWR.mp3" length="11384054" type="audio/mpeg"/>
       <itunes:duration>00:23:43</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV142BLBDEWR.jpg"/>
+    </item>
+    <item>
+      <title>日本灵异惊悚恐怖怪谈两则--守灵夜&amp;离谱的鬼屋</title>
+      <link>https://www.bilibili.com/video/BV12aqGBzEZB</link>
+      <guid isPermaLink="false">bili_96609715-BV12aqGBzEZB</guid>
+      <pubDate>Wed, 17 Dec 2025 13:00:00 +0000</pubDate>
+      <description>原文：https://nwknews.jp/archives/6136766.html
+https://nwknews.jp/archives/4830392.html
+BGM：0:30 https://nwknews.jp/archives/4830392.html
+3:08 増田俊郎 - 鈴の実 Part 1
+4:16 瀬川英史 - 恐怖
+4:21 远藤浩二 - 着信アリ
+6:43 金俊成 - 무서운 개
+7:09 川井憲次 - 怪谈のおしまい
+9:07 佐藤史朗 - Distant Trace 遠い面影～ねじれた時空間
+10:18 内山修作,千本木操 - A Strange Pasture
+13:16 中川幸太郎 - 悪魔の微笑み
+15:19 加藤達也 - 御目方教
+17:02 Daniel Licht - Clowning Around With Monsters
+19:52 Tobias Lilja - Hunger I</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV12aqGBzEZB.mp3" length="10291300" type="audio/mpeg"/>
+      <itunes:duration>00:21:26</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV12aqGBzEZB.jpg"/>
     </item>
   </channel>
 </rss>
