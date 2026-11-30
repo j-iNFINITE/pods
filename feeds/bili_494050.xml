@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 19:51:47 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 19:55:03 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1742,6 +1742,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1VM4y1a72E.mp3" length="5760622" type="audio/mpeg"/>
       <itunes:duration>00:12:00</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1VM4y1a72E.jpg"/>
+    </item>
+    <item>
+      <title>中世纪史书如何尬吹君主：《萨克森人的事迹》与神圣罗马帝国的奥托王朝</title>
+      <link>https://www.bilibili.com/video/BV1dM411K78c</link>
+      <guid isPermaLink="false">bili_494050-BV1dM411K78c</guid>
+      <pubDate>Wed, 05 Apr 2023 03:31:56 +0000</pubDate>
+      <description>之前直播已经把这套书讲完了，这次做一点内容相关的总结</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1dM411K78c.mp3" length="5407663" type="audio/mpeg"/>
+      <itunes:duration>00:11:16</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1dM411K78c.jpg"/>
     </item>
   </channel>
 </rss>
