@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 14:00:58 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 14:01:26 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -354,6 +354,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1LeJE6hEne.mp3" length="6458614" type="audio/mpeg"/>
       <itunes:duration>00:13:27</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1LeJE6hEne.jpg"/>
+    </item>
+    <item>
+      <title>中世纪的武器产业是什么样的？中世纪的武器生产与消费·阿拉贡王国为主的案例科普</title>
+      <link>https://www.bilibili.com/video/BV1tkE76VEAj</link>
+      <guid isPermaLink="false">bili_494050-BV1tkE76VEAj</guid>
+      <pubDate>Tue, 09 Jun 2026 11:55:23 +0000</pubDate>
+      <description>中世纪的武器产业是什么样的？中世纪的武器生产与消费·阿拉贡王国为主的案例科普</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1tkE76VEAj.mp3" length="5488949" type="audio/mpeg"/>
+      <itunes:duration>00:11:26</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1tkE76VEAj.jpg"/>
     </item>
   </channel>
 </rss>
