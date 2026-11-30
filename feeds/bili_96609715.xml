@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 21:49:11 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 21:52:33 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -84,6 +84,24 @@ BGM：0:54 the tumbled sea - summer vi
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1hcW16kEUP.mp3" length="13216178" type="audio/mpeg"/>
       <itunes:duration>00:27:32</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1hcW16kEUP.jpg"/>
+    </item>
+    <item>
+      <title>Reddit恐怖故事--10岁那年，爷爷扔给我一把铁锹，带我去挖奶奶的坟</title>
+      <link>https://www.bilibili.com/video/BV123x26rEwZ</link>
+      <guid isPermaLink="false">bili_96609715-BV123x26rEwZ</guid>
+      <pubDate>Wed, 04 Nov 2026 13:00:00 +0000</pubDate>
+      <description>原文：https://www.reddit.com/r/nosleep/comments/2sapil/when_i_was_10_my_granddad_tossed_me_a_shovel_and/
+作者：Jimmy Juliano
+BGM：0:16 Robert Haigh - Cage of Shadows
+3:41 Max Richter - Circles From The Rue Simon – Crubellier
+5:18 橙光音乐 - 寒夜
+6:57 Nate Connelly - Dead Flower Blossom II
+9:56 Ennio Morricone - A Faustian Bargain (alternate)
+11:33 蓜島邦明 - 目覚め
+12:48 Samuel Safa - Sylvia&amp;#39;s Dolls</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV123x26rEwZ.mp3" length="7005931" type="audio/mpeg"/>
+      <itunes:duration>00:14:36</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV123x26rEwZ.jpg"/>
     </item>
     <item>
       <title>俄罗斯克系恐怖佳作《拼齐碎片》上集---我接了个拼拼图的工作，那些画面和雇主似乎都不太对劲</title>
