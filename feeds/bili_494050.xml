@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 17:01:36 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 17:04:37 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1084,16 +1084,6 @@
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1sDwkedEtu.jpg"/>
     </item>
     <item>
-      <title>忍者到底是不是刺客？忍者叫做志能便？详细分析日本忍者的一个谜团与一个谣言——日本忍者的历史</title>
-      <link>https://www.bilibili.com/video/BV1KacUegEq1</link>
-      <guid isPermaLink="false">bili_494050-BV1KacUegEq1</guid>
-      <pubDate>Tue, 14 Jan 2025 10:35:00 +0000</pubDate>
-      <description>讲两个话题，一个是广为流传的错误说法，一个是根深蒂固的忍者印象</description>
-      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1KacUegEq1.mp3" length="4415845" type="audio/mpeg"/>
-      <itunes:duration>00:09:12</itunes:duration>
-      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1KacUegEq1.jpg"/>
-    </item>
-    <item>
       <title>汉萨同盟的巅峰时刻？汉萨城市与丹麦国王的交锋、成败、神话：汉萨同盟史（4）</title>
       <link>https://www.bilibili.com/video/BV1QfrVYNE3R</link>
       <guid isPermaLink="false">bili_494050-BV1QfrVYNE3R</guid>
@@ -1112,6 +1102,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1vBC6YHEua.mp3" length="7197364" type="audio/mpeg"/>
       <itunes:duration>00:15:00</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1vBC6YHEua.jpg"/>
+    </item>
+    <item>
+      <title>地区封锁、集会制度、德意志身份概念·汉萨同盟的整体化：汉萨同盟史（3）</title>
+      <link>https://www.bilibili.com/video/BV156kwYkE9y</link>
+      <guid isPermaLink="false">bili_494050-BV156kwYkE9y</guid>
+      <pubDate>Thu, 19 Dec 2024 10:30:00 +0000</pubDate>
+      <description>汉萨第三期！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV156kwYkE9y.mp3" length="8460436" type="audio/mpeg"/>
+      <itunes:duration>00:17:38</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV156kwYkE9y.jpg"/>
     </item>
   </channel>
 </rss>
