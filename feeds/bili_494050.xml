@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 14:39:49 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 14:43:00 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -554,6 +554,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV13zcvzqEeX.mp3" length="8155737" type="audio/mpeg"/>
       <itunes:duration>00:16:59</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV13zcvzqEeX.jpg"/>
+    </item>
+    <item>
+      <title>详解日本鬼·颠覆刻板印象：日本的鬼到底是什么？日本鬼是本土文化吗？日本鬼必须长角吗？</title>
+      <link>https://www.bilibili.com/video/BV1kkFnz5EKD</link>
+      <guid isPermaLink="false">bili_494050-BV1kkFnz5EKD</guid>
+      <pubDate>Sat, 07 Feb 2026 02:58:38 +0000</pubDate>
+      <description>详解日本鬼·颠覆刻板印象：日本的鬼到底是什么？日本鬼是本土文化吗？日本鬼必须长角吗？</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1kkFnz5EKD.mp3" length="9177020" type="audio/mpeg"/>
+      <itunes:duration>00:19:07</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1kkFnz5EKD.jpg"/>
     </item>
   </channel>
 </rss>
