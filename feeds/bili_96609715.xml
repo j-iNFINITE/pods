@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 23:21:40 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 23:24:48 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1061,6 +1061,36 @@ BGM：0:13 梶浦由記 - doubt #2
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1ncs8zhEcJ.mp3" length="11864707" type="audio/mpeg"/>
       <itunes:duration>00:24:43</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1ncs8zhEcJ.jpg"/>
+    </item>
+    <item>
+      <title>Reddit恐怖故事--无门小镇，被诅咒的故乡</title>
+      <link>https://www.bilibili.com/video/BV1c44izRE3V</link>
+      <guid isPermaLink="false">bili_96609715-BV1c44izRE3V</guid>
+      <pubDate>Wed, 15 Oct 2025 13:00:00 +0000</pubDate>
+      <description>原文：https://www.reddit.com/r/nosleep/comments/1jxry86/a_town_without_doors/
+作者：Saturdead
+BGM：0:21 ゴンチチ - Morning My Home
+1:58 Abel Korzeniowski - Revolving Door
+7:10 Ben Salisbury; Suvi-Eeva Äikäs - Jo&amp;#39;s Theme
+9:18 Ben Frost – Slaughter
+11:12 Marc Streitenfeld - Mother Returns
+12:56 新田高史 – Enigma
+14:10 Bobby Krlic - Sail Away
+17:36 Ben Frost – Family
+20:31 Jessica Curry - The Children
+21:17 Michael Wandmacher – Piranha
+23:59 Daniel Licht - Blood Theme
+27:22 Gustavo Santaolalla – Shadows
+28:20 Mark Korven - A Witch Stole Sam
+30:36 Ben Frost - Father Finds the Children
+33:18 Ennio Morricone - Icy Fusion Fizzles (alternate)
+35:16 Daniel Licht - You&amp;#39;re on the Menu Today
+37:06 Nox Arcana - Veil of Darkness – Original
+39:39 北村友香,KOKIA - Firelink Shrine
+42:40 Jessica Curry - The New Century</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1c44izRE3V.mp3" length="21385190" type="audio/mpeg"/>
+      <itunes:duration>00:44:33</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1c44izRE3V.jpg"/>
     </item>
   </channel>
 </rss>
