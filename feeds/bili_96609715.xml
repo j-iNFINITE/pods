@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 23:18:37 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 23:21:40 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1033,6 +1033,34 @@ BGM：1:26 TOMISIRO - 鬼灯の冷徹 メインテーマ
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1u4y2B4Ee9.mp3" length="7869226" type="audio/mpeg"/>
       <itunes:duration>00:16:24</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1u4y2B4Ee9.jpg"/>
+    </item>
+    <item>
+      <title>日本细思恐极短篇恐怖故事4则--录像带修复 | 校内广播 | 纪念照 | 防灾广播</title>
+      <link>https://www.bilibili.com/video/BV1ncs8zhEcJ</link>
+      <guid isPermaLink="false">bili_96609715-BV1ncs8zhEcJ</guid>
+      <pubDate>Wed, 22 Oct 2025 13:00:00 +0000</pubDate>
+      <description>原文：https://kikikaikai.kusuguru.co.jp/1186
+https://kikikaikai.kusuguru.co.jp/34881
+https://kikikaikai.kusuguru.co.jp/1398
+https://kikikaikai.kusuguru.co.jp/36503
+视频素材：https://www.youtube.com/watch?v=ui_ObX9Hr6M
+https://www.youtube.com/watch?v=W96C5t_p678
+BGM：0:13 梶浦由記 - doubt #2
+3:23 川井憲次 - 犯人の苦悩-
+5:20 羽毛田丈史 - そして回路は
+6:25 Bobby Krlic - Hårga, Collapsing
+7:42 神前暁 - 怪谈の恐怖
+8:58 佐藤史朗 - Embryo 胎内に宿したもの
+10:53 鳴瀬シュウヘイ - 恐怖の足音
+13:24 Sean Lennon - Elsinore Revisited
+16:18 Ryan Amon - Soothing Hymn
+19:20 Charlie Clouser – Insane
+21:14 羽毛田丈史 - 霊魂の交わり
+22:30 张英奎 - Fear I
+23:05 三澤康広 - ぎゃああああ</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1ncs8zhEcJ.mp3" length="11864707" type="audio/mpeg"/>
+      <itunes:duration>00:24:43</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1ncs8zhEcJ.jpg"/>
     </item>
   </channel>
 </rss>
