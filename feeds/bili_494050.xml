@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 13:45:09 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 13:48:20 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -304,6 +304,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1dbMH63Ehj.mp3" length="6438761" type="audio/mpeg"/>
       <itunes:duration>00:13:25</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1dbMH63Ehj.jpg"/>
+    </item>
+    <item>
+      <title>选帝侯权臣、美因茨第二国君：神圣罗马帝国的哈特穆特十三世的生涯·神罗贵族史</title>
+      <link>https://www.bilibili.com/video/BV1SyT76DE6s</link>
+      <guid isPermaLink="false">bili_494050-BV1SyT76DE6s</guid>
+      <pubDate>Fri, 03 Jul 2026 10:30:00 +0000</pubDate>
+      <description>选帝侯权臣、美因茨第二国君：神圣罗马帝国的哈特穆特十三世的生涯·神罗贵族史</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1SyT76DE6s.mp3" length="6455897" type="audio/mpeg"/>
+      <itunes:duration>00:13:27</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1SyT76DE6s.jpg"/>
     </item>
   </channel>
 </rss>
