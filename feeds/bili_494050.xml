@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 17:31:40 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 17:34:58 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1252,6 +1252,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1xipneJEbA.mp3" length="8944225" type="audio/mpeg"/>
       <itunes:duration>00:18:38</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1xipneJEbA.jpg"/>
+    </item>
+    <item>
+      <title>真实的日本战国男同是什么样的？丰臣秀吉、德川家康、伊达政宗、大内义隆四个男色众道事例</title>
+      <link>https://www.bilibili.com/video/BV1gQnReJEVu</link>
+      <guid isPermaLink="false">bili_494050-BV1gQnReJEVu</guid>
+      <pubDate>Tue, 03 Sep 2024 10:45:00 +0000</pubDate>
+      <description>众道第二期，再讲几个事例的情况</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1gQnReJEVu.mp3" length="6390077" type="audio/mpeg"/>
+      <itunes:duration>00:13:19</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1gQnReJEVu.jpg"/>
     </item>
   </channel>
 </rss>
