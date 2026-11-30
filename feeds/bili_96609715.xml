@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 22:09:13 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 22:09:47 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -238,6 +238,31 @@ BGM：1:00 神前暁 - 閉鎖空間
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV131g66cEQk.mp3" length="11430238" type="audio/mpeg"/>
       <itunes:duration>00:23:49</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV131g66cEQk.jpg"/>
+    </item>
+    <item>
+      <title>Reddit经典黑色幽默怪谈小说《加油站的故事》P4（完结）</title>
+      <link>https://www.bilibili.com/video/BV11SNq6wEd8</link>
+      <guid isPermaLink="false">bili_96609715-BV11SNq6wEd8</guid>
+      <pubDate>Wed, 15 Jul 2026 13:00:00 +0000</pubDate>
+      <description>原文：https://www.creepypasta.com/tales-from-the-gas-station/
+作者：Jack Townsend
+BGM：0:34 Gabe Castro - The forest - Main Menu
+3:38 Gustavo Santaolalla - The Last of Us (Never Again)
+458 Gustavo Santaolalla - The Outbreak
+6:20 Samuel Laflamme - Man Speaking
+7:12 Gustavo Santaolalla - All Gone (The Outside)
+8:03 Gustavo Santaolalla - All Gone (The Outside)
+9:35 Andrew Buresh – Evasion
+10:57 Samuel Laflamme – Finale
+13:07 Ninja Tracks – Consequence
+15:11 Mark Korven - I Am The Witch Mercy
+16:47 Marc Streitenfeld - Maybe This Is Paradise
+18:42 JD Mayer – Answers
+19:55 Skyler McGlothlin - Last Lullaby
+27:03 Gustavo Santaolalla - Fleeting (Affection)</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV11SNq6wEd8.mp3" length="13816158" type="audio/mpeg"/>
+      <itunes:duration>00:28:47</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV11SNq6wEd8.jpg"/>
     </item>
   </channel>
 </rss>
