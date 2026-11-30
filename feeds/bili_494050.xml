@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 20:15:36 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 20:18:34 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1854,6 +1854,18 @@ bgm 流るる時</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1xa411K7LQ.mp3" length="6953060" type="audio/mpeg"/>
       <itunes:duration>00:14:29</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1xa411K7LQ.jpg"/>
+    </item>
+    <item>
+      <title>花了900年还定不下名字的帝国——再论神圣罗马帝国之名的演变和内涵（3）</title>
+      <link>https://www.bilibili.com/video/BV1KT411g78y</link>
+      <guid isPermaLink="false">bili_494050-BV1KT411g78y</guid>
+      <pubDate>Fri, 08 Jul 2022 09:36:21 +0000</pubDate>
+      <description>这次是神圣罗马帝国国名的最后一期，内容比较难，希望大家耐心看完。视频介绍德意志类术语，以及给出一个国名的整体描述：帝国一直无固定国名，在不同文本中，人们选择了不同的术语。德意志帝国也好，神圣罗马帝国也好，都被官方使用着，却又不是唯一的“法定正式国名”。
+
+视频制作不易，还请各位朋友给个三连或者点赞！！！谢谢大家！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1KT411g78y.mp3" length="6918787" type="audio/mpeg"/>
+      <itunes:duration>00:14:25</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1KT411g78y.jpg"/>
     </item>
   </channel>
 </rss>
