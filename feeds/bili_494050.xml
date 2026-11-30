@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 17:04:37 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 17:06:39 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1112,6 +1112,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV156kwYkE9y.mp3" length="8460436" type="audio/mpeg"/>
       <itunes:duration>00:17:38</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV156kwYkE9y.jpg"/>
+    </item>
+    <item>
+      <title>如何打中世纪商战？中世纪汉萨同盟的早期合作与竞争：汉萨同盟史（2）</title>
+      <link>https://www.bilibili.com/video/BV1THqDYHE76</link>
+      <guid isPermaLink="false">bili_494050-BV1THqDYHE76</guid>
+      <pubDate>Thu, 12 Dec 2024 10:35:00 +0000</pubDate>
+      <description>汉萨同盟第二期！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1THqDYHE76.mp3" length="9523307" type="audio/mpeg"/>
+      <itunes:duration>00:19:50</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1THqDYHE76.jpg"/>
     </item>
   </channel>
 </rss>
