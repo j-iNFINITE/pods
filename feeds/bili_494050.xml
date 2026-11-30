@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 19:12:37 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 19:12:52 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1562,6 +1562,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV16G411q7U5.mp3" length="7721485" type="audio/mpeg"/>
       <itunes:duration>00:16:05</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV16G411q7U5.jpg"/>
+    </item>
+    <item>
+      <title>选举人如何产生？选帝侯的历史基础与神圣罗马帝国的政治文化</title>
+      <link>https://www.bilibili.com/video/BV1Fg4y1C7EE</link>
+      <guid isPermaLink="false">bili_494050-BV1Fg4y1C7EE</guid>
+      <pubDate>Sat, 30 Dec 2023 03:20:00 +0000</pubDate>
+      <description>讲一下大空位到阿尔布雷希特一世这段时期的情况，选举人规定是如何产生的</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1Fg4y1C7EE.mp3" length="5105270" type="audio/mpeg"/>
+      <itunes:duration>00:10:38</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1Fg4y1C7EE.jpg"/>
     </item>
   </channel>
 </rss>
