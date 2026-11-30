@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 19:45:10 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 19:48:30 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1722,6 +1722,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1Zj411D7Be.mp3" length="5568152" type="audio/mpeg"/>
       <itunes:duration>00:11:36</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1Zj411D7Be.jpg"/>
+    </item>
+    <item>
+      <title>日文字符由神创制？日本神代文字的概念史</title>
+      <link>https://www.bilibili.com/video/BV1MM4y1h7Ag</link>
+      <guid isPermaLink="false">bili_494050-BV1MM4y1h7Ag</guid>
+      <pubDate>Mon, 01 May 2023 10:05:00 +0000</pubDate>
+      <description>一期小话题，神代文字概述</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1MM4y1h7Ag.mp3" length="5823525" type="audio/mpeg"/>
+      <itunes:duration>00:12:08</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1MM4y1h7Ag.jpg"/>
     </item>
   </channel>
 </rss>
