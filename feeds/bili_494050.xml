@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 18:27:27 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 18:30:38 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1374,16 +1374,6 @@
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV17T421e7Hb.jpg"/>
     </item>
     <item>
-      <title>铁炮演武、巡逻护卫：日本江户时代的忍者的样貌——尾张藩忍者的案例</title>
-      <link>https://www.bilibili.com/video/BV1Ry411Y7nD</link>
-      <guid isPermaLink="false">bili_494050-BV1Ry411Y7nD</guid>
-      <pubDate>Sat, 18 May 2024 03:25:04 +0000</pubDate>
-      <description>铁炮演武、巡逻护卫：日本江户时代的忍者的样貌——尾张藩忍者的案例</description>
-      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1Ry411Y7nD.mp3" length="5036090" type="audio/mpeg"/>
-      <itunes:duration>00:10:29</itunes:duration>
-      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1Ry411Y7nD.jpg"/>
-    </item>
-    <item>
       <title>近代欧洲的内陆渔业：神圣罗马帝国修道院的案例</title>
       <link>https://www.bilibili.com/video/BV1zH4y1G73B</link>
       <guid isPermaLink="false">bili_494050-BV1zH4y1G73B</guid>
@@ -1402,6 +1392,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1df421S78f.mp3" length="6662794" type="audio/mpeg"/>
       <itunes:duration>00:13:53</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1df421S78f.jpg"/>
+    </item>
+    <item>
+      <title>日本神道史（十五）：近代知识分子与民俗学对神道的虚构（本系列暂时完结）</title>
+      <link>https://www.bilibili.com/video/BV1Tm421s7UZ</link>
+      <guid isPermaLink="false">bili_494050-BV1Tm421s7UZ</guid>
+      <pubDate>Sat, 27 Apr 2024 11:08:41 +0000</pubDate>
+      <description>神道系列暂时完结。实际上神道这个话题还有很多内容没讲，以后有机会再补充吧。很多相关认识我在以往视频里已经介绍，可能需要不了解的朋友参考往期视频</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1Tm421s7UZ.mp3" length="8108933" type="audio/mpeg"/>
+      <itunes:duration>00:16:54</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1Tm421s7UZ.jpg"/>
     </item>
   </channel>
 </rss>
