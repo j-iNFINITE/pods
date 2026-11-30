@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 13:07:27 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 13:08:26 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -134,6 +134,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1mKaS6PERh.mp3" length="5705451" type="audio/mpeg"/>
       <itunes:duration>00:11:53</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1mKaS6PERh.jpg"/>
+    </item>
+    <item>
+      <title>这可能是日本最假的历史人物：女忍者-巫女望月千代女·日本战国时代的虚构女性</title>
+      <link>https://www.bilibili.com/video/BV1Qyh16ZEuW</link>
+      <guid isPermaLink="false">bili_494050-BV1Qyh16ZEuW</guid>
+      <pubDate>Fri, 25 Sep 2026 14:06:28 +0000</pubDate>
+      <description>想了想，确实很少有一个历史人物一如望月千代女这般假。其本身的“证据”是假的，其成立的一种前提也是不成立的（现代普遍认为存在的女忍者）。战国时代，虚假程度能与之比肩的大概是“濑户内海的贞德”鹤姬</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1Qyh16ZEuW.mp3" length="5643802" type="audio/mpeg"/>
+      <itunes:duration>00:11:45</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1Qyh16ZEuW.jpg"/>
     </item>
     <item>
       <title>日本第一伟人？底层逆袭者？丰臣秀吉的形象演变史·日本战国时代武将的历史</title>
