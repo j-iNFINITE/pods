@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 22:27:46 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 22:31:15 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -511,6 +511,25 @@ BGM：0:26 Colin Stetson - Second Séance Pt. 1
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV192LC69E7a.mp3" length="18760197" type="audio/mpeg"/>
       <itunes:duration>00:39:05</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV192LC69E7a.jpg"/>
+    </item>
+    <item>
+      <title>俄罗斯2ch 西伯利亚边陲怪谈集--五面大楼是真实存在的</title>
+      <link>https://www.bilibili.com/video/BV185R4BFEVu</link>
+      <guid isPermaLink="false">bili_96609715-BV185R4BFEVu</guid>
+      <pubDate>Wed, 06 May 2026 13:00:00 +0000</pubDate>
+      <description>原文：https://2ch.org/sn/res/873301.html
+BGM：0:13 AK,Rameses B - Butterflies (AK Remix)
+1:51 Jerry Fielding - The Mechanic
+4:08 Ben Salisbury; Suvi-Eeva Äikäs - A Trail Of Beads
+6:05 Alhazred - The Crying Orc (Burzum Cover)
+7:5 Samuel Laflamme - I Thought We Were All Dead
+11:36 阿保剛 - FAIRY&amp;#39;S DANCE
+15:13 Arkadiusz Reikowski - Paintings On The Walls part 1
+18:00 Cris Velasco - Company of Heroes 2 Original Soundtrack - Main Theme
+21:12 Mikael Tariverdiev - Лирическая тема</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV185R4BFEVu.mp3" length="11038611" type="audio/mpeg"/>
+      <itunes:duration>00:23:00</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV185R4BFEVu.jpg"/>
     </item>
   </channel>
 </rss>
