@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 23:41:12 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 23:41:38 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1270,6 +1270,27 @@ BGM：0:33 濱本麻央 - Mind of frenzy
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV195NJzGEr8.mp3" length="11019384" type="audio/mpeg"/>
       <itunes:duration>00:22:57</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV195NJzGEr8.jpg"/>
+    </item>
+    <item>
+      <title>なつのさん系列日本恐怖怪谈《袋子大人》</title>
+      <link>https://www.bilibili.com/video/BV1AsMnzKE37</link>
+      <guid isPermaLink="false">bili_96609715-BV1AsMnzKE37</guid>
+      <pubDate>Wed, 11 Jun 2025 13:00:00 +0000</pubDate>
+      <description>原文：https://nazolog.com/blog-entry-5176.html
+BGM：0:15 ゴンチチ - 歩いても 歩いても -ending version-
+2:23 増田俊郎 - 風の手枕
+3:52 和田薫 - 死魂
+5:53 増田俊郎 - 遭遇
+7:23 村松崇継 - 谜の疫病
+8:25 ゴンチチ - オムスビトマヨネーズ
+10:00 増田俊郎 - 松崎绫子 仪式
+12:05 増田俊郎 - 物の怪衆の住処
+13:49 増田俊郎 - 子夜
+15:52 梅林茂 - 八百比丘尼のテーマ·止まった時間
+18:09 高梨康治 - 恋 ~koigokoro~</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1AsMnzKE37.mp3" length="9630723" type="audio/mpeg"/>
+      <itunes:duration>00:20:04</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1AsMnzKE37.jpg"/>
     </item>
   </channel>
 </rss>
