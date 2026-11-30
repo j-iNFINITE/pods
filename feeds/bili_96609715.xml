@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 22:31:15 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 22:31:43 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -530,6 +530,35 @@ BGM：0:13 AK,Rameses B - Butterflies (AK Remix)
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV185R4BFEVu.mp3" length="11038611" type="audio/mpeg"/>
       <itunes:duration>00:23:00</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV185R4BFEVu.jpg"/>
+    </item>
+    <item>
+      <title>日本2ch恐怖怪谈 超凶险鬼屋“白房子”原文演播【幽灵屋敷】</title>
+      <link>https://www.bilibili.com/video/BV1DC9xB4E4h</link>
+      <guid isPermaLink="false">bili_96609715-BV1DC9xB4E4h</guid>
+      <pubDate>Wed, 29 Apr 2026 12:58:54 +0000</pubDate>
+      <description>原文：https://fumibako.com/kowai/story/9/8231.html
+BGM：0:11 Gustavo Santaolalla – Shadows
+1:33 Mark Mancina - Between Worlds
+2:49 川井憲次 - 真実
+4:28 The Industrialism - Plicking Myself
+5:39 The Industrialism - Plicking Myself &amp;amp; Thom Yorke - Synthesizer Speaks
+8:04 羽毛田丈史 - 誰もいない研究室
+9:39 佐藤直紀 - 过去の记忆
+10:55 张卫帆 – Paranoid
+12:03 羽毛田丈史 - 別の視点
+13:34 佐藤史朗 - Gloom 伽椰子テーマ～暗がりにいたもの
+14:52 Danny Bensi,Saunder Jurriaans - Back to Jane
+15:53 川井憲次 - 恐怖
+16:51 Samuel Laflamme – Ladder
+18:04 Rockid Lee - 坏坏 &amp;amp; Rockid Lee - 毛虫
+19:45 大谷幸 - 血に潜む謎
+21:28 吴欣颖 - 地府寻亲
+23:07 Samuel Laflamme - Soldier Death
+23:35 Samuel Laflamme - Surgeon Sneaking Part 2
+24:32 Tobias Lilja - Lure of the Maw</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1DC9xB4E4h.mp3" length="13050875" type="audio/mpeg"/>
+      <itunes:duration>00:27:11</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1DC9xB4E4h.jpg"/>
     </item>
   </channel>
 </rss>
