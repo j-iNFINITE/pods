@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 16:28:56 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 16:30:41 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1012,6 +1012,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1F6R8Y8EDK.mp3" length="6418706" type="audio/mpeg"/>
       <itunes:duration>00:13:22</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1F6R8Y8EDK.jpg"/>
+    </item>
+    <item>
+      <title>中世纪商会是什么样的？商业组织结构如何？汉萨同盟的贸易节点总商会·汉萨同盟史（8）</title>
+      <link>https://www.bilibili.com/video/BV19n9zYgELc</link>
+      <guid isPermaLink="false">bili_494050-BV19n9zYgELc</guid>
+      <pubDate>Mon, 03 Mar 2025 10:18:11 +0000</pubDate>
+      <description>中世纪商会是什么样的？商业组织结构如何？汉萨同盟的贸易节点总商会·汉萨同盟史（8）</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV19n9zYgELc.mp3" length="8266921" type="audio/mpeg"/>
+      <itunes:duration>00:17:13</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV19n9zYgELc.jpg"/>
     </item>
   </channel>
 </rss>
