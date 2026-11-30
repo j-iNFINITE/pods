@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 13:48:20 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 13:51:30 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -314,6 +314,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1SyT76DE6s.mp3" length="6455897" type="audio/mpeg"/>
       <itunes:duration>00:13:27</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1SyT76DE6s.jpg"/>
+    </item>
+    <item>
+      <title>日本并不只有一种日本神话：从创世神话浅谈日本神话的真实样貌</title>
+      <link>https://www.bilibili.com/video/BV1UEKQ6rEEw</link>
+      <guid isPermaLink="false">bili_494050-BV1UEKQ6rEEw</guid>
+      <pubDate>Mon, 29 Jun 2026 12:05:56 +0000</pubDate>
+      <description>日本并不只有一种日本神话：从创世神话浅谈日本神话的真实样貌</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1UEKQ6rEEw.mp3" length="8203593" type="audio/mpeg"/>
+      <itunes:duration>00:17:05</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1UEKQ6rEEw.jpg"/>
     </item>
   </channel>
 </rss>
