@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 14:01:26 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 14:03:27 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -364,6 +364,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1tkE76VEAj.mp3" length="5488949" type="audio/mpeg"/>
       <itunes:duration>00:11:26</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1tkE76VEAj.jpg"/>
+    </item>
+    <item>
+      <title>情妇成为一人之下的权臣？神圣罗马帝国·萨克森-波兰共主联合的科泽尔女伯爵的权谋生涯·欧洲贵族历史</title>
+      <link>https://www.bilibili.com/video/BV16hVB6kEV7</link>
+      <guid isPermaLink="false">bili_494050-BV16hVB6kEV7</guid>
+      <pubDate>Tue, 02 Jun 2026 10:50:03 +0000</pubDate>
+      <description>情妇成为一人之下的权臣？神圣罗马帝国·萨克森-波兰共主联合的科泽尔女伯爵的权谋生涯·欧洲贵族历史</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV16hVB6kEV7.mp3" length="6128426" type="audio/mpeg"/>
+      <itunes:duration>00:12:46</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV16hVB6kEV7.jpg"/>
     </item>
   </channel>
 </rss>
