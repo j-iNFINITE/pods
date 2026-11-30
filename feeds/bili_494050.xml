@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 19:11:39 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 19:12:37 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1552,6 +1552,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1JQ4y1A7BK.mp3" length="7184553" type="audio/mpeg"/>
       <itunes:duration>00:14:58</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1JQ4y1A7BK.jpg"/>
+    </item>
+    <item>
+      <title>点评网络上的选帝侯谣言和误解——神圣罗马帝国的选举发展史的一些片段</title>
+      <link>https://www.bilibili.com/video/BV16G411q7U5</link>
+      <guid isPermaLink="false">bili_494050-BV16G411q7U5</guid>
+      <pubDate>Thu, 04 Jan 2024 10:22:35 +0000</pubDate>
+      <description>顺带一说，对事不对人，如果有朋友知道视频内言论的制造者，不必多言</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV16G411q7U5.mp3" length="7721485" type="audio/mpeg"/>
+      <itunes:duration>00:16:05</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV16G411q7U5.jpg"/>
     </item>
   </channel>
 </rss>
