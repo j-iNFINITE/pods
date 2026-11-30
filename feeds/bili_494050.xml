@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 15:02:26 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 15:04:27 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -634,6 +634,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1HkqYBWEsM.mp3" length="11847362" type="audio/mpeg"/>
       <itunes:duration>00:24:41</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1HkqYBWEsM.jpg"/>
+    </item>
+    <item>
+      <title>如何在三十年战争中经营军团？神圣罗马帝国萨克森选帝侯军队的案例</title>
+      <link>https://www.bilibili.com/video/BV1c6mbBvEEa</link>
+      <guid isPermaLink="false">bili_494050-BV1c6mbBvEEa</guid>
+      <pubDate>Wed, 10 Dec 2025 10:46:21 +0000</pubDate>
+      <description>如何在三十年战争中经营军团？神圣罗马帝国萨克森选帝侯军队的案例</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1c6mbBvEEa.mp3" length="7000916" type="audio/mpeg"/>
+      <itunes:duration>00:14:35</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1c6mbBvEEa.jpg"/>
     </item>
   </channel>
 </rss>
