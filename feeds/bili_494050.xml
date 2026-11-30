@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 15:02:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 15:02:26 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -624,6 +624,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1KpBYBcEgf.mp3" length="7422846" type="audio/mpeg"/>
       <itunes:duration>00:15:28</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1KpBYBcEgf.jpg"/>
+    </item>
+    <item>
+      <title>全网最详细·解析日本妖怪玉藻前：玉藻前故事的生成与流变历史</title>
+      <link>https://www.bilibili.com/video/BV1HkqYBWEsM</link>
+      <guid isPermaLink="false">bili_494050-BV1HkqYBWEsM</guid>
+      <pubDate>Tue, 16 Dec 2025 11:22:26 +0000</pubDate>
+      <description>全网最详细·解析日本妖怪玉藻前：玉藻前故事的生成与流变历史</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1HkqYBWEsM.mp3" length="11847362" type="audio/mpeg"/>
+      <itunes:duration>00:24:41</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1HkqYBWEsM.jpg"/>
     </item>
   </channel>
 </rss>
