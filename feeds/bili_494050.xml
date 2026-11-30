@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 16:11:36 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 16:14:35 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -942,6 +942,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1AqLBziE8m.mp3" length="6136367" type="audio/mpeg"/>
       <itunes:duration>00:12:47</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1AqLBziE8m.jpg"/>
+    </item>
+    <item>
+      <title>神罗为什么叫神圣帝国？驳斥互联网上经久不衰的谬论·神圣罗马帝国国名详解</title>
+      <link>https://www.bilibili.com/video/BV1vC5qzUEDk</link>
+      <guid isPermaLink="false">bili_494050-BV1vC5qzUEDk</guid>
+      <pubDate>Fri, 18 Apr 2025 11:45:00 +0000</pubDate>
+      <description>讲一下网络上很多人科普过但是都出错的神罗国名问题。诚实地说我以前的视频里也有一个错误，本视频内进行更正。不过网络上常见的叙述错误实在都太多，整个神圣帝国出现的过程和贝桑松会议的叙事都需要被结合史料和学术研究重新审视</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1vC5qzUEDk.mp3" length="5666589" type="audio/mpeg"/>
+      <itunes:duration>00:11:48</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1vC5qzUEDk.jpg"/>
     </item>
   </channel>
 </rss>
