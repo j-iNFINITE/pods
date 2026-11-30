@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 22:17:46 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 22:20:39 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -421,6 +421,26 @@ BGM：2:03 Arkadiusz Reikowski - Memories From The Child&amp;#39;s Room
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1swL96vEpe.mp3" length="19463623" type="audio/mpeg"/>
       <itunes:duration>00:40:33</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1swL96vEpe.jpg"/>
+    </item>
+    <item>
+      <title>Reddit科幻恐怖--海洋比我们想象中更深邃P3（完结）</title>
+      <link>https://www.bilibili.com/video/BV1LWEQ6WEyP</link>
+      <guid isPermaLink="false">bili_96609715-BV1LWEQ6WEyP</guid>
+      <pubDate>Wed, 10 Jun 2026 13:00:00 +0000</pubDate>
+      <description>原文：https://www.reddit.com/r/nosleep/comments/c3fnev/the_ocean_is_much_deeper_than_we_thought_final/
+作者：Richard Saxon
+BGM：0:22 ヘクとパスカル - fish in the pool ・花屋敷
+1:20 Dustin O&amp;#39;Halloran - Variazione Di Un Tango
+3:08 Marc Streitenfeld - Trust Cylinder
+5:40 Marc Streitenfeld - Begin Simulation
+9:11 Marc Streitenfeld - Stealing the Punisher Helmet
+11:18 Marc Streitenfeld - Marcus Rises
+12:58 Hildur Guðnadóttir - Dealing With Destruction
+15:21 Mark Mancina - BLOOD+ Countdown
+17:36 Colin Stetson - Aftermath</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1LWEQ6WEyP.mp3" length="10547926" type="audio/mpeg"/>
+      <itunes:duration>00:21:58</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1LWEQ6WEyP.jpg"/>
     </item>
   </channel>
 </rss>
