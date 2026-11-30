@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 21:30:40 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 21:34:05 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -40,6 +40,26 @@ BGM：0:22 Sean Lennon - Elsinore Revisited
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1JkykzSEyi.mp3" length="12328224" type="audio/mpeg"/>
       <itunes:duration>00:25:41</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1JkykzSEyi.jpg"/>
+    </item>
+    <item>
+      <title>Reddit Nosleep--（心理状态不佳慎听）住在我家的怪物有一套自己的规则，从小我就知道打破它意味着什么</title>
+      <link>https://www.bilibili.com/video/BV1T2sS6pE25</link>
+      <guid isPermaLink="false">bili_96609715-BV1T2sS6pE25</guid>
+      <pubDate>Wed, 18 Nov 2026 13:00:00 +0000</pubDate>
+      <description>原文：https://www.reddit.com/r/nosleep/comments/gvdx4q/the_monster_my_family_lived_with_had_rules_i_was/
+作者：Christian Wallis
+BGM：0:18 Mo - ♥
+1:36 Hildur Guðnadóttir – Gallery
+4:07 Colin Stetson – Dreaming
+7:08 Ben Salisbury; Suvi-Eeva Äikäs - Jo&amp;#39;s Theme
+9:34 Samuel Laflamme - Father Martin Part 2
+10:10 坂本龍一 – Solitude
+15:20 Gustavo Santaolalla - All Gone
+16:28 Bobby Krlic - Sail Away
+19:52 Ben Frost - Family</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1T2sS6pE25.mp3" length="10320766" type="audio/mpeg"/>
+      <itunes:duration>00:21:30</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1T2sS6pE25.jpg"/>
     </item>
   </channel>
 </rss>
