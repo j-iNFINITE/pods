@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 22:02:10 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 22:05:48 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -191,6 +191,28 @@ BGM：0:47 Pierre Bachelet - Emmanuelle In The Mirror
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1xE8n61ELa.mp3" length="18487688" type="audio/mpeg"/>
       <itunes:duration>00:38:31</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1xE8n61ELa.jpg"/>
+    </item>
+    <item>
+      <title>中文版首度公开 洛夫克拉夫特合著克苏鲁佳作《石人》</title>
+      <link>https://www.bilibili.com/video/BV1rvgG6PEbQ</link>
+      <guid isPermaLink="false">bili_96609715-BV1rvgG6PEbQ</guid>
+      <pubDate>Wed, 12 Aug 2026 13:00:00 +0000</pubDate>
+      <description>BGM:0:11 Oskar Schuster – Cinzia
+3:56 Daniel Licht - In The Ravine
+7:18 阿保剛 - RORSCHACH TEST -another-
+11:06 北村友香 - Eternal City
+12:49 Samuel Laflamme - Now My Son
+15:04 Proyecto Oniric - Crystal Dancer
+17:54 地球旅客 - 克苏鲁的小屋
+21:13 Ben Salisbury; Suvi-Eeva Äikäs - The Madness
+26:24 森水垚 - 密室里的脚步声
+29:06 Daniel Licht - Welcome to Devil&amp;#39;s Pit
+31:35 北村友香 - Rom, the Vacuous Spider
+35:35 Nate Connelly – Neighbours
+39:31 何宇轩 - Erosion</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1rvgG6PEbQ.mp3" length="22028847" type="audio/mpeg"/>
+      <itunes:duration>00:45:54</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1rvgG6PEbQ.jpg"/>
     </item>
   </channel>
 </rss>
