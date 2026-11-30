@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 19:14:33 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 19:17:34 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1592,6 +1592,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV14u411F7oB.mp3" length="5607649" type="audio/mpeg"/>
       <itunes:duration>00:11:41</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV14u411F7oB.jpg"/>
+    </item>
+    <item>
+      <title>日本神道史（八）：臆想为世界之根源的日本、作为“君之道”的神道</title>
+      <link>https://www.bilibili.com/video/BV1TH4y1z7qv</link>
+      <guid isPermaLink="false">bili_494050-BV1TH4y1z7qv</guid>
+      <pubDate>Sat, 11 Nov 2023 05:12:21 +0000</pubDate>
+      <description>这期介绍一个中世僧人的具体观点</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1TH4y1z7qv.mp3" length="4559825" type="audio/mpeg"/>
+      <itunes:duration>00:09:30</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1TH4y1z7qv.jpg"/>
     </item>
   </channel>
 </rss>
