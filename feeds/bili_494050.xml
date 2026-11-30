@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 20:28:52 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 20:29:34 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1897,6 +1897,16 @@ bgm 流るる時</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1wr4y1b7VS.mp3" length="5787379" type="audio/mpeg"/>
       <itunes:duration>00:12:03</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1wr4y1b7VS.jpg"/>
+    </item>
+    <item>
+      <title>日本人祭史（三）：人柱——活人献祭的虚构与现实</title>
+      <link>https://www.bilibili.com/video/BV1sY411A7tX</link>
+      <guid isPermaLink="false">bili_494050-BV1sY411A7tX</guid>
+      <pubDate>Sat, 07 May 2022 15:04:20 +0000</pubDate>
+      <description>人祭系列最后一期。后续可能会零散的出一些人祭的内容。之后日本的话题应该会继续出巫女题材，或者做日本龙的内容。视频制作不易，还请各位朋友给个赞或者三连！！！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1sY411A7tX.mp3" length="6854428" type="audio/mpeg"/>
+      <itunes:duration>00:14:17</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1sY411A7tX.jpg"/>
     </item>
   </channel>
 </rss>
