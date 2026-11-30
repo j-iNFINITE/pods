@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 22:36:45 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 22:40:10 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -607,6 +607,29 @@ BGM：0:33 ゴンチチ - 子供の時間
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1N8DLB1EtZ.mp3" length="16188495" type="audio/mpeg"/>
       <itunes:duration>00:33:44</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1N8DLB1EtZ.jpg"/>
+    </item>
+    <item>
+      <title>Reddit恐怖故事--我的邻居会从栅栏上方偷窥我，那栅栏足有3米高</title>
+      <link>https://www.bilibili.com/video/BV1rB9VBGEZB</link>
+      <guid isPermaLink="false">bili_96609715-BV1rB9VBGEZB</guid>
+      <pubDate>Wed, 01 Apr 2026 13:00:00 +0000</pubDate>
+      <description>原文https://www.reddit.com/r/nosleep/comments/1rel4uv/my_neighbour_used_to_peek_at_me_over_her_fence/
+	作者：sophiethetoad
+	BGM: 0:15 Robert Haigh - Cage of Shadows
+	4:00 Gothic Storm - Twinkle Twinkle Morning Star
+	6:55 Samuel Laflamme - Main Hall
+	8:03 Arkadiusz Reikowski - The Walls Are Changing
+	9:46 Samuel Laflamme - Man Speaking
+	10:39 Colin Stetson - Second Séance Pt. 2
+	12:55 Jason Graves - Twinkle, twinkle, little star
+	15:05 佐藤直紀 - 过去の记忆
+	16:35 Daniel Licht - In The Ravine
+	20:04 Jessica Curry – Mandus
+	21:35 Jason Graves - Twinkle, twinkle, little star
+	23:08 Christian Henson - Lullaby</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1rB9VBGEZB.mp3" length="12719015" type="audio/mpeg"/>
+      <itunes:duration>00:26:30</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1rB9VBGEZB.jpg"/>
     </item>
   </channel>
 </rss>
