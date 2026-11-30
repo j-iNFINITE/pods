@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 18:50:18 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 18:53:35 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1482,6 +1482,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1Vy421q7W7.mp3" length="5935545" type="audio/mpeg"/>
       <itunes:duration>00:12:22</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1Vy421q7W7.jpg"/>
+    </item>
+    <item>
+      <title>日本神道史（十二）：以儒学解释神灵——儒神融合与江户时代的新神道</title>
+      <link>https://www.bilibili.com/video/BV1VJ4m1Y7te</link>
+      <guid isPermaLink="false">bili_494050-BV1VJ4m1Y7te</guid>
+      <pubDate>Sun, 03 Mar 2024 03:45:08 +0000</pubDate>
+      <description>这期开始讲江户时代神道的进一步发展</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1VJ4m1Y7te.mp3" length="7001125" type="audio/mpeg"/>
+      <itunes:duration>00:14:35</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1VJ4m1Y7te.jpg"/>
     </item>
   </channel>
 </rss>
