@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 13:51:30 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 13:54:39 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -324,6 +324,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1UEKQ6rEEw.mp3" length="8203593" type="audio/mpeg"/>
       <itunes:duration>00:17:05</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1UEKQ6rEEw.jpg"/>
+    </item>
+    <item>
+      <title>中世纪城市是如何诞生的？神圣罗马帝国城市波鸿的起源之谜</title>
+      <link>https://www.bilibili.com/video/BV16Dj26kEzN</link>
+      <guid isPermaLink="false">bili_494050-BV16Dj26kEzN</guid>
+      <pubDate>Tue, 23 Jun 2026 11:24:15 +0000</pubDate>
+      <description>中世纪城市是如何诞生的？神圣罗马帝国城市波鸿的起源之谜</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV16Dj26kEzN.mp3" length="5225216" type="audio/mpeg"/>
+      <itunes:duration>00:10:53</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV16Dj26kEzN.jpg"/>
     </item>
   </channel>
 </rss>
