@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 20:24:46 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 20:25:34 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1876,6 +1876,16 @@ bgm 流るる時</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV12S4y1e7q5.mp3" length="5568787" type="audio/mpeg"/>
       <itunes:duration>00:11:36</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV12S4y1e7q5.jpg"/>
+    </item>
+    <item>
+      <title>猿神食人传说的流变：从中国传说到日本故事</title>
+      <link>https://www.bilibili.com/video/BV1yS4y1q7et</link>
+      <guid isPermaLink="false">bili_494050-BV1yS4y1q7et</guid>
+      <pubDate>Mon, 30 May 2022 09:07:36 +0000</pubDate>
+      <description>这次简单谈谈之前人祭系列里面的猿猴吃人故事。这里我简单总结一下：日本古代的猿猴吃人故事有明确的发展脉络，并且我认为其中猿猴的形象和情节是来自中国古代故事的。原因有5点：日本大猿的形象与其他本土猿猴格格不入、收录猿猴吃人故事的《今昔物语集》包含了大量中国故事、中国古代长期存在大猿掠夺女子的故事、江户时代对故事后期的改编明显从中国文献选取了素材、日本大猿故事相关的神社无法证明猿神祠是一开始就存在的。另外，恳请各位朋友点个赞或者三连，谢谢！！！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1yS4y1q7et.mp3" length="6726743" type="audio/mpeg"/>
+      <itunes:duration>00:14:01</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1yS4y1q7et.jpg"/>
     </item>
   </channel>
 </rss>
