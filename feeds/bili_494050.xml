@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 13:21:36 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 13:22:27 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -204,6 +204,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1n44C6ZEzx.mp3" length="6004083" type="audio/mpeg"/>
       <itunes:duration>00:12:30</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1n44C6ZEzx.jpg"/>
+    </item>
+    <item>
+      <title>太阳女神的千面之身：日本神话天照大神的形象演变·中世纪日本神道史的一个维度</title>
+      <link>https://www.bilibili.com/video/BV1jkhK6oECG</link>
+      <guid isPermaLink="false">bili_494050-BV1jkhK6oECG</guid>
+      <pubDate>Mon, 24 Aug 2026 14:04:56 +0000</pubDate>
+      <description>太阳女神的千面之身：日本神话天照大神的形象演变·中世纪日本神道史的一个维度</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1jkhK6oECG.mp3" length="5391982" type="audio/mpeg"/>
+      <itunes:duration>00:11:14</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1jkhK6oECG.jpg"/>
     </item>
   </channel>
 </rss>
