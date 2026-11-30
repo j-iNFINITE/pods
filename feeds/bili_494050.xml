@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 15:04:27 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 15:07:27 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -644,6 +644,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1c6mbBvEEa.mp3" length="7000916" type="audio/mpeg"/>
       <itunes:duration>00:14:35</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1c6mbBvEEa.jpg"/>
+    </item>
+    <item>
+      <title>详解三十年战争的神罗军队：萨克森选帝侯军队如何构成？有哪些兵种？近代早期神圣罗马帝国军事史的一个侧面</title>
+      <link>https://www.bilibili.com/video/BV1zb2xBHEoY</link>
+      <guid isPermaLink="false">bili_494050-BV1zb2xBHEoY</guid>
+      <pubDate>Wed, 03 Dec 2025 10:49:44 +0000</pubDate>
+      <description>详解三十年战争的神罗军队：萨克森选帝侯军队如何构成？有哪些兵种？近代早期神圣罗马帝国军事史的一个侧面</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1zb2xBHEoY.mp3" length="7098927" type="audio/mpeg"/>
+      <itunes:duration>00:14:47</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1zb2xBHEoY.jpg"/>
     </item>
   </channel>
 </rss>
