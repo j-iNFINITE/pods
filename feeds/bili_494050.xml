@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 20:04:50 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 20:07:34 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1782,6 +1782,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1R84y1j7X8.mp3" length="6080988" type="audio/mpeg"/>
       <itunes:duration>00:12:40</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1R84y1j7X8.jpg"/>
+    </item>
+    <item>
+      <title>篡改历史与自我宣传：一个12世纪神圣罗马帝国萨利安王朝的编年史例子</title>
+      <link>https://www.bilibili.com/video/BV1pd4y1E7mT</link>
+      <guid isPermaLink="false">bili_494050-BV1pd4y1E7mT</guid>
+      <pubDate>Sun, 08 Jan 2023 10:39:11 +0000</pubDate>
+      <description>整一期编年史介绍，其实这书感觉有一点神似《萨克森人的事迹》，都是一种吹捧</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1pd4y1E7mT.mp3" length="5673477" type="audio/mpeg"/>
+      <itunes:duration>00:11:49</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1pd4y1E7mT.jpg"/>
     </item>
   </channel>
 </rss>
