@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 22:45:12 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 22:48:45 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -699,6 +699,35 @@ BGM：1:15 北村友香 - Great Underground Rivers
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1NRwFzYEnX.mp3" length="16463930" type="audio/mpeg"/>
       <itunes:duration>00:34:18</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1NRwFzYEnX.jpg"/>
+    </item>
+    <item>
+      <title>Reddit都市传说--探员遭遇会移动的拟态教堂</title>
+      <link>https://www.bilibili.com/video/BV1wNFozjEvw</link>
+      <guid isPermaLink="false">bili_96609715-BV1wNFozjEvw</guid>
+      <pubDate>Wed, 11 Feb 2026 13:00:00 +0000</pubDate>
+      <description>原文：https://www.reddit.com/r/nosleep/comments/oq3x13/i_hunt_mimics_for_the_government/
+作者：Christian Wallis
+出版方：Velox Books
+出版方官网：veloxbooks.com
+BGM：0:38 JD Mayer - Cause and Effect
+3:03 Bobby Krlic - Back Inside
+6:11 Marc Streitenfeld - Marcus Having Visions
+9:02 Marc Streitenfeld - Android Bait
+12:58 Samuel Laflamme - Female Ward
+13:57 Marc Streitenfeld – Snowfall
+16:01 Mark Korven - William&amp;#39;s Confession
+20:08 Joseph Bishara - Void Figure 7 (ch2)
+22:33 JD Mayer – Answers
+23:42 Celldweller - The Undercity
+24:53 Daniel Licht - You&amp;#39;re on the Menu Today
+26:34 Gustavo Santaolalla - The Last of Us (Goodnight)
+28:02 Jóhann Jóhannsson - City Building
+31:15 Gustavo Santaolalla - All Gone (Reunion)
+32:53 Samuel Laflamme – Explosion
+34:24 Roque Baños - End Credits</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1wNFozjEvw.mp3" length="18095642" type="audio/mpeg"/>
+      <itunes:duration>00:37:42</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1wNFozjEvw.jpg"/>
     </item>
   </channel>
 </rss>
