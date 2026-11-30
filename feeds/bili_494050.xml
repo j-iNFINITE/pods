@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 14:26:36 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 14:28:28 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -494,6 +494,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV19PAgz3EX8.mp3" length="6212227" type="audio/mpeg"/>
       <itunes:duration>00:12:56</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV19PAgz3EX8.jpg"/>
+    </item>
+    <item>
+      <title>作为奴隶商品的日本人·朝鲜人捕获计划：日本战国时代的人口买卖和人口掠夺</title>
+      <link>https://www.bilibili.com/video/BV1vVwgz3EH4</link>
+      <guid isPermaLink="false">bili_494050-BV1vVwgz3EH4</guid>
+      <pubDate>Sun, 15 Mar 2026 10:33:24 +0000</pubDate>
+      <description>作为奴隶商品的日本人·朝鲜人捕获计划：日本战国时代的人口买卖和人口掠夺</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1vVwgz3EH4.mp3" length="6311701" type="audio/mpeg"/>
+      <itunes:duration>00:13:09</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1vVwgz3EH4.jpg"/>
     </item>
   </channel>
 </rss>
