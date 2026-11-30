@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 17:12:36 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 17:15:35 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1172,6 +1172,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1YUSBYtEuR.mp3" length="5363151" type="audio/mpeg"/>
       <itunes:duration>00:11:10</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1YUSBYtEuR.jpg"/>
+    </item>
+    <item>
+      <title>中世纪保障食品安全？如何进行中世纪鱼类贸易？：神圣罗马帝国城市科隆在15世纪的案例</title>
+      <link>https://www.bilibili.com/video/BV1kc1hYkELp</link>
+      <guid isPermaLink="false">bili_494050-BV1kc1hYkELp</guid>
+      <pubDate>Sun, 27 Oct 2024 03:29:59 +0000</pubDate>
+      <description>中世纪保障食品安全？如何进行中世纪鱼类贸易？：神圣罗马帝国城市科隆在15世纪的案例</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1kc1hYkELp.mp3" length="6437515" type="audio/mpeg"/>
+      <itunes:duration>00:13:25</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1kc1hYkELp.jpg"/>
     </item>
   </channel>
 </rss>
