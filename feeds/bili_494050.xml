@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 19:33:39 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 19:36:57 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1672,6 +1672,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1YP411a7Bx.mp3" length="7898483" type="audio/mpeg"/>
       <itunes:duration>00:16:27</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1YP411a7Bx.jpg"/>
+    </item>
+    <item>
+      <title>日本神道史（三）：神道概念异变的历史背景——从院政时期到中世末期</title>
+      <link>https://www.bilibili.com/video/BV1JX4y177oY</link>
+      <guid isPermaLink="false">bili_494050-BV1JX4y177oY</guid>
+      <pubDate>Sat, 05 Aug 2023 09:51:26 +0000</pubDate>
+      <description>第三期，简单概述一下中世宗教世界，之后神道细分的内容就不会过度解释背景了</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1JX4y177oY.mp3" length="5651953" type="audio/mpeg"/>
+      <itunes:duration>00:11:46</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1JX4y177oY.jpg"/>
     </item>
   </channel>
 </rss>
