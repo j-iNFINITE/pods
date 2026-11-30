@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 16:02:52 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 16:03:26 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -872,6 +872,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1fPMBzkEos.mp3" length="7187334" type="audio/mpeg"/>
       <itunes:duration>00:14:58</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1fPMBzkEos.jpg"/>
+    </item>
+    <item>
+      <title>畸变异形之神？近亲繁殖禁忌？日本神话中水蛭子的故事与演变</title>
+      <link>https://www.bilibili.com/video/BV1JLT4zkEbX</link>
+      <guid isPermaLink="false">bili_494050-BV1JLT4zkEbX</guid>
+      <pubDate>Fri, 06 Jun 2025 10:20:00 +0000</pubDate>
+      <description>畸变异形之神？近亲繁殖禁忌？日本神话中水蛭子的故事与演变</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1JLT4zkEbX.mp3" length="5866993" type="audio/mpeg"/>
+      <itunes:duration>00:12:13</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1JLT4zkEbX.jpg"/>
     </item>
   </channel>
 </rss>
