@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 14:33:29 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 14:36:39 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -534,6 +534,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1qmfyBNEAY.mp3" length="6942193" type="audio/mpeg"/>
       <itunes:duration>00:14:28</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1qmfyBNEAY.jpg"/>
+    </item>
+    <item>
+      <title>解析广泛流传的历史谣言：网络编造的神圣罗马帝国全称与改名史·神罗的真相</title>
+      <link>https://www.bilibili.com/video/BV1ouZSBkEw7</link>
+      <guid isPermaLink="false">bili_494050-BV1ouZSBkEw7</guid>
+      <pubDate>Wed, 18 Feb 2026 02:24:56 +0000</pubDate>
+      <description>再讲一回国名的问题</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1ouZSBkEw7.mp3" length="6349109" type="audio/mpeg"/>
+      <itunes:duration>00:13:14</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1ouZSBkEw7.jpg"/>
     </item>
   </channel>
 </rss>
