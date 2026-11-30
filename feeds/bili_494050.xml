@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 19:55:03 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 19:58:20 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1752,6 +1752,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1dM411K78c.mp3" length="5407663" type="audio/mpeg"/>
       <itunes:duration>00:11:16</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1dM411K78c.jpg"/>
+    </item>
+    <item>
+      <title>真田忍者、十勇士与鸢加藤传说——日本忍者史（六）</title>
+      <link>https://www.bilibili.com/video/BV18o4y1s7zZ</link>
+      <guid isPermaLink="false">bili_494050-BV18o4y1s7zZ</guid>
+      <pubDate>Sat, 25 Mar 2023 14:15:02 +0000</pubDate>
+      <description>忍者第六期，讲讲真田忍者和加藤段藏</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV18o4y1s7zZ.mp3" length="4917397" type="audio/mpeg"/>
+      <itunes:duration>00:10:15</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV18o4y1s7zZ.jpg"/>
     </item>
   </channel>
 </rss>
