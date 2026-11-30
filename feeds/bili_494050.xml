@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 19:38:37 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 19:41:52 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1702,6 +1702,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1yu4y1U7sZ.mp3" length="6462801" type="audio/mpeg"/>
       <itunes:duration>00:13:28</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1yu4y1U7sZ.jpg"/>
+    </item>
+    <item>
+      <title>《威斯特伐利亚和约》的功效：三十年战争后缔造和平秩序的神圣罗马帝国</title>
+      <link>https://www.bilibili.com/video/BV1SX4y1H7Pn</link>
+      <guid isPermaLink="false">bili_494050-BV1SX4y1H7Pn</guid>
+      <pubDate>Sun, 09 Jul 2023 02:45:21 +0000</pubDate>
+      <description>一个学术界目前倒腾的方向，可以结合我专栏两篇“帝国暴政”一起看。以后可能会多出点这种“读书”、“读论文”的视频来进行知识分享</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1SX4y1H7Pn.mp3" length="4892939" type="audio/mpeg"/>
+      <itunes:duration>00:10:12</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1SX4y1H7Pn.jpg"/>
     </item>
   </channel>
 </rss>
