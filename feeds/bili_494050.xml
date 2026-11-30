@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 14:22:39 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 14:23:27 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -474,6 +474,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1TG9jBZE26.mp3" length="6889530" type="audio/mpeg"/>
       <itunes:duration>00:14:21</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1TG9jBZE26.jpg"/>
+    </item>
+    <item>
+      <title>日本史上最大反贼？什么叫历史任人打扮？日本战国武将明智光秀的形象演变史·战国人物讲解</title>
+      <link>https://www.bilibili.com/video/BV1ADXmBuEqG</link>
+      <guid isPermaLink="false">bili_494050-BV1ADXmBuEqG</guid>
+      <pubDate>Sun, 29 Mar 2026 04:21:47 +0000</pubDate>
+      <description>日本史上最大反贼？什么叫历史任人打扮？日本战国武将明智光秀的形象演变史·战国人物讲解</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1ADXmBuEqG.mp3" length="6740736" type="audio/mpeg"/>
+      <itunes:duration>00:14:03</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1ADXmBuEqG.jpg"/>
     </item>
   </channel>
 </rss>
