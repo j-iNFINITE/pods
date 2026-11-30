@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 22:27:01 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 22:27:46 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -484,6 +484,33 @@ BGM：0:35 Marc Streitenfeld - Decima Is Dead
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1cDGy6cEJk.mp3" length="10344171" type="audio/mpeg"/>
       <itunes:duration>00:21:33</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1cDGy6cEJk.jpg"/>
+    </item>
+    <item>
+      <title>Reddit都市传说--格里叔叔的家庭欢乐区</title>
+      <link>https://www.bilibili.com/video/BV192LC69E7a</link>
+      <guid isPermaLink="false">bili_96609715-BV192LC69E7a</guid>
+      <pubDate>Wed, 20 May 2026 13:00:00 +0000</pubDate>
+      <description>原文：https://www.reddit.com/r/nosleep/comments/3qfmf6/uncle_gerrys_family_fun_zone/
+作者：Jimmy Juliano
+BGM：0:26 Colin Stetson - Second Séance Pt. 1
+1:38 Jóhann Jóhannsson,Hildur Guðnadóttir - A Deal With Chaos
+4:58 Arkadiusz Reikowski - Memories From The Child&amp;#39;s Room
+8:35 Ben Salisbury; Suvi-Eeva Äikäs - Jo&amp;#39;s Theme Reprise
+9:58 Ben Salisbury; Suvi-Eeva Äikäs - A Trail Of Beads
+12:20 Mark Korven - Follow The Goat
+13:17 Six&amp;#39;s Theme, Pt. I-Tobias Lilja
+14:44 Ben Frost - It Was a Mother
+18:13 Samuel Laflamme - That Lake Is Wrong
+23:05 Daniel Licht - Welcome to Devil&amp;#39;s Pit
+26:25 羽毛田丈史 - 霊魂の交わり
+28:17 Mark Korven – Banished
+30:31 Danny Bensi,Saunder Jurriaans - Face Cloth
+32:02 Hildur Guðnadóttir - Turbine Hall
+34:59 Ben Frost - I Do Not Want It
+36:53 Samuel Safa - Sylvia&amp;#39;s Dolls</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV192LC69E7a.mp3" length="18760197" type="audio/mpeg"/>
+      <itunes:duration>00:39:05</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV192LC69E7a.jpg"/>
     </item>
   </channel>
 </rss>
