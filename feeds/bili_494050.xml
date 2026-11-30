@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 17:22:38 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 17:26:01 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1212,6 +1212,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1ky2tYzEWh.mp3" length="8337557" type="audio/mpeg"/>
       <itunes:duration>00:17:22</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1ky2tYzEWh.jpg"/>
+    </item>
+    <item>
+      <title>如何在神圣罗马帝国组建一支海军？近代早期帝国海军计划与神圣罗马帝国的政治结构（1）</title>
+      <link>https://www.bilibili.com/video/BV16k4ueJETC</link>
+      <guid isPermaLink="false">bili_494050-BV16k4ueJETC</guid>
+      <pubDate>Wed, 02 Oct 2024 03:54:03 +0000</pubDate>
+      <description>第一期，讲点前期的各种方案</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV16k4ueJETC.mp3" length="9628215" type="audio/mpeg"/>
+      <itunes:duration>00:20:03</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV16k4ueJETC.jpg"/>
     </item>
   </channel>
 </rss>
