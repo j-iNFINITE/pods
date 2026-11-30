@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 15:53:21 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 15:56:32 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -842,6 +842,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1Wm3MzkED8.mp3" length="6588390" type="audio/mpeg"/>
       <itunes:duration>00:13:44</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1Wm3MzkED8.jpg"/>
+    </item>
+    <item>
+      <title>神圣罗马帝国早期的王位继承制度到底是什么样的？东法兰克末期-奥托王朝-萨利安王朝的中世纪政治实态</title>
+      <link>https://www.bilibili.com/video/BV1DjKHzkEJZ</link>
+      <guid isPermaLink="false">bili_494050-BV1DjKHzkEJZ</guid>
+      <pubDate>Wed, 25 Jun 2025 10:42:29 +0000</pubDate>
+      <description>神圣罗马帝国早期的王位继承制度到底是什么样的？东法兰克末期-奥托王朝-萨利安王朝的中世纪政治实态</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1DjKHzkEJZ.mp3" length="6051104" type="audio/mpeg"/>
+      <itunes:duration>00:12:36</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1DjKHzkEJZ.jpg"/>
     </item>
   </channel>
 </rss>
