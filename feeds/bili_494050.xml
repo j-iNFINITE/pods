@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 20:25:34 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 20:28:52 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1886,6 +1886,17 @@ bgm 流るる時</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1yS4y1q7et.mp3" length="6726743" type="audio/mpeg"/>
       <itunes:duration>00:14:01</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1yS4y1q7et.jpg"/>
+    </item>
+    <item>
+      <title>伏尔泰到底说了什么？“既不神圣，也不罗马，更非帝国”的原意——神圣罗马帝国国名主题的前置视频</title>
+      <link>https://www.bilibili.com/video/BV1wr4y1b7VS</link>
+      <guid isPermaLink="false">bili_494050-BV1wr4y1b7VS</guid>
+      <pubDate>Sat, 14 May 2022 10:21:06 +0000</pubDate>
+      <description>简单谈谈伏尔泰写的东西。请朋友们耐心看完视频，不然无法理解伏尔泰所表达的想法。关于神圣罗马帝国国名的视频还在制作中，看了一些打破我认知的信息，我还在学习并计划怎么讲，一时半会是做不出来的。
+另外，请觉得视频不错的朋友点个赞或者三连，谢谢！！！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1wr4y1b7VS.mp3" length="5787379" type="audio/mpeg"/>
+      <itunes:duration>00:12:03</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1wr4y1b7VS.jpg"/>
     </item>
   </channel>
 </rss>
