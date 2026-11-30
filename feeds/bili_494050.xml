@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 20:07:34 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 20:09:36 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1792,6 +1792,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1pd4y1E7mT.mp3" length="5673477" type="audio/mpeg"/>
       <itunes:duration>00:11:49</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1pd4y1E7mT.jpg"/>
+    </item>
+    <item>
+      <title>忍者在古代被叫做草？风魔到底是什么？——日本忍者史（三）</title>
+      <link>https://www.bilibili.com/video/BV1UW4y1T7MX</link>
+      <guid isPermaLink="false">bili_494050-BV1UW4y1T7MX</guid>
+      <pubDate>Fri, 23 Dec 2022 11:30:00 +0000</pubDate>
+      <description>日本忍者史第三期，介绍战国时代三种史料相对丰富的忍者</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1UW4y1T7MX.mp3" length="6072002" type="audio/mpeg"/>
+      <itunes:duration>00:12:39</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1UW4y1T7MX.jpg"/>
     </item>
   </channel>
 </rss>
