@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 23:02:40 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 23:06:02 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -823,6 +823,26 @@ BGM：0:40 中山真斗 - Portrait In Blue
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1fcqMB5EP5.mp3" length="12350375" type="audio/mpeg"/>
       <itunes:duration>00:25:44</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1fcqMB5EP5.jpg"/>
+    </item>
+    <item>
+      <title>なつのさん系列日本恐怖怪谈《背负岩》</title>
+      <link>https://www.bilibili.com/video/BV1eRiPBZEJr</link>
+      <guid isPermaLink="false">bili_96609715-BV1eRiPBZEJr</guid>
+      <pubDate>Wed, 31 Dec 2025 13:00:00 +0000</pubDate>
+      <description>原文：http://nazolog.com/blog-entry-5159.html
+BGM：0:24 増田俊郎 - 「硯に棲む白」
+2:58 増田俊郎 - 山犬
+4:22 高梨康治 - 悸 ~fuan~
+6:43 増田俊郎 - 探索
+7:51 高梨康治 - モノノ怪：：モノノ怪~mononoke~
+11:41 水谷広実 - きくり降临
+13:25 増田俊郎 - 遭遇
+14:06 川井憲次 - 永诀
+16:08 川井憲次 - メイン・テーマ
+19:35 高梨康治 - 恋 ~koigokoro~</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1eRiPBZEJr.mp3" length="10328707" type="audio/mpeg"/>
+      <itunes:duration>00:21:31</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1eRiPBZEJr.jpg"/>
     </item>
   </channel>
 </rss>
