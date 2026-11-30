@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 23:55:41 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 23:59:06 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1372,6 +1372,29 @@ BGM：0:29 Disasterpeace – Lakeward
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1KRENzdEpx.mp3" length="13213260" type="audio/mpeg"/>
       <itunes:duration>00:27:32</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1KRENzdEpx.jpg"/>
+    </item>
+    <item>
+      <title>日本2ch都市传说--我们为什么不再跟[里S区]的人打交道了</title>
+      <link>https://www.bilibili.com/video/BV1gWVtzmE4j</link>
+      <guid isPermaLink="false">bili_96609715-BV1gWVtzmE4j</guid>
+      <pubDate>Wed, 07 May 2025 13:00:00 +0000</pubDate>
+      <description>原文：https://fumibako.com/kowai/story/1/456.html
+BGM：0:15 Disasterpeace - Detroit
+2:17 Colin Stetson - Second Séance Pt. 1
+3:16 Thom Yorke - The Room of Compartments
+4:25 Gustavo Santaolalla – Shadows
+6:03 加藤達也 - 実験台であり、実験体だ
+8:00 羽毛田丈史 - 霊魂の交わり
+8:52 ARTERY VEIN - 不稳 A Ver
+9:42 阿保剛 - FAIRY&amp;#39;S DANCE
+12:32 張衞帆 WeiFan Chang - Detention（Main Theme）
+15:04 Ben Frost - I Do Not Want It
+16:54 阿保剛 - AH TOKYO GENERAL HOSPITAL
+19:46 Ben Frost - Father Finds the Children
+23:16 増田俊郎 - 暗視</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1gWVtzmE4j.mp3" length="11832323" type="audio/mpeg"/>
+      <itunes:duration>00:24:39</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1gWVtzmE4j.jpg"/>
     </item>
   </channel>
 </rss>
