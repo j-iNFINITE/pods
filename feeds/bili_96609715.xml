@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 23:45:46 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 23:49:11 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1319,6 +1319,30 @@ BGM：0:01 増田俊郎 - 否応
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1eEjqzXE2c.mp3" length="14490961" type="audio/mpeg"/>
       <itunes:duration>00:30:11</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1eEjqzXE2c.jpg"/>
+    </item>
+    <item>
+      <title>4Chan网友童年住在林中小屋时的恐怖经历《在树林里》</title>
+      <link>https://www.bilibili.com/video/BV1PyJqz2E3q</link>
+      <guid isPermaLink="false">bili_96609715-BV1PyJqz2E3q</guid>
+      <pubDate>Wed, 21 May 2025 13:00:00 +0000</pubDate>
+      <description>原文：https://creepypasta.fandom.com/wiki/Out_in_the_Woods
+作者：prozac101
+BGM：0:16 hideyuki hashimoto - yura yura
+1:39 Bobby Krlic - Jeeves Attacks
+4:01 Daniel Licht - In The Ravine
+5:17 Mark Korven – Banished
+7:02 Marc Streitenfeld - Father Is Shot
+8:51 Goblin - Opening to the Sighs (Originale)
+9:24 Gustavo Santaolalla - Vanishing Grace (Innocence)
+11:07 Samuel Laflamme - Female Ward
+12:38 Bobby Krlic – Invasion
+13:53 Mark Korven - Hare In The Woods
+15:02 羽毛田丈史 - あかずに間の恐怖
+16:01 Bobby Krlic - Three Things
+17:21 Gustavo Santaolalla - The Last of Us (Astray)</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1PyJqz2E3q.mp3" length="10139371" type="audio/mpeg"/>
+      <itunes:duration>00:21:07</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1PyJqz2E3q.jpg"/>
     </item>
   </channel>
 </rss>
