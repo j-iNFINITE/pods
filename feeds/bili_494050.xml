@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 17:29:57 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 17:31:40 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1242,6 +1242,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1z241epEDU.mp3" length="8547373" type="audio/mpeg"/>
       <itunes:duration>00:17:48</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1z241epEDU.jpg"/>
+    </item>
+    <item>
+      <title>德意志底层人中的斗士：闵采尔跌宕起伏的前半生与独特思想的形成——托马斯·闵采尔（1）</title>
+      <link>https://www.bilibili.com/video/BV1xipneJEbA</link>
+      <guid isPermaLink="false">bili_494050-BV1xipneJEbA</guid>
+      <pubDate>Tue, 10 Sep 2024 10:30:00 +0000</pubDate>
+      <description>闵采尔第一期。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1xipneJEbA.mp3" length="8944225" type="audio/mpeg"/>
+      <itunes:duration>00:18:38</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1xipneJEbA.jpg"/>
     </item>
   </channel>
 </rss>
