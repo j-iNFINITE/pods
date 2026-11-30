@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 22:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 22:35:15 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -559,6 +559,33 @@ BGM：0:11 Gustavo Santaolalla – Shadows
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1DC9xB4E4h.mp3" length="13050875" type="audio/mpeg"/>
       <itunes:duration>00:27:11</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1DC9xB4E4h.jpg"/>
+    </item>
+    <item>
+      <title>龙卷风过境时，社区每一户人家都听到了神秘的敲门声--Reddit恐怖故事</title>
+      <link>https://www.bilibili.com/video/BV12GoxBbEZK</link>
+      <guid isPermaLink="false">bili_96609715-BV12GoxBbEZK</guid>
+      <pubDate>Wed, 22 Apr 2026 13:00:00 +0000</pubDate>
+      <description>原文：https://www.reddit.com/r/nosleep/comments/1si38e1/a_knock_on_the_storm_cellar/
+作者：Saturdead
+BGM：0:25 α波オルゴール - 海の見える街 (映画『魔女の宅急便』より)
+1:50 Gustavo Santaolalla - Left Behind (Together)
+5:13 Jon Ekstrand - Like a Bird
+8:02 Ben Salisbury; Suvi-Eeva Äikäs - Jo&amp;#39;s Theme Reprise
+9:55 John Williams - The Last Night
+12:26 Ninja Tracks – Iodine
+14:38 Samuel Laflamme - Reception Desk
+16:59 Samuel Laflamme - Finding Key
+18:00 Samuel Laflamme - Outlast - Main Menu
+20:51 Roque Baños - Back to Sheldom
+23:25 Samuel Laflamme - Stealth Part 4
+24:40 Gustavo Santaolalla - The Last of Us (Never Again)
+26:15 Samuel Laflamme - Surgeon Sneaking Part 3
+27:10 Jóhann Jóhannsson - By the River
+28:12 Samuel Laflamme – Ladder
+28:56 张卫帆 - Left Alone （Ending Theme 2）</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV12GoxBbEZK.mp3" length="15143388" type="audio/mpeg"/>
+      <itunes:duration>00:31:33</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV12GoxBbEZK.jpg"/>
     </item>
   </channel>
 </rss>
