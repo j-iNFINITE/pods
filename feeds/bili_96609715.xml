@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 23:49:11 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 23:55:41 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1343,6 +1343,35 @@ BGM：0:16 hideyuki hashimoto - yura yura
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1PyJqz2E3q.mp3" length="10139371" type="audio/mpeg"/>
       <itunes:duration>00:21:07</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1PyJqz2E3q.jpg"/>
+    </item>
+    <item>
+      <title>Reddit恐怖故事--让卡车司机放弃职业生涯的诡异经历</title>
+      <link>https://www.bilibili.com/video/BV1KRENzdEpx</link>
+      <guid isPermaLink="false">bili_96609715-BV1KRENzdEpx</guid>
+      <pubDate>Wed, 14 May 2025 13:00:00 +0000</pubDate>
+      <description>《迷路的孩子》原文：https://www.reddit.com/r/nosleep/comments/1khzgll/im_a_longhaul_trucker_i_stopped_for_a_lost_kid_on/
+作者：The Supreme Frank
+《94号公路》原文：https://www.reddit.com/r/nosleep/comments/w7dqly/my_father_was_a_truck_driver_and_this_experience/
+作者：zachariusfrost
+BGM：0:29 Disasterpeace – Lakeward
+2:15 Colin Stetson – Mourning
+6:56 Mark Korven - Hare In The Woods
+8:16 Disasterpeace - Old Maid
+10:10 Colin Stetson - Hail, Paemon!
+11:01 Colin Stetson - Second Séance Pt. 1
+12:17 Marc Streitenfeld - Her Baby Father
+14:28 Gustavo Santaolalla - The Outbreak
+16:10 Thom Yorke - A Soft Hand Across Your Face
+17:37 Mark Korven - Follow The Goat
+18:42 Horror By Design 2-Two steps from hell
+19:15 Mark Korven - I Am The Witch Mercy
+20:48 Marc Streitenfeld – Seizures &amp;amp; Colin Stetson - Second Séance Pt. 3
+22:33 北村友香 - Eternal City
+23:47 Gustavo Santaolalla - All Gone
+26:15 羽毛田丈史 - そして回路は</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1KRENzdEpx.mp3" length="13213260" type="audio/mpeg"/>
+      <itunes:duration>00:27:32</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1KRENzdEpx.jpg"/>
     </item>
   </channel>
 </rss>
