@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 17:15:35 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 17:18:35 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1182,6 +1182,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1kc1hYkELp.mp3" length="6437515" type="audio/mpeg"/>
       <itunes:duration>00:13:25</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1kc1hYkELp.jpg"/>
+    </item>
+    <item>
+      <title>解析日本忍者广为流传的几个谣言：忍者阶层、三大上忍、五行遁术</title>
+      <link>https://www.bilibili.com/video/BV1smCoYJEAk</link>
+      <guid isPermaLink="false">bili_494050-BV1smCoYJEAk</guid>
+      <pubDate>Sat, 19 Oct 2024 10:26:16 +0000</pubDate>
+      <description>搞几期忍者，接下来先介绍一些网络上根深蒂固的错误说法。其实像是服部半藏之类的之前视频都有带到过，欢迎各位朋友查看往期视频。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1smCoYJEAk.mp3" length="6285169" type="audio/mpeg"/>
+      <itunes:duration>00:13:06</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1smCoYJEAk.jpg"/>
     </item>
   </channel>
 </rss>
