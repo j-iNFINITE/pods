@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 13:08:26 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 13:11:26 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -144,6 +144,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1Qyh16ZEuW.mp3" length="5643802" type="audio/mpeg"/>
       <itunes:duration>00:11:45</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1Qyh16ZEuW.jpg"/>
+    </item>
+    <item>
+      <title>美人鱼是如何灭绝的？欧洲经典怪物人鱼的认知演变史·神秘动物UMA海人</title>
+      <link>https://www.bilibili.com/video/BV12nhB6wE31</link>
+      <guid isPermaLink="false">bili_494050-BV12nhB6wE31</guid>
+      <pubDate>Mon, 21 Sep 2026 12:07:16 +0000</pubDate>
+      <description>美人鱼是如何灭绝的？欧洲经典怪物人鱼的认知演变史·神秘动物UMA海人</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV12nhB6wE31.mp3" length="9017151" type="audio/mpeg"/>
+      <itunes:duration>00:18:47</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV12nhB6wE31.jpg"/>
     </item>
     <item>
       <title>日本第一伟人？底层逆袭者？丰臣秀吉的形象演变史·日本战国时代武将的历史</title>
