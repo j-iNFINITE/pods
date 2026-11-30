@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 22:16:17 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 22:16:47 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -331,6 +331,32 @@ BGM：0:45 Tunguska Electronic Music Society - Empiric – Mist
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1FCj96hEjr.mp3" length="13906020" type="audio/mpeg"/>
       <itunes:duration>00:28:58</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1FCj96hEjr.jpg"/>
+    </item>
+    <item>
+      <title>Reddit恐怖故事--我是一名为超能力儿童服务的社工，其中一些孩子超出了我对世界的认知</title>
+      <link>https://www.bilibili.com/video/BV1ELL96dEbp</link>
+      <guid isPermaLink="false">bili_96609715-BV1ELL96dEbp</guid>
+      <pubDate>Wed, 17 Jun 2026 13:05:00 +0000</pubDate>
+      <description>原文：https://www.reddit.com/r/nosleep/comments/js9ryp/im_a_social_worker_for_psychic_children/
+作者：ChristianWallis
+出版方：Velox Books
+出版方官网：veloxbooks.com
+BGM：0:16 ゴンチチ – Outing
+1:44 大谷幸 - 鳴
+3:58 Arkadiusz Reikowski - Main Theme (Piano Version)
+6:04 Gustavo Santaolalla - All Gone
+7:10 Gustavo Santaolalla - All Gone (Seasons)
+9:38 Ben Frost - Sim Ambush
+13:18 Ben Salisbury; Suvi-Eeva Äikäs - The Worst News
+15:28 Tobias Lilja - Hunger I
+16:56 阿灰 - 第五人格
+19:26 川井憲次 - 奇怪
+21:24 Max Richter - Circles From The Rue Simon – Crubellier
+23:15 Daniel Licht - In The Ravine
+26:23 梶浦由記 – 空の境界 Vol.7 殺人考察(後) M35</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1ELL96dEbp.mp3" length="13246271" type="audio/mpeg"/>
+      <itunes:duration>00:27:36</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1ELL96dEbp.jpg"/>
     </item>
     <item>
       <title>Reddit恐怖故事--我受雇修复一座废弃教堂里的壁画，可画中似乎有活物</title>
