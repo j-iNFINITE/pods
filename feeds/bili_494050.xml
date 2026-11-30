@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 14:52:27 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 14:55:39 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -594,6 +594,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1DZrHB7EYx.mp3" length="13107717" type="audio/mpeg"/>
       <itunes:duration>00:27:18</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1DZrHB7EYx.jpg"/>
+    </item>
+    <item>
+      <title>杀食婴孩、魔鸡使魔、控制天气：神圣罗马帝国的猎巫报道·近代早期神罗恐怖事件</title>
+      <link>https://www.bilibili.com/video/BV1T6i9BpE1L</link>
+      <guid isPermaLink="false">bili_494050-BV1T6i9BpE1L</guid>
+      <pubDate>Thu, 08 Jan 2026 11:12:25 +0000</pubDate>
+      <description>杀食婴孩、魔鸡使魔、控制天气：神圣罗马帝国的猎巫报道·近代早期神罗恐怖事件</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1T6i9BpE1L.mp3" length="7046264" type="audio/mpeg"/>
+      <itunes:duration>00:14:41</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1T6i9BpE1L.jpg"/>
     </item>
   </channel>
 </rss>
