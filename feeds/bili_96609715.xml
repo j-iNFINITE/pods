@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 21:34:05 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 21:35:44 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -60,6 +60,30 @@ BGM：0:18 Mo - ♥
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1T2sS6pE25.mp3" length="10320766" type="audio/mpeg"/>
       <itunes:duration>00:21:30</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1T2sS6pE25.jpg"/>
+    </item>
+    <item>
+      <title>CreepyPasta恐怖故事--三叶草营地的一轮营期</title>
+      <link>https://www.bilibili.com/video/BV1hcW16kEUP</link>
+      <guid isPermaLink="false">bili_96609715-BV1hcW16kEUP</guid>
+      <pubDate>Wed, 11 Nov 2026 13:00:00 +0000</pubDate>
+      <description>原文：https://www.creepypasta.com/about-one-shift-at-clover-camp/
+作者：Disaster
+BGM：0:54 the tumbled sea - summer vi
+2:25 Goldmund – Bergen
+4:41 Marc Streitenfeld – Gifts
+6:07 John Williams - The Last Night
+7:25 Jóhann Jóhannsson - Inside the Pods
+9:12 Gustavo Santaolalla - The Choice
+10:56 Colin Stetson - Second Séance Pt. 1
+12:34 Marc Streitenfeld - Trust Cylinder
+14:03 Ben Frost - Sol&amp;#39;s Will
+17:22 Ben Frost - I Do Not Want It
+18:30 Colin Stetson - Book Burning
+20:16 Edo Notarloberti - Mon Reve le 31 Mars
+25:25 Arkadiusz Reikowski,Penelopa Wilmann-Szynalik - The End</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1hcW16kEUP.mp3" length="13216178" type="audio/mpeg"/>
+      <itunes:duration>00:27:32</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1hcW16kEUP.jpg"/>
     </item>
   </channel>
 </rss>
