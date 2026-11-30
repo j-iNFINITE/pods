@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 18:30:38 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 18:32:39 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1402,6 +1402,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1Tm421s7UZ.mp3" length="8108933" type="audio/mpeg"/>
       <itunes:duration>00:16:54</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1Tm421s7UZ.jpg"/>
+    </item>
+    <item>
+      <title>西西里的暴君？流产的真·第四次十字军东征？神圣罗马帝国的海因里希六世（2）</title>
+      <link>https://www.bilibili.com/video/BV1KT421U7pu</link>
+      <guid isPermaLink="false">bili_494050-BV1KT421U7pu</guid>
+      <pubDate>Mon, 15 Apr 2024 10:35:00 +0000</pubDate>
+      <description>海因里希六世第二回，把剩下的内容都塞这一集了</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1KT421U7pu.mp3" length="9129589" type="audio/mpeg"/>
+      <itunes:duration>00:19:01</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1KT421U7pu.jpg"/>
     </item>
   </channel>
 </rss>
