@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 19:17:34 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 19:20:34 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1602,6 +1602,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1TH4y1z7qv.mp3" length="4559825" type="audio/mpeg"/>
       <itunes:duration>00:09:30</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1TH4y1z7qv.jpg"/>
+    </item>
+    <item>
+      <title>部落公国是什么？法兰克加洛林帝国晚期到神圣罗马帝国初期的政治史</title>
+      <link>https://www.bilibili.com/video/BV1PN4y1r7GU</link>
+      <guid isPermaLink="false">bili_494050-BV1PN4y1r7GU</guid>
+      <pubDate>Sat, 04 Nov 2023 07:44:42 +0000</pubDate>
+      <description>简单讲讲这个概念和相关历史</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1PN4y1r7GU.mp3" length="5482687" type="audio/mpeg"/>
+      <itunes:duration>00:11:25</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1PN4y1r7GU.jpg"/>
     </item>
   </channel>
 </rss>
