@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 22:16:47 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 22:17:46 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -390,6 +390,37 @@ BGM：0:26 Bobby Krlic – Notes
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1n3L96bEZ9.mp3" length="23317206" type="audio/mpeg"/>
       <itunes:duration>00:48:35</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1n3L96bEZ9.jpg"/>
+    </item>
+    <item>
+      <title>Reddit恐怖故事--我受邀参与了一场行为艺术直播</title>
+      <link>https://www.bilibili.com/video/BV1swL96vEpe</link>
+      <guid isPermaLink="false">bili_96609715-BV1swL96vEpe</guid>
+      <pubDate>Wed, 17 Jun 2026 13:00:00 +0000</pubDate>
+      <description>原文：https://www.reddit.com/r/nosleep/comments/veeyjo/i_was_paid_to_be_in_an_exclusive_piece_of/
+作者：ChristianWallis
+出版方：Velox Books
+出版方官网：veloxbooks.com
+BGM：2:03 Arkadiusz Reikowski - Memories From The Child&amp;#39;s Room
+4:58 Tobias Lilja - Hunger I
+6:21 Disasterpeace - Playpen
+8:25 Ben Salisbury; Suvi-Eeva Äikäs - The Wounded Angel
+11:28 Samuel Laflamme - I Thought We Were All Dead
+14:23 Arkadiusz Reikowski - Something In The Dark
+17:52 Jóhann Jóhannsson - Dying City
+21:27 Samuel Laflamme - Prison Trap
+23:27 Ben Salisbury; Suvi-Eeva Äikäs - Jo&amp;#39;s Theme
+25:27 Samuel Laflamme – Brothers
+25:46 Daniel Licht - You&amp;#39;re on the Menu Today
+27:58 Samuel Laflamme - Momentous Times Are Upon Us
+30:54 Samuel Laflamme – Ladder
+31:30 Danny Bensi,Saunder Jurriaans – Trapped
+33:01 Samuel Laflamme - Hide You in Ezekiel’s Blood
+34:22 Gustavo Santaolalla - The Last of Us (Astray)
+37:38 Gustavo Santaolalla – Shadows
+39:13 Disasterpeace - Detroit</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1swL96vEpe.mp3" length="19463623" type="audio/mpeg"/>
+      <itunes:duration>00:40:33</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1swL96vEpe.jpg"/>
     </item>
   </channel>
 </rss>
