@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 22:05:48 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 22:09:13 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -213,6 +213,31 @@ BGM：0:47 Pierre Bachelet - Emmanuelle In The Mirror
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1rvgG6PEbQ.mp3" length="22028847" type="audio/mpeg"/>
       <itunes:duration>00:45:54</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1rvgG6PEbQ.jpg"/>
+    </item>
+    <item>
+      <title>日本短篇灵异恐怖怪谈三则</title>
+      <link>https://www.bilibili.com/video/BV131g66cEQk</link>
+      <guid isPermaLink="false">bili_96609715-BV131g66cEQk</guid>
+      <pubDate>Wed, 22 Jul 2026 13:00:00 +0000</pubDate>
+      <description>原文：https://kikikaikai.kusuguru.co.jp/32787/3
+https://kowainazofushigi.ldblog.jp/archives/18947291.html
+https://kikikaikai.kusuguru.co.jp/39847
+BGM：1:00 神前暁 - 閉鎖空間
+2:40 加藤達也 - 御目方教
+5:28 羽毛田丈史 - 飛び降り
+6:16 野見祐二 - 電車に揺られて
+7:22 佐藤史朗 - Gloom 伽椰子テーマ～暗がりにいたもの
+9:05 Joseph Bishara - Hallway Twins
+9:25 羽毛田丈史 - あかずに間の恐怖
+10:08 张卫帆 - The Beginning of the End
+10:56 Samuel Laflamme - I Thought We Were All Dead
+14:17 秋山裕和,むにょっ - 前往恐怖的邀请
+16:15 高梨康治 - 残像
+17:48 高梨康治 - Silent Night
+20:50 阿保剛 - RORSCHACH TEST</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV131g66cEQk.mp3" length="11430238" type="audio/mpeg"/>
+      <itunes:duration>00:23:49</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV131g66cEQk.jpg"/>
     </item>
   </channel>
 </rss>
