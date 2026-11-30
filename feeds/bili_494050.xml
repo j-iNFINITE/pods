@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 13:17:33 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 13:18:27 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -184,6 +184,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1SdYE6WEhm.mp3" length="6599466" type="audio/mpeg"/>
       <itunes:duration>00:13:45</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1SdYE6WEhm.jpg"/>
+    </item>
+    <item>
+      <title>日本战国货币经济史（一）：使用哪些货币？如何制造货币？室町-战国货币发展史</title>
+      <link>https://www.bilibili.com/video/BV1Hfto6TEht</link>
+      <guid isPermaLink="false">bili_494050-BV1Hfto6TEht</guid>
+      <pubDate>Thu, 03 Sep 2026 11:55:15 +0000</pubDate>
+      <description>日本战国货币经济史（一）：使用哪些货币？如何制造货币？室町-战国货币发展史</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1Hfto6TEht.mp3" length="5421866" type="audio/mpeg"/>
+      <itunes:duration>00:11:18</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1Hfto6TEht.jpg"/>
     </item>
   </channel>
 </rss>
