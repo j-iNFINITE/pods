@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 14:09:26 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 14:12:26 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -424,6 +424,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1pG9yBhE8K.mp3" length="5524684" type="audio/mpeg"/>
       <itunes:duration>00:11:31</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1pG9yBhE8K.jpg"/>
+    </item>
+    <item>
+      <title>古希腊、罗马、犹太、法兰克、神罗都是一家人？世界帝国观念和欧洲千年家谱神话的历史</title>
+      <link>https://www.bilibili.com/video/BV1uq9kBiEg7</link>
+      <guid isPermaLink="false">bili_494050-BV1uq9kBiEg7</guid>
+      <pubDate>Tue, 28 Apr 2026 11:19:45 +0000</pubDate>
+      <description>古希腊、罗马、犹太、法兰克、神罗都是一家人？世界帝国观念和欧洲千年家谱神话的历史</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1uq9kBiEg7.mp3" length="7985628" type="audio/mpeg"/>
+      <itunes:duration>00:16:38</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1uq9kBiEg7.jpg"/>
     </item>
   </channel>
 </rss>
