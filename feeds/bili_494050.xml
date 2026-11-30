@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 17:10:38 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 17:11:01 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1142,6 +1142,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1bRBRYuEbx.mp3" length="9023010" type="audio/mpeg"/>
       <itunes:duration>00:18:48</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1bRBRYuEbx.jpg"/>
+    </item>
+    <item>
+      <title>忍者对武士的战争？误解众多的伊贺国与日本战国三次天正伊贺之乱</title>
+      <link>https://www.bilibili.com/video/BV1eNUaY6Epi</link>
+      <guid isPermaLink="false">bili_494050-BV1eNUaY6Epi</guid>
+      <pubDate>Sat, 16 Nov 2024 10:24:30 +0000</pubDate>
+      <description>简单讲讲天正伊贺之乱。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1eNUaY6Epi.mp3" length="7616369" type="audio/mpeg"/>
+      <itunes:duration>00:15:52</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1eNUaY6Epi.jpg"/>
     </item>
   </channel>
 </rss>
