@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>小黑屋的貘_mo</title>
+    <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
+    <description>小黑屋的貘_mo</description>
+    <language>zh-cn</language>
+    <lastBuildDate>Mon, 30 Nov 2026 21:30:40 +0000</lastBuildDate>
+    <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
+    <itunes:author>小黑屋的貘_mo</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715.jpg"/>
+    <image>
+      <url>https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715.jpg</url>
+      <title>小黑屋的貘_mo</title>
+      <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
+    </image>
+    <item>
+      <title>CreepyPasta--我没看到发生了什么，但相信我，别看镜子</title>
+      <link>https://www.bilibili.com/video/BV1JkykzSEyi</link>
+      <guid isPermaLink="false">bili_96609715-BV1JkykzSEyi</guid>
+      <pubDate>Wed, 25 Nov 2026 13:00:00 +0000</pubDate>
+      <description>原文：https://www.creepypasta.com/i-think-my-familys-reflections-took-them/
+作者：Derek Llovet
+BGM：0:22 Sean Lennon - Elsinore Revisited
+3:08 Colin Stetson - Second Séance Pt. 1
+4:30 細野晴臣 - Like A Family
+5:50 Disasterpeace – Playpen
+7:39 Asklepia - In Vain
+9:33 Goldmund – Bergen
+11:08 Samuel Laflamme - Father Martin Part 2
+11:49 Samuel Laflamme – Brothers
+12:08 Samuel Laflamme - Basement Lab
+13:26 羽毛田丈史 - 別の視点
+14:07 Andrew Buresh – Evasion
+15:38 Marc Streitenfeld - Grandmother&amp;#39;s Equation
+18:45 Ninja Tracks - Lights In The Sky
+20:24 Britt Warner,Francois-Paul Aïche - What&amp;#39;s Done
+23:03 Gustavo Santaolalla - All Gone (Partners)</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1JkykzSEyi.mp3" length="12328224" type="audio/mpeg"/>
+      <itunes:duration>00:25:41</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1JkykzSEyi.jpg"/>
+    </item>
+  </channel>
+</rss>
