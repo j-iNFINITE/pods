@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 15:23:41 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 15:24:27 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -744,6 +744,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1tAnVznEyM.mp3" length="7376870" type="audio/mpeg"/>
       <itunes:duration>00:15:22</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1tAnVznEyM.jpg"/>
+    </item>
+    <item>
+      <title>三十年战争后神罗城市如何加入威斯特伐利亚和约体系？汉萨同盟城市吕贝克的案例·神圣罗马帝国的政治秩序</title>
+      <link>https://www.bilibili.com/video/BV1UopRzGEuz</link>
+      <guid isPermaLink="false">bili_494050-BV1UopRzGEuz</guid>
+      <pubDate>Sat, 20 Sep 2025 10:49:13 +0000</pubDate>
+      <description>三十年战争后神罗城市如何加入威斯特伐利亚和约体系？汉萨同盟城市吕贝克的案例·神圣罗马帝国的政治秩序</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1UopRzGEuz.mp3" length="6345347" type="audio/mpeg"/>
+      <itunes:duration>00:13:13</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1UopRzGEuz.jpg"/>
     </item>
   </channel>
 </rss>
