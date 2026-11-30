@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 19:36:57 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 19:37:39 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1682,6 +1682,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1JX4y177oY.mp3" length="5651953" type="audio/mpeg"/>
       <itunes:duration>00:11:46</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1JX4y177oY.jpg"/>
+    </item>
+    <item>
+      <title>日本神道史（二）：为什么神道教不是民族固有宗教？佛教赋予神道的最初定义是什么？</title>
+      <link>https://www.bilibili.com/video/BV1jc411w7KP</link>
+      <guid isPermaLink="false">bili_494050-BV1jc411w7KP</guid>
+      <pubDate>Sat, 22 Jul 2023 10:30:11 +0000</pubDate>
+      <description>神道第二期，其实是对第一期的补充。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1jc411w7KP.mp3" length="5126578" type="audio/mpeg"/>
+      <itunes:duration>00:10:41</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1jc411w7KP.jpg"/>
     </item>
   </channel>
 </rss>
