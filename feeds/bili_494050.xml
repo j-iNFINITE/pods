@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 18:12:37 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 18:13:35 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1362,6 +1362,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1zH4y1G73B.mp3" length="4776544" type="audio/mpeg"/>
       <itunes:duration>00:09:57</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1zH4y1G73B.jpg"/>
+    </item>
+    <item>
+      <title>日本神话冥府考：黄泉国到底是什么？</title>
+      <link>https://www.bilibili.com/video/BV1df421S78f</link>
+      <guid isPermaLink="false">bili_494050-BV1df421S78f</guid>
+      <pubDate>Thu, 02 May 2024 03:13:03 +0000</pubDate>
+      <description>因为某游戏出了一个角色，导致知乎上冒出一些一眼谷歌一下的伪科普，进而导致给我灵感我出这期视频。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1df421S78f.mp3" length="6662794" type="audio/mpeg"/>
+      <itunes:duration>00:13:53</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1df421S78f.jpg"/>
     </item>
   </channel>
 </rss>
