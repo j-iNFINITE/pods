@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 13:30:38 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 13:31:27 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -244,6 +244,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1KKuj62Ezh.mp3" length="6067822" type="audio/mpeg"/>
       <itunes:duration>00:12:38</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1KKuj62Ezh.jpg"/>
+    </item>
+    <item>
+      <title>日本古人如何看待古坟时代？古坟的日本神话：高仓山古坟与伊势神宫的中世纪神话</title>
+      <link>https://www.bilibili.com/video/BV1dNuP6ZEcx</link>
+      <guid isPermaLink="false">bili_494050-BV1dNuP6ZEcx</guid>
+      <pubDate>Tue, 04 Aug 2026 10:54:46 +0000</pubDate>
+      <description>https://www.geyi.net/?ch=H3C44JUA&amp;amp;utm_source=H3C44JUA&amp;amp;utm_medium=channel</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1dNuP6ZEcx.mp3" length="6981899" type="audio/mpeg"/>
+      <itunes:duration>00:14:33</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1dNuP6ZEcx.jpg"/>
     </item>
   </channel>
 </rss>
