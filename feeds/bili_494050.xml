@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 19:23:50 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 19:24:35 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1622,6 +1622,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1mQ4y1H785.mp3" length="5891033" type="audio/mpeg"/>
       <itunes:duration>00:12:16</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1mQ4y1H785.jpg"/>
+    </item>
+    <item>
+      <title>日本神道史（六）：佛教豢养的神道・日吉山王信仰的诞生</title>
+      <link>https://www.bilibili.com/video/BV1YN4y1C7BH</link>
+      <guid isPermaLink="false">bili_494050-BV1YN4y1C7BH</guid>
+      <pubDate>Fri, 20 Oct 2023 14:02:09 +0000</pubDate>
+      <description>这期开始介绍山王神道，请各位朋友耐心看完</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1YN4y1C7BH.mp3" length="6080160" type="audio/mpeg"/>
+      <itunes:duration>00:12:40</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1YN4y1C7BH.jpg"/>
     </item>
   </channel>
 </rss>
