@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 16:34:36 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 16:35:38 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1042,6 +1042,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV12YwoeeEL7.mp3" length="6361863" type="audio/mpeg"/>
       <itunes:duration>00:13:15</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV12YwoeeEL7.jpg"/>
+    </item>
+    <item>
+      <title>日本战国时代的水军体系概说：西-濑户内海村上毛利水军、东-今川武田水军</title>
+      <link>https://www.bilibili.com/video/BV1nYN2evE7K</link>
+      <guid isPermaLink="false">bili_494050-BV1nYN2evE7K</guid>
+      <pubDate>Sun, 09 Feb 2025 09:54:22 +0000</pubDate>
+      <description>日本战国时代的水军体系概说：西-濑户内海村上毛利水军、东-今川武田水军</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1nYN2evE7K.mp3" length="5569622" type="audio/mpeg"/>
+      <itunes:duration>00:11:36</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1nYN2evE7K.jpg"/>
     </item>
   </channel>
 </rss>
