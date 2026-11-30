@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 12:53:51 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 12:57:02 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -54,6 +54,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV14MWu6wERb.mp3" length="4858666" type="audio/mpeg"/>
       <itunes:duration>00:10:07</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV14MWu6wERb.jpg"/>
+    </item>
+    <item>
+      <title>神娼与庙妓的几个案例分析·如何破解近东-希腊与日本的神圣卖淫谎言？</title>
+      <link>https://www.bilibili.com/video/BV1d44q6YEgS</link>
+      <guid isPermaLink="false">bili_494050-BV1d44q6YEgS</guid>
+      <pubDate>Fri, 06 Nov 2026 09:59:52 +0000</pubDate>
+      <description>-</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1d44q6YEgS.mp3" length="6791100" type="audio/mpeg"/>
+      <itunes:duration>00:14:09</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1d44q6YEgS.jpg"/>
     </item>
     <item>
       <title>日本第一伟人？底层逆袭者？丰臣秀吉的形象演变史·日本战国时代武将的历史</title>
