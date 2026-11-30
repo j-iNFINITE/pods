@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 16:20:53 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 16:21:38 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -972,6 +972,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV19TZZYiEVn.mp3" length="7075313" type="audio/mpeg"/>
       <itunes:duration>00:14:44</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV19TZZYiEVn.jpg"/>
+    </item>
+    <item>
+      <title>如何成为一名中世纪商人？详解中世纪商人的生涯与汉萨同盟贸易——汉萨同盟史（10）</title>
+      <link>https://www.bilibili.com/video/BV1qLZ3YyEkg</link>
+      <guid isPermaLink="false">bili_494050-BV1qLZ3YyEkg</guid>
+      <pubDate>Thu, 27 Mar 2025 11:12:54 +0000</pubDate>
+      <description>如何成为一名中世纪商人？详解中世纪商人的生涯与汉萨同盟贸易——汉萨同盟史（10）</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1qLZ3YyEkg.mp3" length="7278030" type="audio/mpeg"/>
+      <itunes:duration>00:15:10</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1qLZ3YyEkg.jpg"/>
     </item>
   </channel>
 </rss>
