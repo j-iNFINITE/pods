@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 23:10:39 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 23:12:52 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -886,6 +886,33 @@ BGM：0:30 https://nwknews.jp/archives/4830392.html
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV12aqGBzEZB.mp3" length="10291300" type="audio/mpeg"/>
       <itunes:duration>00:21:26</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV12aqGBzEZB.jpg"/>
+    </item>
+    <item>
+      <title>Reddit恐怖故事--我负责收容远古神祇，帮祂们完成改造【预警：本期可能有噪音污染】</title>
+      <link>https://www.bilibili.com/video/BV11NmtBzE2M</link>
+      <guid isPermaLink="false">bili_96609715-BV11NmtBzE2M</guid>
+      <pubDate>Wed, 10 Dec 2025 13:00:00 +0000</pubDate>
+      <description>原文：https://www.reddit.com/r/nosleep/comments/xm2xzb/i_work_for_the_government_rehabilitating_ancient/
+作者：Christian Wallis
+出版方：Velox Books
+出版方官网：veloxbooks.com
+BGM：0:34 Jack Wall - Mischief In The Marsh
+2:44 Masafumi Takada – Taxidermy
+4:18 Daniel Licht - Welcome to Devil&amp;#39;s Pit
+6:49 ANANT-GARDE EYES – siren
+9:22 Gustavo Santaolalla - All Gone (Partners)
+12:36 ねこバナナ – sIGn
+15:50 光田康典 - poker face
+19:35 Maja Ratkje - Sinus Seduction (Moods Two) (extract)
+24:42 Ben Salisbury; Suvi-Eeva Äikäs - The Wounded Angel
+27:56 Samuel Laflamme - I Thought We Were All Dead
+32:11 北村友香 - Great Underground Rivers
+34:44 上田雅美 - The Front Hall
+36:17 Bobby Krlic - The Trial
+41:08 Jóhann Jóhannsson - City Building</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV11NmtBzE2M.mp3" length="21130026" type="audio/mpeg"/>
+      <itunes:duration>00:44:01</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV11NmtBzE2M.jpg"/>
     </item>
   </channel>
 </rss>
