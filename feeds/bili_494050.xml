@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 18:36:38 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 18:37:40 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1432,6 +1432,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1vH4y1H7wp.mp3" length="8951531" type="audio/mpeg"/>
       <itunes:duration>00:18:39</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1vH4y1H7wp.jpg"/>
+    </item>
+    <item>
+      <title>日本神道史（十三）：日本优越于万国？近代日本侵略思想的源头·作为皇国思想根基的神道</title>
+      <link>https://www.bilibili.com/video/BV11Z421b7AN</link>
+      <guid isPermaLink="false">bili_494050-BV11Z421b7AN</guid>
+      <pubDate>Wed, 20 Mar 2024 10:40:00 +0000</pubDate>
+      <description>这期讲讲江户时代神道与尊皇、日本优越论、日本人身份构建相关的内容</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV11Z421b7AN.mp3" length="9068560" type="audio/mpeg"/>
+      <itunes:duration>00:18:54</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV11Z421b7AN.jpg"/>
     </item>
   </channel>
 </rss>
