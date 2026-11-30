@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 15:10:26 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 15:13:26 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -694,6 +694,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1i71CBfErA.mp3" length="9966127" type="audio/mpeg"/>
       <itunes:duration>00:20:46</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1i71CBfErA.jpg"/>
+    </item>
+    <item>
+      <title>中世纪如何册封贵族？如何成为跨国贵族？神圣罗马帝国于利希边境伯爵兼英格兰王国剑桥伯爵的案例</title>
+      <link>https://www.bilibili.com/video/BV1j5saz8EPJ</link>
+      <guid isPermaLink="false">bili_494050-BV1j5saz8EPJ</guid>
+      <pubDate>Wed, 22 Oct 2025 11:37:14 +0000</pubDate>
+      <description>中世纪如何册封贵族？如何成为跨国贵族？神圣罗马帝国于利希边境伯爵兼英格兰王国剑桥伯爵的案例</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1j5saz8EPJ.mp3" length="6840002" type="audio/mpeg"/>
+      <itunes:duration>00:14:15</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1j5saz8EPJ.jpg"/>
     </item>
   </channel>
 </rss>
