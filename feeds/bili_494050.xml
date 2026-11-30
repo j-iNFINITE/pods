@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 20:14:36 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 20:15:36 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1842,6 +1842,18 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1s14y1j7y6.mp3" length="6199061" type="audio/mpeg"/>
       <itunes:duration>00:12:55</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1s14y1j7y6.jpg"/>
+    </item>
+    <item>
+      <title>女武士真的存在吗？谈谈日本女武士的谣言和武士的历史与概念</title>
+      <link>https://www.bilibili.com/video/BV1xa411K7LQ</link>
+      <guid isPermaLink="false">bili_494050-BV1xa411K7LQ</guid>
+      <pubDate>Wed, 10 Aug 2022 11:33:42 +0000</pubDate>
+      <description>日本历史话题第一个视频，讲讲这个奇怪的谣言。有几个例子还挺有意思的，比如巴御前和井伊直虎。可能之后还会做视频专门介绍这几个人物
+
+bgm 流るる時</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1xa411K7LQ.mp3" length="6953060" type="audio/mpeg"/>
+      <itunes:duration>00:14:29</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1xa411K7LQ.jpg"/>
     </item>
   </channel>
 </rss>
