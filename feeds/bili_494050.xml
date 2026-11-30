@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 18:47:09 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 18:50:18 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1392,6 +1392,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1Km421T7UR.mp3" length="6286423" type="audio/mpeg"/>
       <itunes:duration>00:13:06</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1Km421T7UR.jpg"/>
+    </item>
+    <item>
+      <title>铁炮演武、巡逻护卫：日本江户时代的忍者的样貌——尾张藩忍者的案例</title>
+      <link>https://www.bilibili.com/video/BV1Ry411Y7nD</link>
+      <guid isPermaLink="false">bili_494050-BV1Ry411Y7nD</guid>
+      <pubDate>Sat, 18 May 2024 03:25:04 +0000</pubDate>
+      <description>铁炮演武、巡逻护卫：日本江户时代的忍者的样貌——尾张藩忍者的案例</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1Ry411Y7nD.mp3" length="5036090" type="audio/mpeg"/>
+      <itunes:duration>00:10:29</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1Ry411Y7nD.jpg"/>
     </item>
     <item>
       <title>近代欧洲的内陆渔业：神圣罗马帝国修道院的案例</title>
