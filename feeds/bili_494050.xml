@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 19:31:50 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 19:33:39 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1662,6 +1662,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1wm4y157KC.mp3" length="6455061" type="audio/mpeg"/>
       <itunes:duration>00:13:27</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1wm4y157KC.jpg"/>
+    </item>
+    <item>
+      <title>日本神道史（四）：生于佛教的伊势神道与中世纪神宫史</title>
+      <link>https://www.bilibili.com/video/BV1YP411a7Bx</link>
+      <guid isPermaLink="false">bili_494050-BV1YP411a7Bx</guid>
+      <pubDate>Fri, 08 Sep 2023 12:28:44 +0000</pubDate>
+      <description>继续神道史，这期开始讲所谓的伊势神道</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1YP411a7Bx.mp3" length="7898483" type="audio/mpeg"/>
+      <itunes:duration>00:16:27</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1YP411a7Bx.jpg"/>
     </item>
   </channel>
 </rss>
