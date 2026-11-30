@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 17:11:01 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 17:11:35 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1152,6 +1152,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1eNUaY6Epi.mp3" length="7616369" type="audio/mpeg"/>
       <itunes:duration>00:15:52</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1eNUaY6Epi.jpg"/>
+    </item>
+    <item>
+      <title>中世纪自治城市如何在战争中生存？神圣罗马帝国城市雷根斯堡在14世纪对抗巴伐利亚公爵的案例</title>
+      <link>https://www.bilibili.com/video/BV1ygDBY7Emk</link>
+      <guid isPermaLink="false">bili_494050-BV1ygDBY7Emk</guid>
+      <pubDate>Sat, 09 Nov 2024 03:45:25 +0000</pubDate>
+      <description>中世纪自治城市如何在战争中生存？神圣罗马帝国城市雷根斯堡在14世纪对抗巴伐利亚公爵的案例</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1ygDBY7Emk.mp3" length="6035856" type="audio/mpeg"/>
+      <itunes:duration>00:12:34</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1ygDBY7Emk.jpg"/>
     </item>
   </channel>
 </rss>
