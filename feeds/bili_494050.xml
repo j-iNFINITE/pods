@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 13:11:26 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 13:14:25 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -164,6 +164,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1wXeA6PEP5.mp3" length="6299998" type="audio/mpeg"/>
       <itunes:duration>00:13:07</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1wXeA6PEP5.jpg"/>
+    </item>
+    <item>
+      <title>舞台上做手术？杂技卖假药？欧洲神圣罗马帝国的江湖游医与外科手术·近代早期医学史</title>
+      <link>https://www.bilibili.com/video/BV18pYe6wE5K</link>
+      <guid isPermaLink="false">bili_494050-BV18pYe6wE5K</guid>
+      <pubDate>Sun, 13 Sep 2026 09:59:53 +0000</pubDate>
+      <description>-</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV18pYe6wE5K.mp3" length="6027907" type="audio/mpeg"/>
+      <itunes:duration>00:12:33</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV18pYe6wE5K.jpg"/>
     </item>
   </channel>
 </rss>
