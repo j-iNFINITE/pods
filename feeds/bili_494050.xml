@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 13:32:28 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 13:35:42 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -264,6 +264,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1dS3n6UEog.mp3" length="6861944" type="audio/mpeg"/>
       <itunes:duration>00:14:18</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1dS3n6UEog.jpg"/>
+    </item>
+    <item>
+      <title>天照大神是男是女？为什么有人说是男神？日本神话解析·日本中世纪神话的世界</title>
+      <link>https://www.bilibili.com/video/BV1Urge6BELK</link>
+      <guid isPermaLink="false">bili_494050-BV1Urge6BELK</guid>
+      <pubDate>Fri, 24 Jul 2026 12:58:08 +0000</pubDate>
+      <description>天照大神是男是女？为什么有人说是男神？日本神话解析·日本中世纪神话的世界</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1Urge6BELK.mp3" length="5915894" type="audio/mpeg"/>
+      <itunes:duration>00:12:19</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1Urge6BELK.jpg"/>
     </item>
   </channel>
 </rss>
