@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 23:28:40 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 23:32:04 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1141,6 +1141,35 @@ BGM：2:05 张英奎 - Fear I
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1HjHHzqEQb.mp3" length="12208687" type="audio/mpeg"/>
       <itunes:duration>00:25:26</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1HjHHzqEQb.jpg"/>
+    </item>
+    <item>
+      <title>Reddit恐怖故事——我朋友家有个奇怪的规矩，晚上九点后不能离开房间</title>
+      <link>https://www.bilibili.com/video/BV153pSzBEKs</link>
+      <guid isPermaLink="false">bili_96609715-BV153pSzBEKs</guid>
+      <pubDate>Wed, 17 Sep 2025 13:00:00 +0000</pubDate>
+      <description>原文：https://www.reddit.com/r/nosleep/comments/1l6pf1b/i_slept_at_my_friends_house_and_we_werent_allowed/
+作者：solardrxpp
+BGM：0:30 Ennio Morricone - A Faustian Bargain (alternate)
+3:24 Tobias Lilja - Hunger I
+4:36 新田高史 – Enigma
+5:35 Samuel Laflamme - God Give Me Voice, God Guide My Hand
+6:59 Bobby Krlic - Three Things
+8:16 Colin Stetson - Second Séance Pt.
+9:24 Thom Yorke - Synthesizer Speaks &amp;amp; 佐藤史朗 - Gloom 伽椰子テーマ～暗がりにいたもの
+10:23 Danny Bensi,Saunder Jurriaans - Back to Jane
+11:02 Ben Salisbury; Suvi-Eeva Äikäs - She Tricks Me
+13:33 Mark Korven - Follow The Goat
+14:15 Bobby Krlic - Jeeves Attacks
+15:42 Joseph Bishara - Hallway Twins
+16:04 Horror By Design 2-Two steps from hell
+16:33 Joseph Bishara - Void Figure 7 (ch2)
+17:59 Samuel Laflamme - Hide You in Ezekiel’s Blood
+19:33 Bobby Krlic - Stuck Outside
+21:17 Immediate Music - Into the Light
+21:58 Gustavo Santaolalla - All Gone (Reunion)</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV153pSzBEKs.mp3" length="11572762" type="audio/mpeg"/>
+      <itunes:duration>00:24:07</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV153pSzBEKs.jpg"/>
     </item>
   </channel>
 </rss>
