@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/47632997?sort_field=pubtime&amp;oid=117681181169855&amp;bvid=BV1TpySz2EE1</link>
     <description>_方水_</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 21:43:33 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 21:46:31 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_47632997.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>_方水_</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1702,6 +1702,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1N34y147d4.mp3" length="3852638" type="audio/mpeg"/>
       <itunes:duration>00:08:02</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1N34y147d4.jpg"/>
+    </item>
+    <item>
+      <title>慢慢历史长河中，人类所了解的只是冰山一角 超越时间之影（二）</title>
+      <link>https://www.bilibili.com/video/BV1Xu411i7SS</link>
+      <guid isPermaLink="false">bili_47632997-BV1Xu411i7SS</guid>
+      <pubDate>Tue, 22 Mar 2022 11:15:15 +0000</pubDate>
+      <description>口齿不太清楚，录得不好还请见谅～</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1Xu411i7SS.mp3" length="2645363" type="audio/mpeg"/>
+      <itunes:duration>00:05:31</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1Xu411i7SS.jpg"/>
     </item>
   </channel>
 </rss>
