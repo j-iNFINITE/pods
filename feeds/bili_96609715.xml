@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 02:12:23 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 02:13:39 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2534,6 +2534,27 @@ BGM：0:36 Six&amp;#39;s Theme, Pt. I-Tobias Lilja
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1Km421G73H.mp3" length="20727957" type="audio/mpeg"/>
       <itunes:duration>00:43:11</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1Km421G73H.jpg"/>
+    </item>
+    <item>
+      <title>日本恐怖故事--被鬼缠身该怎么办？哥哥的遗物中藏着什么关于他自杀的秘密？</title>
+      <link>https://www.bilibili.com/video/BV12i421v7y3</link>
+      <guid isPermaLink="false">bili_96609715-BV12i421v7y3</guid>
+      <pubDate>Wed, 12 Jun 2024 13:00:00 +0000</pubDate>
+      <description>原文：《附身》选自“关晓夫的毛骨悚然怪感故事” 
+《哥哥的遗物》https://reurl.cc/n03gnv
+BGM：0:13 佐藤史朗 - The Black Shadow 黒い影～覗き込んでいたもの
+2:53 张卫帆 - The Beginning of the End
+3:48 Joseph Bishara - Doll Opening
+4:59 张卫帆 - Despair in Disguise
+7:41 ANANT-GARDE EYES - alter ego
+10:01 梶浦由記 - M13
+11:14 横山克 - 私の嘘～PianoSolo
+14:39 张卫帆 - Unbearable Truth
+16:11 Samuel Laflamme - Hide You in Ezekiel’s Blood
+18:27 阿保剛 - ONLINE NOW</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV12i421v7y3.mp3" length="9650785" type="audio/mpeg"/>
+      <itunes:duration>00:20:06</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV12i421v7y3.jpg"/>
     </item>
   </channel>
 </rss>
