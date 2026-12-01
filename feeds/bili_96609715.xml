@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 00:11:42 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:13:41 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1488,6 +1488,26 @@ BGM：0:12 増田俊郎 - 深淵
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1nwfPYNEna.mp3" length="13932985" type="audio/mpeg"/>
       <itunes:duration>00:29:02</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1nwfPYNEna.jpg"/>
+    </item>
+    <item>
+      <title>失语者的癫狂演奏撕裂维度，洛夫克拉夫特宇宙恐怖美学的“基因突变”--《埃里希·赞恩之曲》</title>
+      <link>https://www.bilibili.com/video/BV1FJoeY7EoJ</link>
+      <guid isPermaLink="false">bili_96609715-BV1FJoeY7EoJ</guid>
+      <pubDate>Wed, 26 Mar 2025 13:00:00 +0000</pubDate>
+      <description>BGM：1:23 Hildegard von Bingen - O Vos Angeli
+4:28 Mark Korven - Caleb Is Lost
+6:23 Domenico Masiello - Eugène Ysaye Obsession
+7:08 Thom Yorke - The Balance of Things
+8:22 Brian Reitzell - The Wrath of the Lamb Pt 1
+11:04 Colin Stetson - The Attic
+14:41 Brian Reitzell – Shiizakana
+15:10后乱炖 Krzysztof Penderecki - Threnody for the victims of Hiroshima (1959-61)
+Lacrimosa-Jason Graves-Dead Space 2 Collector
+Ben Frost - The Carpathians
+Marc Streitenfeld - Marcus Having Visions</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1FJoeY7EoJ.mp3" length="11919049" type="audio/mpeg"/>
+      <itunes:duration>00:24:50</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1FJoeY7EoJ.jpg"/>
     </item>
   </channel>
 </rss>
