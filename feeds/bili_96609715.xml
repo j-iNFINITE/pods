@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 00:19:32 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:22:46 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1589,6 +1589,32 @@ BGM：1:55 蒼咲雫 - 蝉时雨
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1989wYzEvN.mp3" length="3592884" type="audio/mpeg"/>
       <itunes:duration>00:07:29</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1989wYzEvN.jpg"/>
+    </item>
+    <item>
+      <title>好消息：弥赛亚降世了！████████████Reddit惊悚恐怖故事《基督再临》</title>
+      <link>https://www.bilibili.com/video/BV1wxP7e9ETW</link>
+      <guid isPermaLink="false">bili_96609715-BV1wxP7e9ETW</guid>
+      <pubDate>Wed, 26 Feb 2025 13:01:53 +0000</pubDate>
+      <description>原文：https://www.reddit.com/r/nosleep/comments/17v71il/the_second_coming_of_christ_has_already_come_and/
+作者：ChristianWallis
+出版方：Velox Books
+出版方官网：veloxbooks.com
+BGM：0:30 Anthony Caruso - The Capitol
+3:42 阿保剛 - THE THIRD MELT
+6:31 Ben Salisbury; Suvi-Eeva Äikäs - A Trail Of Beads
+8:22 Nox Arcana - Ghost at the Gate
+11:11 Brian Reitzell - …And the Beast from the Sea
+15:05 Marc Streitenfeld - Android Bait
+19:19 Jóhann Jóhannsson - Inside the Pods
+21:25 Daniel Licht - In The Ravine
+24:58 Marc Streitenfeld - You Deserve Only Death
+26:44 Anthony Caruso,JD Mayer – Consumed
+29:41 Marc Streitenfeld - Bio Bomb
+31:13 Marc Streitenfeld - What Am I to Do
+33:47 Marc Streitenfeld - Anything Is Better Than This</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1wxP7e9ETW.mp3" length="17121387" type="audio/mpeg"/>
+      <itunes:duration>00:35:40</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1wxP7e9ETW.jpg"/>
     </item>
   </channel>
 </rss>
