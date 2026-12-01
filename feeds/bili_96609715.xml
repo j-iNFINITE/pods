@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 05:18:57 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 05:21:40 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -3844,6 +3844,17 @@ BGM：1:08 Javier Navarrete - Fiamma&amp;#39;s Theme
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1Qj411q7Hn.mp3" length="57672623" type="audio/mpeg"/>
       <itunes:duration>02:00:09</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1Qj411q7Hn.jpg"/>
+    </item>
+    <item>
+      <title>一场惊魂夜遇牵出一段关于棺材的离奇怪谈</title>
+      <link>https://www.bilibili.com/video/BV1mr4y1R7Fz</link>
+      <guid isPermaLink="false">bili_96609715-BV1mr4y1R7Fz</guid>
+      <pubDate>Fri, 25 Aug 2023 12:30:00 +0000</pubDate>
+      <description>原文：http://occugaku.com/archives/30224036.html
+翻译、播讲：小黑屋的貘</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1mr4y1R7Fz.mp3" length="8029939" type="audio/mpeg"/>
+      <itunes:duration>00:16:44</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1mr4y1R7Fz.jpg"/>
     </item>
     <item>
       <title>宿舍熄灯后，窗外射进的灯光本应为我带来光明与安全感，但......【听众经历】</title>
