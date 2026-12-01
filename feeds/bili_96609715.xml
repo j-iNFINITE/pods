@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 01:08:31 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 01:11:54 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1955,6 +1955,24 @@ BGM：0:24 Ben Salisbury; Suvi-Eeva Äikäs - Jo&amp;#39;s Theme Reprise
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1NjDgY6Eib.mp3" length="10608539" type="audio/mpeg"/>
       <itunes:duration>00:22:06</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1NjDgY6Eib.jpg"/>
+    </item>
+    <item>
+      <title>祖母托付我将一件红斗篷交还百年前的人--日本奇幻微恐短篇集『夜行堂奇谭』--《誓华交晓》</title>
+      <link>https://www.bilibili.com/video/BV1g4SqY9Enj</link>
+      <guid isPermaLink="false">bili_96609715-BV1g4SqY9Enj</guid>
+      <pubDate>Wed, 30 Oct 2024 13:00:00 +0000</pubDate>
+      <description>原文：https://note.com/tuguhito/n/n510281c4492a?magazine_key=m4c55473640c0
+BGM：0:19 高梨康治 - モノノ怪：：オノノ怪~ononoki~
+4:05 片霧烈火 - オカエリハコチラ
+8:25 高梨康治 - 水面の月
+10:46 UNDEAD CORPORATION - 百鬼夜行
+11:49 増田俊郎 - 壷天の星
+14:28 増田俊郎 - 物の怪衆の住処
+17:30 Diana Damrau – 夜后咏叹调
+19:42 高梨康治 - 彼岸花</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1g4SqY9Enj.mp3" length="10343962" type="audio/mpeg"/>
+      <itunes:duration>00:21:33</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1g4SqY9Enj.jpg"/>
     </item>
   </channel>
 </rss>
