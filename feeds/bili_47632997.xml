@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/47632997?sort_field=pubtime&amp;oid=117681181169855&amp;bvid=BV1TpySz2EE1</link>
     <description>_方水_</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 20:28:19 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 20:37:34 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_47632997.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>_方水_</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1474,6 +1474,21 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1Jd4y1x7sx.mp3" length="2865427" type="audio/mpeg"/>
       <itunes:duration>00:05:58</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1Jd4y1x7sx.jpg"/>
+    </item>
+    <item>
+      <title>【伊藤润二系列】鱼 | 感染</title>
+      <link>https://www.bilibili.com/video/BV1Wd4y147vG</link>
+      <guid isPermaLink="false">bili_47632997-BV1Wd4y147vG</guid>
+      <pubDate>Sun, 04 Dec 2022 12:53:02 +0000</pubDate>
+      <description>第一话：南海的尸臭 BV1K24y1y7PF
+第二话：浮游的尸臭 BV1UK411R7uf
+第三话、第四话：BV1AM4116771
+第五话：飞来 BV1ue411N78B
+第六话：静静接近的尸臭 BV1dG4y1G75B
+第七话：遗言 BV1qd4y147Ri</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1Wd4y147vG.mp3" length="2687167" type="audio/mpeg"/>
+      <itunes:duration>00:05:36</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1Wd4y147vG.jpg"/>
     </item>
   </channel>
 </rss>
