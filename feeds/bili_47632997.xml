@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>_方水_</title>
+    <link>https://www.bilibili.com/list/47632997?sort_field=pubtime&amp;oid=117681181169855&amp;bvid=BV1TpySz2EE1</link>
+    <description>_方水_</description>
+    <language>zh-cn</language>
+    <lastBuildDate>Tue, 01 Dec 2026 14:04:25 +0000</lastBuildDate>
+    <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_47632997.xml" rel="self" type="application/rss+xml"/>
+    <itunes:author>_方水_</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997.jpg"/>
+    <image>
+      <url>https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997.jpg</url>
+      <title>_方水_</title>
+      <link>https://www.bilibili.com/list/47632997?sort_field=pubtime&amp;oid=117681181169855&amp;bvid=BV1TpySz2EE1</link>
+    </image>
+    <item>
+      <title>【周德东系列】孤店</title>
+      <link>https://www.bilibili.com/video/BV1TpySz2EE1</link>
+      <guid isPermaLink="false">bili_47632997-BV1TpySz2EE1</guid>
+      <pubDate>Thu, 26 Nov 2026 12:00:00 +0000</pubDate>
+      <description>【周德东系列】孤店</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1TpySz2EE1.mp3" length="13203012" type="audio/mpeg"/>
+      <itunes:duration>00:27:30</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1TpySz2EE1.jpg"/>
+    </item>
+  </channel>
+</rss>
