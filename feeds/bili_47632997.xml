@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/47632997?sort_field=pubtime&amp;oid=117681181169855&amp;bvid=BV1TpySz2EE1</link>
     <description>_方水_</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 19:08:27 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 19:11:50 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_47632997.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>_方水_</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1183,6 +1183,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1aN4y1y7SX.mp3" length="3158207" type="audio/mpeg"/>
       <itunes:duration>00:06:35</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1aN4y1y7SX.jpg"/>
+    </item>
+    <item>
+      <title>【祝耕夫系列】渔村</title>
+      <link>https://www.bilibili.com/video/BV1W94y1t7Ki</link>
+      <guid isPermaLink="false">bili_47632997-BV1W94y1t7Ki</guid>
+      <pubDate>Sat, 14 Oct 2023 12:10:00 +0000</pubDate>
+      <description>【祝耕夫系列】渔村</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1W94y1t7Ki.mp3" length="10337275" type="audio/mpeg"/>
+      <itunes:duration>00:21:32</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1W94y1t7Ki.jpg"/>
     </item>
   </channel>
 </rss>
