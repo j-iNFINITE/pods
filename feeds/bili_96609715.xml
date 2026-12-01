@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 07:18:40 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 07:20:36 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4418,6 +4418,19 @@ https://udosia.wordpress.com/
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV14x4y1o72i.mp3" length="21564294" type="audio/mpeg"/>
       <itunes:duration>00:44:55</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV14x4y1o72i.jpg"/>
+    </item>
+    <item>
+      <title>别小看自己与其他事物之间的缘分哦--日本奇幻微恐短篇集『夜行堂奇谭』--《玩鼠回游》</title>
+      <link>https://www.bilibili.com/video/BV15P411k7oF</link>
+      <guid isPermaLink="false">bili_96609715-BV15P411k7oF</guid>
+      <pubDate>Fri, 14 Jul 2023 12:00:00 +0000</pubDate>
+      <description>原文：https://kowabana.jp/stories/27471
+作者：嗣人
+翻译：lionhearts
+播讲：小黑屋的貘</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV15P411k7oF.mp3" length="7817190" type="audio/mpeg"/>
+      <itunes:duration>00:16:17</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV15P411k7oF.jpg"/>
     </item>
     <item>
       <title>【Reddit-nosleep都市传说】每天凌晨都响起口哨声，谁能不好奇呢？可是有些事情，还是不知道的好</title>
