@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/47632997?sort_field=pubtime&amp;oid=117681181169855&amp;bvid=BV1TpySz2EE1</link>
     <description>_方水_</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 15:51:50 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 15:53:37 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_47632997.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>_方水_</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -355,6 +355,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1BrUHByEs9.mp3" length="3683783" type="audio/mpeg"/>
       <itunes:duration>00:07:40</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1BrUHByEs9.jpg"/>
+    </item>
+    <item>
+      <title>【人间失格】第一话：大庭叶藏</title>
+      <link>https://www.bilibili.com/video/BV17QycBCETT</link>
+      <guid isPermaLink="false">bili_47632997-BV17QycBCETT</guid>
+      <pubDate>Thu, 20 Nov 2025 11:45:29 +0000</pubDate>
+      <description>【人间失格】第一话：大庭叶藏</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV17QycBCETT.mp3" length="5656759" type="audio/mpeg"/>
+      <itunes:duration>00:11:47</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV17QycBCETT.jpg"/>
     </item>
   </channel>
 </rss>
