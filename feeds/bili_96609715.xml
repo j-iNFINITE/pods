@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 01:48:05 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 01:51:22 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2378,6 +2378,25 @@ BGM：0:22 山岡晃 - Promise(Reprise)
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1nS411w7Lz.mp3" length="10150455" type="audio/mpeg"/>
       <itunes:duration>00:21:09</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1nS411w7Lz.jpg"/>
+    </item>
+    <item>
+      <title>你好，玩钱仙吗？日本なつのさん系列灵异怪谈《狐狗狸大人》</title>
+      <link>https://www.bilibili.com/video/BV17w4m1Y71B</link>
+      <guid isPermaLink="false">bili_96609715-BV17w4m1Y71B</guid>
+      <pubDate>Sun, 14 Jul 2024 13:00:00 +0000</pubDate>
+      <description>原文：https://nazolog.com/blog-entry-5153.html
+BGM：0:06 蒼咲雫 - 蝉时雨
+2:40 高梨康治 - 悸 ~fuan~
+5:02 Charlie Clouser – Insane
+7:11 金俊成 - 무서운 개
+7:53 根岸貴幸 - 予兆
+8:57 末廣健一郎 - 学校の怪談
+10:36 増田俊郎 - 探索
+13:04 高梨康治 - 悪魔の子
+15:09 张卫帆 - False Reality</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV17w4m1Y71B.mp3" length="7801316" type="audio/mpeg"/>
+      <itunes:duration>00:16:15</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV17w4m1Y71B.jpg"/>
     </item>
   </channel>
 </rss>
