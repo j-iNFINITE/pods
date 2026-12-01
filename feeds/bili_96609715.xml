@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 06:39:49 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 06:43:14 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4284,6 +4284,19 @@ https://udosia.wordpress.com/
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1vz4y1t7Ru.mp3" length="4646142" type="audio/mpeg"/>
       <itunes:duration>00:09:41</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1vz4y1t7Ru.jpg"/>
+    </item>
+    <item>
+      <title>做好自己的事，运气什么的，神们自会想办法--日本奇幻微恐短篇集『夜行堂奇谭』--《尽力天命》</title>
+      <link>https://www.bilibili.com/video/BV1au411V7Bu</link>
+      <guid isPermaLink="false">bili_96609715-BV1au411V7Bu</guid>
+      <pubDate>Fri, 21 Jul 2023 13:00:00 +0000</pubDate>
+      <description>原文：https://kowabana.jp/stories/27853
+作者：嗣人
+翻译：revolute
+演播：小黑屋的貘</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1au411V7Bu.mp3" length="10457438" type="audio/mpeg"/>
+      <itunes:duration>00:21:47</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1au411V7Bu.jpg"/>
     </item>
   </channel>
 </rss>
