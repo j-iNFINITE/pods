@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 01:43:39 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 01:44:41 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2337,6 +2337,25 @@ BGM：0:56 梶浦由記 – ominous
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1qS421X7mo.mp3" length="9847435" type="audio/mpeg"/>
       <itunes:duration>00:20:31</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1qS421X7mo.jpg"/>
+    </item>
+    <item>
+      <title>日式聊斋的风味，但可怕-日本民间怪谈二则</title>
+      <link>https://www.bilibili.com/video/BV1P1421t7Jt</link>
+      <guid isPermaLink="false">bili_96609715-BV1P1421t7Jt</guid>
+      <pubDate>Sun, 21 Jul 2024 13:00:00 +0000</pubDate>
+      <description>原文：http://terakowasu.blog.fc2.com/blog-entry-660.html
+http://terakowasu.blog.fc2.com/blog-entry-127.html0:42 高梨康治 - モノノ怪：：オノノ怪~ononoki~
+BGM：4:17 増田俊郎 - 探索
+6:31 UNDEAD CORPORATION - 有や无や
+7:43 ABSOLUTE CASTAWAY - 指切呗
+12:08 川井憲次 - 永诀
+13:40 濱本麻央 - 恐るべき暗暗
+15:09 濱本麻央 - 絶望
+17:28 川井憲次 - 鬼ヶ渊
+20:27 川井憲次 - 疑惑</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1P1421t7Jt.mp3" length="10834028" type="audio/mpeg"/>
+      <itunes:duration>00:22:34</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1P1421t7Jt.jpg"/>
     </item>
   </channel>
 </rss>
