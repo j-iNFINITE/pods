@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 08:08:17 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 08:11:35 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4711,6 +4711,19 @@ pps：龙龙的结巴人设是因为我学不出那么多孩子的声音，给�
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1Fs4y167se.mp3" length="11738491" type="audio/mpeg"/>
       <itunes:duration>00:24:27</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1Fs4y167se.jpg"/>
+    </item>
+    <item>
+      <title>微风拂过的夏夜海港最适合夜钓啦！钓鱼佬们人呢？--日本奇幻微恐短篇集『夜行堂奇谭』--《这夜亡海》</title>
+      <link>https://www.bilibili.com/video/BV1Ea4y1F7ZP</link>
+      <guid isPermaLink="false">bili_96609715-BV1Ea4y1F7ZP</guid>
+      <pubDate>Wed, 05 Jul 2023 12:57:50 +0000</pubDate>
+      <description>原文：https://kowabana.jp/stories/19065
+作者：嗣人
+翻译：kaku310406
+播讲：小黑屋的貘</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1Ea4y1F7ZP.mp3" length="4977366" type="audio/mpeg"/>
+      <itunes:duration>00:10:22</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1Ea4y1F7ZP.jpg"/>
     </item>
   </channel>
 </rss>
