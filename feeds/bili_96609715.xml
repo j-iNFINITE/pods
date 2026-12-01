@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 01:14:39 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 01:17:37 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2010,6 +2010,25 @@ BGM：0:02 増田俊郎 - 「籠のなか」
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1tTyZY8EXg.mp3" length="5718199" type="audio/mpeg"/>
       <itunes:duration>00:11:55</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1tTyZY8EXg.jpg"/>
+    </item>
+    <item>
+      <title>本店夜间禁止开门，请遵守规定，祝客人平安--听众原创日式恐怖故事《开门》</title>
+      <link>https://www.bilibili.com/video/BV12cyhYUEgH</link>
+      <guid isPermaLink="false">bili_96609715-BV12cyhYUEgH</guid>
+      <pubDate>Sun, 20 Oct 2024 13:00:00 +0000</pubDate>
+      <description>本篇由@暴风雪旅人原创提供，感谢！
+BGM：1:57 増田俊郎 - 洞窟
+4:34 増田俊郎 - 密室
+6:51 増田俊郎 - 狂気
+10:47 李秉佑 - 혼돈(Chaos)
+11:57 大久保薫 - 波紋
+12:44 Danny Bensi,Saunder Jurriaans - A Visitor
+13:23 増田俊郎 - 物の怪衆の住処
+13:50 増田俊郎 - 怪谈话
+15:56 武満徹 - ウェッブ，コナーに会う</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV12cyhYUEgH.mp3" length="8039552" type="audio/mpeg"/>
+      <itunes:duration>00:16:45</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV12cyhYUEgH.jpg"/>
     </item>
   </channel>
 </rss>
