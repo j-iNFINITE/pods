@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 04:20:52 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 04:21:46 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -3530,6 +3530,27 @@ BGM：0:52 岩崎琢 - ショック～優しさ
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1Dz4y1A7MU.mp3" length="22482759" type="audio/mpeg"/>
       <itunes:duration>00:46:50</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1Dz4y1A7MU.jpg"/>
+    </item>
+    <item>
+      <title>更多更大的谜团一一浮现，我的立场是何时悄然改变的？Reddit悬疑科幻长篇《左右游戏》P4/10</title>
+      <link>https://www.bilibili.com/video/BV1tQ4y1H7P3</link>
+      <guid isPermaLink="false">bili_96609715-BV1tQ4y1H7P3</guid>
+      <pubDate>Wed, 01 Nov 2023 13:00:00 +0000</pubDate>
+      <description>原文：	https://www.reddit.com/r/nosleep/comments/7dmuvp/has_anyone_heard_of_the_leftright_game_part_4/
+作者：	u/NeonTempo
+翻译、播讲：小黑屋的貘
+BGM：3:48 Scythelence - Like Drenched Butterfly
+8:29 阿灰 - 神秘的邀约
+10:58 Marius Masalar - Plague Blossom
+11:43 V.A. - 멈춰진 시계
+14:19 Brand X Music - Extinction
+17:14 Proyecto Oniric - Fairies&amp;#39;s Storm
+23:25 Roque Baños - Entering the Story
+27:40 Proyecto Oniric - Sinuous Delirium
+30：29 Ryan Amon - Omen</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1tQ4y1H7P3.mp3" length="15586641" type="audio/mpeg"/>
+      <itunes:duration>00:32:28</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1tQ4y1H7P3.jpg"/>
     </item>
   </channel>
 </rss>
