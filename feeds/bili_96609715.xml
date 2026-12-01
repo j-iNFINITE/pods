@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 00:37:02 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:38:43 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1685,6 +1685,30 @@ BGM：0:11 Daniel Licht - The Truth
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1MRc9efEeH.mp3" length="8201093" type="audio/mpeg"/>
       <itunes:duration>00:17:05</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1MRc9efEeH.jpg"/>
+    </item>
+    <item>
+      <title>看着我睡觉的东西，从来都充满恶意--CreepyPasta高分恐怖故事《睡觉时间》P2</title>
+      <link>https://www.bilibili.com/video/BV1Toc9etEFi</link>
+      <guid isPermaLink="false">bili_96609715-BV1Toc9etEFi</guid>
+      <pubDate>Wed, 15 Jan 2025 13:00:00 +0000</pubDate>
+      <description>原文：https://www.creepypasta.com/bedtime/
+作者：Michael Whitehouse
+BGM：0:53 Daniel Licht - Welcome to Devil&amp;#39;s Pit
+5:33 山岡晃 - The Suicidal Clock Chime 
+5:33 Arkadiusz Reikowski - The Walls Are Changing
+8:30 Arkadiusz Reikowski - Something In The Dark
+10:38 Samuel Laflamme – Explosion
+11:15 Ben Salisbury; Suvi-Eeva Äikäs - Jo&amp;#39;s Theme
+13:47 橙光音乐 - 微笑诅咒 PART.1
+15:38 阿保剛 - FAIRY&amp;#39;S DANCE
+18:32 梁邦彦 - Death Waltz
+22:17 张卫帆 - Haunted by the Past
+24:02 Max Richter - Circles From The Rue Simon – Crubellier
+25:05 Samuel Laflamme - Female Ward
+26:28 山岡晃 - The Tainted Town</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1Toc9etEFi.mp3" length="13104172" type="audio/mpeg"/>
+      <itunes:duration>00:27:18</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1Toc9etEFi.jpg"/>
     </item>
   </channel>
 </rss>
