@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 04:22:17 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 04:22:47 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -3574,6 +3574,28 @@ BGM：1:28 川越好博 - SABBATH
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1op4y1N7j6.mp3" length="16914707" type="audio/mpeg"/>
       <itunes:duration>00:35:14</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1op4y1N7j6.jpg"/>
+    </item>
+    <item>
+      <title>神秘搭车人出现，规则是无视他。Reddit悬疑科幻长篇《左右游戏》P2/10</title>
+      <link>https://www.bilibili.com/video/BV1mp4y1T7mg</link>
+      <guid isPermaLink="false">bili_96609715-BV1mp4y1T7mg</guid>
+      <pubDate>Wed, 18 Oct 2023 13:00:00 +0000</pubDate>
+      <description>原文：	https://www.reddit.com/r/nosleep/comments/7bkk41/has_anyone_heard_of_the_leftright_game_part_2/
+作者：u/NeonTempo
+翻译、播讲：小黑屋的貘
+BGM：1:03 橙光音乐 - 禁锢
+2:55 大谷幸 - 鳴
+6:09 佐藤直紀 - 奇妙な事件
+8:24 张卫帆 - False Reality
+10:29 神前暁 - 恐怖のはじまり
+15:11 Proyecto Oniric - Crystal Dancer
+18:12 OVA - часа
+21:05 濱本麻央 - Solitude of frenzy
+23:28 Sting-Sister Moon
+27:35 Ennio Morricone - Icy Fusion Fizzles (alternate)</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1mp4y1T7mg.mp3" length="13914805" type="audio/mpeg"/>
+      <itunes:duration>00:28:59</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1mp4y1T7mg.jpg"/>
     </item>
   </channel>
 </rss>
