@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 00:13:41 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:16:43 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1508,6 +1508,26 @@ Marc Streitenfeld - Marcus Having Visions</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1FJoeY7EoJ.mp3" length="11919049" type="audio/mpeg"/>
       <itunes:duration>00:24:50</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1FJoeY7EoJ.jpg"/>
+    </item>
+    <item>
+      <title>CreepyPasta心理恐怖高分佳作--无止无休·直至死亡·无限循环【下集】（不算恐怖，较为压抑，请斟酌心理状态后收听）</title>
+      <link>https://www.bilibili.com/video/BV1i1QRYHENp</link>
+      <guid isPermaLink="false">bili_96609715-BV1i1QRYHENp</guid>
+      <pubDate>Wed, 19 Mar 2025 13:00:00 +0000</pubDate>
+      <description>原文：https://creepypasta.fandom.com/wiki/Ad_Nauseam,_Ad_Mortem,_Ad_Infinitum
+作者：EmpyrealInvective
+BGM：0:38 Eric Christian - Valse Sentimentale No. 2
+6:03 Jessica Curry – Mandus
+8:18 大谷幸 - 鳴
+10:49 濱本麻央 - Solitude of frenzy
+11:52 Ben Salisbury; Suvi-Eeva Äikäs - Jo&amp;#39;s Theme Reprise
+13:43 Colin Stetson – Dreaming
+16:36 Marc Streitenfeld – Snowfall
+19:17 Mark Korven - William&amp;#39;s Confession
+24:12 Gothic Storm,Christopher Haigh - Tears Of Oppression (Main)</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1i1QRYHENp.mp3" length="13274699" type="audio/mpeg"/>
+      <itunes:duration>00:27:39</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1i1QRYHENp.jpg"/>
     </item>
   </channel>
 </rss>
