@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/47632997?sort_field=pubtime&amp;oid=117681181169855&amp;bvid=BV1TpySz2EE1</link>
     <description>_方水_</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 21:22:46 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 21:26:00 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_47632997.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>_方水_</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1611,6 +1611,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1E94y127PN.mp3" length="2609210" type="audio/mpeg"/>
       <itunes:duration>00:05:26</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1E94y127PN.jpg"/>
+    </item>
+    <item>
+      <title>克苏鲁神话《印斯茅斯的阴霾》 最终章</title>
+      <link>https://www.bilibili.com/video/BV11t4y1p7Vw</link>
+      <guid isPermaLink="false">bili_47632997-BV11t4y1p7Vw</guid>
+      <pubDate>Tue, 31 May 2022 12:16:44 +0000</pubDate>
+      <description>克苏鲁神话《印斯茅斯的阴霾》 最终章</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV11t4y1p7Vw.mp3" length="4742264" type="audio/mpeg"/>
+      <itunes:duration>00:09:53</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV11t4y1p7Vw.jpg"/>
     </item>
   </channel>
 </rss>
