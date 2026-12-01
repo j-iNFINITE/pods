@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 06:03:13 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 06:06:52 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4096,6 +4096,19 @@ Peagull.com：https://www.reddit.com/r/Ruleshorror/comments/hpaw6r/peagullcom/
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1AP411x7Ha.mp3" length="18622697" type="audio/mpeg"/>
       <itunes:duration>00:38:48</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1AP411x7Ha.jpg"/>
+    </item>
+    <item>
+      <title>我在一家精神病康复中心工作，我们的记录中有一些令人不安的故事【Reddit都市传说】</title>
+      <link>https://www.bilibili.com/video/BV14F411o7mo</link>
+      <guid isPermaLink="false">bili_96609715-BV14F411o7mo</guid>
+      <pubDate>Sun, 06 Aug 2023 12:50:00 +0000</pubDate>
+      <description>原文：https://www.reddit.com/r/nosleep/comments/4lt8te/i_work_at_a_mental_health_hospital_and_our/
+https://udosia.wordpress.com/
+作者：u/Clavvy
+翻译、播讲：小黑屋的貘</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV14F411o7mo.mp3" length="19425597" type="audio/mpeg"/>
+      <itunes:duration>00:40:28</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV14F411o7mo.jpg"/>
     </item>
   </channel>
 </rss>
