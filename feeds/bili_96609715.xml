@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 00:38:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:42:10 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1709,6 +1709,27 @@ BGM：0:53 Daniel Licht - Welcome to Devil&amp;#39;s Pit
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1Toc9etEFi.mp3" length="13104172" type="audio/mpeg"/>
       <itunes:duration>00:27:18</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1Toc9etEFi.jpg"/>
+    </item>
+    <item>
+      <title>这次不助眠了……CreepyPasta恐怖故事《睡觉时间》P1</title>
+      <link>https://www.bilibili.com/video/BV1QNrXYyEQj</link>
+      <guid isPermaLink="false">bili_96609715-BV1QNrXYyEQj</guid>
+      <pubDate>Wed, 08 Jan 2025 13:00:00 +0000</pubDate>
+      <description>原文：https://www.creepypasta.com/bedtime/
+作者：Michael Whitehouse
+BGM：0:40 Georges Delerue - Chopin Prelude in E minor op 28 no.4
+3:48 佐藤史朗 - The Wriggling Sign 蠢く気配
+5:00 Samuel Laflamme - Hide You in Ezekiel’s Blood
+7:30 Brian Reitzell - And the Woman Clothed with the Sun… Pt
+10:29 Ben Salisbury; Suvi-Eeva Äikäs - The Wounded Angel
+13:40 Samuel Laflamme - I Thought We Were All Dead
+18:44 川井憲次 - 水底の呻吟
+21:09 阿保剛 - THE AIR OF TERROR -another-
+24:17 Roque Baños - Back to Sheldom
+26:35 Ben Frost - Family</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1QNrXYyEQj.mp3" length="13542820" type="audio/mpeg"/>
+      <itunes:duration>00:28:13</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1QNrXYyEQj.jpg"/>
     </item>
   </channel>
 </rss>
