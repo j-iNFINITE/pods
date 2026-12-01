@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 00:06:07 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:09:35 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1440,6 +1440,30 @@ BGM：0:10 ゴンチチ – Kuna
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1iQLbzNEXY.mp3" length="22014645" type="audio/mpeg"/>
       <itunes:duration>00:45:52</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1iQLbzNEXY.jpg"/>
+    </item>
+    <item>
+      <title>Reddit恐怖故事——全球屏幕上出现同一条讯息：藏起来</title>
+      <link>https://www.bilibili.com/video/BV1XidtY7EsZ</link>
+      <guid isPermaLink="false">bili_96609715-BV1XidtY7EsZ</guid>
+      <pubDate>Wed, 09 Apr 2025 13:00:00 +0000</pubDate>
+      <description>原文：https://www.reddit.com/r/nosleep/comments/1i2sie0/a_message_appeared_on_every_screen_in_the_world/
+作者：WorldAwayTweedy
+BGM：0:14 曾志豪 - 美好时光
+2:40 森水垚 - 扭曲的梦境
+4:47 阿灰 - 诡异
+7:08 Thom Yorke - The Room of Compartments
+8:55 Goblin - Opening to the Sighs (Originale)
+9:30 Bobby Krlic - Hårga, Collapsing
+12:51 张英奎 - Silence III
+14:51 Joshua Kaplan – Initiation
+15:35 Andrew Buresh – Evasion
+17:20 Colin Stetson - Get Out
+18:52 Jóhann Jóhannsson - The Flat
+21:48 JD Mayer – Answers
+22:53 Disasterpeace - Detroit</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1XidtY7EsZ.mp3" length="11830434" type="audio/mpeg"/>
+      <itunes:duration>00:24:39</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1XidtY7EsZ.jpg"/>
     </item>
   </channel>
 </rss>
