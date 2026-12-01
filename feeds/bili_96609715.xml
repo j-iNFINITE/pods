@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 00:17:45 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:18:38 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1554,6 +1554,29 @@ BGM：0:28 Gustavo Santaolalla - Left Behind (Together)
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1tcQHYVEsS.mp3" length="15215911" type="audio/mpeg"/>
       <itunes:duration>00:31:42</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1tcQHYVEsS.jpg"/>
+    </item>
+    <item>
+      <title>日本短篇恐怖故事四则</title>
+      <link>https://www.bilibili.com/video/BV1tU94YYEPJ</link>
+      <guid isPermaLink="false">bili_96609715-BV1tU94YYEPJ</guid>
+      <pubDate>Wed, 05 Mar 2025 13:00:00 +0000</pubDate>
+      <description>原文：https://fumibako.com/kowai/story/1/9.html
+https://fumibako.com/kowai/story/1/342.html
+https://fumibako.com/kowai/story/1/148.html
+https://fumibako.com/kowai/story/1/372.html
+BGM：1:55 蒼咲雫 - 蝉时雨
+3:57 増田俊郎 - 物の怪衆の住処
+6:08 増田俊郎 - 輪廻
+7:39 増田俊郎 - 怪谈话
+9:47 和田薫 - 死魂
+11:17 増田俊郎 - 鬼婆
+12:45 阿保剛 - FAIRY&amp;#39;S DANCE
+15:47 鳴瀬シュウヘイ - 恐怖の足音
+16:56 神前暁 - 怪谈の恐怖
+18:04 梶浦由記 - 空の境界 Vol.7 殺人考察(後) - M12</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1tU94YYEPJ.mp3" length="9499894" type="audio/mpeg"/>
+      <itunes:duration>00:19:47</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1tU94YYEPJ.jpg"/>
     </item>
   </channel>
 </rss>
