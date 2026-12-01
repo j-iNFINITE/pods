@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/3546849432570793?sort_field=pubtime&amp;oid=117591557281284&amp;bvid=BV15eWu65EvJ</link>
     <description>机器商店的员工</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 13:14:06 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 13:17:44 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_3546849432570793.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>机器商店的员工</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -68,6 +68,23 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_3546849432570793/BV1Gxnz6JE1Y.mp3" length="16712197" type="audio/mpeg"/>
       <itunes:duration>00:34:49</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_3546849432570793/BV1Gxnz6JE1Y.jpg"/>
+    </item>
+    <item>
+      <title>余光里看不清的东西？火车末尾有节完全漆黑的车厢！|  怪谈三则</title>
+      <link>https://www.bilibili.com/video/BV1dPHq6DEYK</link>
+      <guid isPermaLink="false">bili_3546849432570793-BV1dPHq6DEYK</guid>
+      <pubDate>Sat, 03 Oct 2026 13:43:37 +0000</pubDate>
+      <description>国庆节快乐！
+原贴地址：
+故事一（较大程度改编）：www.reddit.com/r/nosleep/comments/1wqooge/i_was_the_only_survivor_of_a_train_crash_the/
+故事二：www.reddit.com/r/nosleep/comments/1wfirsh/my_apartments_maintenance_app_keeps_reporting/
+故事三（小程度改编）：www.reddit.com/r/nosleep/comments/1wgc1eo/my_wife_is_obsessed_with_sealing_all_the_gaps_in/
+部分bgm来自：Artlist.io
+
+部分素材图片来自：Pexels.com</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_3546849432570793/BV1dPHq6DEYK.mp3" length="19837696" type="audio/mpeg"/>
+      <itunes:duration>00:41:20</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_3546849432570793/BV1dPHq6DEYK.jpg"/>
     </item>
   </channel>
 </rss>
