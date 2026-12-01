@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 05:09:22 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 05:12:48 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -3813,6 +3813,17 @@ BGM：1:08 Javier Navarrete - Fiamma&amp;#39;s Theme
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1Dr4y1X7eA.mp3" length="8650400" type="audio/mpeg"/>
       <itunes:duration>00:18:01</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1Dr4y1X7eA.jpg"/>
+    </item>
+    <item>
+      <title>那段时期开始前，爸爸将自己关在了地堡里【Reddit都市传说】</title>
+      <link>https://www.bilibili.com/video/BV1t14y1C7hh</link>
+      <guid isPermaLink="false">bili_96609715-BV1t14y1C7hh</guid>
+      <pubDate>Mon, 28 Aug 2023 12:30:00 +0000</pubDate>
+      <description>原文：https://www.reddit.com/r/nosleep/comments/ohf4uk/dad_shut_himself_inside_his_bunker_at_the_start/
+作者：Tobias Malm</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1t14y1C7hh.mp3" length="9793301" type="audio/mpeg"/>
+      <itunes:duration>00:20:24</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1t14y1C7hh.jpg"/>
     </item>
   </channel>
 </rss>
