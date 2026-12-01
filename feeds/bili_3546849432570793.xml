@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/3546849432570793?sort_field=pubtime&amp;oid=117591557281284&amp;bvid=BV15eWu65EvJ</link>
     <description>机器商店的员工</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 13:17:44 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 13:21:19 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_3546849432570793.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>机器商店的员工</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -85,6 +85,22 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_3546849432570793/BV1dPHq6DEYK.mp3" length="19837696" type="audio/mpeg"/>
       <itunes:duration>00:41:20</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_3546849432570793/BV1dPHq6DEYK.jpg"/>
+    </item>
+    <item>
+      <title>被“显化”出来的人，真的还是他们本人吗？</title>
+      <link>https://www.bilibili.com/video/BV1N7Yx6YEvf</link>
+      <guid isPermaLink="false">bili_3546849432570793-BV1N7Yx6YEvf</guid>
+      <pubDate>Wed, 09 Sep 2026 11:20:29 +0000</pubDate>
+      <description>原贴地址（较大程度改编）：www.reddit.com/r/nosleep/comments/1vz81dk/ive_got_two_daughters_my_wife_is_trying_to/
+部分bgm来自：Artlist.io
+
+部分素材图片来自：Pexels.com
+
+执念真的可以引来某种存在吗？
+有些情节和之前的故事有奇妙联系，你发现了吗？</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_3546849432570793/BV1N7Yx6YEvf.mp3" length="16596841" type="audio/mpeg"/>
+      <itunes:duration>00:34:35</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_3546849432570793/BV1N7Yx6YEvf.jpg"/>
     </item>
   </channel>
 </rss>
