@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/47632997?sort_field=pubtime&amp;oid=117681181169855&amp;bvid=BV1TpySz2EE1</link>
     <description>_方水_</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 14:31:56 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 14:53:09 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_47632997.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>_方水_</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -124,6 +124,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1BvVS6zEqY.mp3" length="3495701" type="audio/mpeg"/>
       <itunes:duration>00:07:17</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1BvVS6zEqY.jpg"/>
+    </item>
+    <item>
+      <title>【伊藤润二长篇系列—人间失格】第二十三话：喜剧</title>
+      <link>https://www.bilibili.com/video/BV1yiR9BfEHk</link>
+      <guid isPermaLink="false">bili_47632997-BV1yiR9BfEHk</guid>
+      <pubDate>Sat, 09 May 2026 11:34:09 +0000</pubDate>
+      <description>【伊藤润二长篇系列—人间失格】第二十三话：喜剧</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1yiR9BfEHk.mp3" length="3688380" type="audio/mpeg"/>
+      <itunes:duration>00:07:41</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1yiR9BfEHk.jpg"/>
     </item>
   </channel>
 </rss>
