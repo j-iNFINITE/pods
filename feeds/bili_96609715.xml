@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 11:27:49 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 11:28:43 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -5529,6 +5529,18 @@ P.S.因为我不懂日语，翻译有出入请见谅。最大的bug为，制作�
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1HD4y1j7B9.mp3" length="17250537" type="audio/mpeg"/>
       <itunes:duration>00:35:56</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1HD4y1j7B9.jpg"/>
+    </item>
+    <item>
+      <title>Reddit恐怖故事《向我射击》</title>
+      <link>https://www.bilibili.com/video/BV1344y1Z7Kk</link>
+      <guid isPermaLink="false">bili_96609715-BV1344y1Z7Kk</guid>
+      <pubDate>Fri, 16 Dec 2022 08:13:13 +0000</pubDate>
+      <description>翻译、录音、制作——小黑屋的貘
+原文地址：https://www.reddit.com/r/nosleep/comments/cokl1l/if_youre_armed_and_at_the_glenmont_metro_please/
+作者：u/sarcasonomicon</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1344y1Z7Kk.mp3" length="11649257" type="audio/mpeg"/>
+      <itunes:duration>00:24:16</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1344y1Z7Kk.jpg"/>
     </item>
   </channel>
 </rss>
