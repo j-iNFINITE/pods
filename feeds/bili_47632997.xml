@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/47632997?sort_field=pubtime&amp;oid=117681181169855&amp;bvid=BV1TpySz2EE1</link>
     <description>_方水_</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 19:52:32 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 19:55:47 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_47632997.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>_方水_</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1353,6 +1353,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1vd4y1574J.mp3" length="3361327" type="audio/mpeg"/>
       <itunes:duration>00:07:00</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1vd4y1574J.jpg"/>
+    </item>
+    <item>
+      <title>【伊藤润二】富江·接吻（5/20）</title>
+      <link>https://www.bilibili.com/video/BV1ZY4y1Z7sJ</link>
+      <guid isPermaLink="false">bili_47632997-BV1ZY4y1Z7sJ</guid>
+      <pubDate>Wed, 18 Jan 2023 12:47:57 +0000</pubDate>
+      <description>富江系列第5篇【共20篇】</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1ZY4y1Z7sJ.mp3" length="4967761" type="audio/mpeg"/>
+      <itunes:duration>00:10:21</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1ZY4y1Z7sJ.jpg"/>
     </item>
   </channel>
 </rss>
