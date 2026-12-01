@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/47632997?sort_field=pubtime&amp;oid=117681181169855&amp;bvid=BV1TpySz2EE1</link>
     <description>_方水_</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 15:58:36 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 16:01:53 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_47632997.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>_方水_</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -395,6 +395,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1Zrebz2E5f.mp3" length="5833765" type="audio/mpeg"/>
       <itunes:duration>00:12:09</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1Zrebz2E5f.jpg"/>
+    </item>
+    <item>
+      <title>【伊藤润二系列】漂流物</title>
+      <link>https://www.bilibili.com/video/BV1L2gWziEaz</link>
+      <guid isPermaLink="false">bili_47632997-BV1L2gWziEaz</guid>
+      <pubDate>Tue, 22 Jul 2025 13:19:43 +0000</pubDate>
+      <description>【伊藤润二系列】漂流物</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1L2gWziEaz.mp3" length="2979522" type="audio/mpeg"/>
+      <itunes:duration>00:06:12</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1L2gWziEaz.jpg"/>
     </item>
   </channel>
 </rss>
