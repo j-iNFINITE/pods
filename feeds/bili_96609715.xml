@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 01:19:14 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 01:19:46 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2081,6 +2081,31 @@ BGM：0:30 Jóhann Jóhannsson – Escape
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1i52zYfET3.mp3" length="21886122" type="audio/mpeg"/>
       <itunes:duration>00:45:36</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1i52zYfET3.jpg"/>
+    </item>
+    <item>
+      <title>不按我的要求改变天气的话，砍断你的头和脚哦--日本なつのさん系列灵异怪谈《千体坊主》</title>
+      <link>https://www.bilibili.com/video/BV1Ckxre1EYs</link>
+      <guid isPermaLink="false">bili_96609715-BV1Ckxre1EYs</guid>
+      <pubDate>Sun, 29 Sep 2024 13:00:00 +0000</pubDate>
+      <description>感谢听友@阿甜 提供翻译。
+原文：雨：https://nazolog.com/blog-entry-5162.html
+晴：https://nazolog.com/blog-entry-5163.html
+BGM：0:14 増田俊郎 - 「籠のなか」
+2:43 みかん箱,Foxtail-Grass Studio - 昼下がりの憂鬱
+6:30 蒼咲雫 - 蝉时雨
+9:27 増田俊郎 - 洞窟
+12:15 梶浦由記 – despair
+14:28 佐藤直紀 - 奇妙な事件
+16:22 高梨康治 - 奇 ~fushigi~
+19:25 高梨康治 - モノノ怪：：オソロシ怪~osoroshige~
+21:14 杉並児童合唱団 - てるてるぼうず (Cover) 
+23:16 阿保剛 - SUMO SEAL
+26:23 増田俊郎 - 蟲
+28:02 高梨康治 - 悪魔の子
+29:49 川井憲次 - 騎士王の誇り</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1Ckxre1EYs.mp3" length="15469195" type="audio/mpeg"/>
+      <itunes:duration>00:32:14</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1Ckxre1EYs.jpg"/>
     </item>
   </channel>
 </rss>
