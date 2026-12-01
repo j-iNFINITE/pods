@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/47632997?sort_field=pubtime&amp;oid=117681181169855&amp;bvid=BV1TpySz2EE1</link>
     <description>_方水_</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 16:53:15 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 16:54:54 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_47632997.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>_方水_</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -606,6 +606,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1NUDmYVEFD.mp3" length="12033144" type="audio/mpeg"/>
       <itunes:duration>00:25:04</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1NUDmYVEFD.jpg"/>
+    </item>
+    <item>
+      <title>【阿加莎系列】斯泰尔斯庄园奇案  13000字讲解阿加莎出道之作</title>
+      <link>https://www.bilibili.com/video/BV1SxSyYqEg5</link>
+      <guid isPermaLink="false">bili_47632997-BV1SxSyYqEg5</guid>
+      <pubDate>Sun, 03 Nov 2024 10:30:00 +0000</pubDate>
+      <description>【阿加莎系列】斯泰尔斯庄园奇案  13000字讲解阿加莎出道之作</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1SxSyYqEg5.mp3" length="22396868" type="audio/mpeg"/>
+      <itunes:duration>00:46:40</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1SxSyYqEg5.jpg"/>
     </item>
   </channel>
 </rss>
