@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 00:54:16 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:57:51 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1865,6 +1865,28 @@ BGM：0:42 増田俊郎 - 壷天の星
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV14jzQYhEmG.mp3" length="13566644" type="audio/mpeg"/>
       <itunes:duration>00:28:16</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV14jzQYhEmG.jpg"/>
+    </item>
+    <item>
+      <title>远离陆地的蛮荒海洋中，一切不过是神秘可怖之物掌心的虫豸微尘。经典有限空间恐怖小说《大洋钟声》</title>
+      <link>https://www.bilibili.com/video/BV1wcB9Y4EhP</link>
+      <guid isPermaLink="false">bili_96609715-BV1wcB9Y4EhP</guid>
+      <pubDate>Wed, 27 Nov 2024 13:00:00 +0000</pubDate>
+      <description>BGM：0:08 Guy Lombardo and His Royal Canadians - Medley No.2 (Berlin) Easter Parade Nobody Knows (And Nobody Seems To Care) The Girl That I Marry I Love A Piano When I Lost You
+5:05 Ben Frost - Super Dark Times
+8:42 Ben Salisbury; Suvi-Eeva Äikäs - A Trail Of Beads
+10:58 Marc Streitenfeld - A Punisher
+16:20 Ben Salisbury; Suvi-Eeva Äikäs - The Madness
+22:40 Jóhann Jóhannsson - Dying City
+27:16 Marc Streitenfeld - Lucius Revenge
+31:54 张卫帆 – Downward
+36:02 阿保剛 - THE AIR OF TERROR -another-
+38:42 Daniel Licht - In The Ravine
+41:42 Samuel Laflamme - That Lake Is Wrong
+43:56 Marc Streitenfeld – Grandmother
+45:38 Marc Streitenfeld - King of This World</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1wcB9Y4EhP.mp3" length="22839069" type="audio/mpeg"/>
+      <itunes:duration>00:47:35</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1wcB9Y4EhP.jpg"/>
     </item>
   </channel>
 </rss>
