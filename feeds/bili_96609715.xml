@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 09:34:42 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 09:38:32 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -5049,6 +5049,18 @@ pps：龙龙的结巴人设是因为我学不出那么多孩子的声音，给�
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1Dh411N7Pe.mp3" length="13514810" type="audio/mpeg"/>
       <itunes:duration>00:28:09</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1Dh411N7Pe.jpg"/>
+    </item>
+    <item>
+      <title>妻子身上发生了一些非常奇怪的事——Reddit恐怖故事《妻子的眼睛》（过度汉化版）</title>
+      <link>https://www.bilibili.com/video/BV1Uo4y1N7BH</link>
+      <guid isPermaLink="false">bili_96609715-BV1Uo4y1N7BH</guid>
+      <pubDate>Fri, 16 Jun 2023 13:18:46 +0000</pubDate>
+      <description>原文：https://www.reddit.com/r/nosleep/comments/337lqx/there_is_something_very_strange_going_on_with_my/
+作者：Darkhawkz
+翻译、播讲、制作：小黑屋的貘</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1Uo4y1N7BH.mp3" length="32921290" type="audio/mpeg"/>
+      <itunes:duration>01:08:35</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1Uo4y1N7BH.jpg"/>
     </item>
   </channel>
 </rss>
