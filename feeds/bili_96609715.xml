@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 00:36:19 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:37:02 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1666,6 +1666,25 @@ BGM：0:32 増田俊郎 - 深淵
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1bTwWeVEJK.mp3" length="81679754" type="audio/mpeg"/>
       <itunes:duration>03:46:53</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1bTwWeVEJK.jpg"/>
+    </item>
+    <item>
+      <title>它再也不能在我睡觉时折磨我了，大概吧--CreepyPasta恐怖故事《睡觉时间》P3（完结）</title>
+      <link>https://www.bilibili.com/video/BV1MRc9efEeH</link>
+      <guid isPermaLink="false">bili_96609715-BV1MRc9efEeH</guid>
+      <pubDate>Wed, 22 Jan 2025 13:00:00 +0000</pubDate>
+      <description>原文：https://www.creepypasta.com/bedtime/
+作者：Michael Whitehouse
+BGM：0:11 Daniel Licht - The Truth
+6:41 Nox Arcana - Sentinels of Stone – Original
+8:28 内山修作,千本木操 - A Strange Pasture
+10:25 Two Steps From Hell – Crawlspace
+11:34 Ninja Tracks – Iodine
+10:48 Danny Bensi,Saunder Jurriaans - A Visitor
+13:17 amuel Laflamme - The Origins of Murder Victim Jane Doe
+15:11 OVA - часа</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1MRc9efEeH.mp3" length="8201093" type="audio/mpeg"/>
+      <itunes:duration>00:17:05</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1MRc9efEeH.jpg"/>
     </item>
   </channel>
 </rss>
