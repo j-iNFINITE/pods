@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/47632997?sort_field=pubtime&amp;oid=117681181169855&amp;bvid=BV1TpySz2EE1</link>
     <description>_方水_</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 18:19:52 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 18:23:12 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_47632997.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>_方水_</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -971,6 +971,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1dC411t7md.mp3" length="12033569" type="audio/mpeg"/>
       <itunes:duration>00:25:04</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1dC411t7md.jpg"/>
+    </item>
+    <item>
+      <title>【伊藤润二系列】傀儡家族</title>
+      <link>https://www.bilibili.com/video/BV1jD42177iq</link>
+      <guid isPermaLink="false">bili_47632997-BV1jD42177iq</guid>
+      <pubDate>Tue, 19 Mar 2024 14:12:15 +0000</pubDate>
+      <description>【伊藤润二系列】傀儡家族</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1jD42177iq.mp3" length="6196560" type="audio/mpeg"/>
+      <itunes:duration>00:12:55</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1jD42177iq.jpg"/>
     </item>
   </channel>
 </rss>
