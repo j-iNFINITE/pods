@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 01:20:57 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 01:23:42 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2141,6 +2141,30 @@ BGM：0:07 10Ri - 做个好梦。
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1CDtUe3ESs.mp3" length="27940261" type="audio/mpeg"/>
       <itunes:duration>00:58:12</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1CDtUe3ESs.jpg"/>
+    </item>
+    <item>
+      <title>那些你无法随时观测的房间角落，都是它的栖身之所--CreepyPasta高分恐怖都市传说《睡魔》</title>
+      <link>https://www.bilibili.com/video/BV1atH8eQEov</link>
+      <guid isPermaLink="false">bili_96609715-BV1atH8eQEov</guid>
+      <pubDate>Wed, 04 Sep 2024 13:00:00 +0000</pubDate>
+      <description>原文：https://creepypasta.fandom.com/wiki/The_Sandman
+作者：Tam Lin
+BGM：1:01 Six&amp;#39;s Theme, Pt. I-Tobias Lilja
+2:36 大谷幸 - 不安
+7:29 神前暁 - 数千回以上の思考
+9:10 ANANT-GARDE EYES – siren
+10:49 Doll Opening-Joseph Bishara
+12:01 Gothic Storm - Sleeping Devil
+15:26 Rockid Lee - 上吊
+18:08 Samuel Laflamme - The Origins of Murder Victim Jane Doe
+19:47 Danny Bensi,Saunder Jurriaans - Face Cloth
+21:15 梶浦由記 - going against your mind
+23:12 Nox Arcana - Veil of Darkness – Original
+25:28 Daniel Licht - The Truth
+27:50 川井憲次 - 怪谈のおしまい</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1atH8eQEov.mp3" length="14057747" type="audio/mpeg"/>
+      <itunes:duration>00:29:17</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1atH8eQEov.jpg"/>
     </item>
   </channel>
 </rss>
