@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/3546849432570793?sort_field=pubtime&amp;oid=117591557281284&amp;bvid=BV15eWu65EvJ</link>
     <description>机器商店的员工</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 13:35:44 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 13:38:45 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_3546849432570793.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>机器商店的员工</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -248,6 +248,20 @@ www.reddit.com/r/nosleep/comments/1jud6nt/i_grew_up_on_an_island_with_one_rule_n
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_3546849432570793/BV1K8jJ6GE11.mp3" length="15145895" type="audio/mpeg"/>
       <itunes:duration>00:31:33</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_3546849432570793/BV1K8jJ6GE11.jpg"/>
+    </item>
+    <item>
+      <title>【日式怪谈三则】朋友总听到门外有脚步声，我试图查明真相......</title>
+      <link>https://www.bilibili.com/video/BV1ZcJV6mEwF</link>
+      <guid isPermaLink="false">bili_3546849432570793-BV1ZcJV6mEwF</guid>
+      <pubDate>Mon, 15 Jun 2026 10:00:00 +0000</pubDate>
+      <description>故事来源：
+《楼层八》（有部分改编）：kikikaikai.kusuguru.co.jp/36203/4
+《储物间中》（有部分改编）：kikikaikai.kusuguru.co.jp/37203/4
+《校歌齐唱》（有部分改编）：kikikaikai.kusuguru.co.jp/34740/3
+音频素材部分来自：Artlist.io</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_3546849432570793/BV1ZcJV6mEwF.mp3" length="17496707" type="audio/mpeg"/>
+      <itunes:duration>00:36:27</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_3546849432570793/BV1ZcJV6mEwF.jpg"/>
     </item>
   </channel>
 </rss>
