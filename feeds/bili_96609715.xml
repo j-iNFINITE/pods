@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 05:16:51 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 05:18:15 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -3834,6 +3834,16 @@ BGM：1:08 Javier Navarrete - Fiamma&amp;#39;s Theme
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1Qu4y1e7SU.mp3" length="50528447" type="audio/mpeg"/>
       <itunes:duration>01:45:16</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1Qu4y1e7SU.jpg"/>
+    </item>
+    <item>
+      <title>一口气听完Reddit都市传说11则</title>
+      <link>https://www.bilibili.com/video/BV1Qj411q7Hn</link>
+      <guid isPermaLink="false">bili_96609715-BV1Qj411q7Hn</guid>
+      <pubDate>Sat, 26 Aug 2023 13:00:00 +0000</pubDate>
+      <description>一口气听完Reddit都市传说11则</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1Qj411q7Hn.mp3" length="57672623" type="audio/mpeg"/>
+      <itunes:duration>02:00:09</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1Qj411q7Hn.jpg"/>
     </item>
   </channel>
 </rss>
