@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/47632997?sort_field=pubtime&amp;oid=117681181169855&amp;bvid=BV1TpySz2EE1</link>
     <description>_方水_</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 21:26:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 21:29:16 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_47632997.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>_方水_</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1621,6 +1621,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV11t4y1p7Vw.mp3" length="4742264" type="audio/mpeg"/>
       <itunes:duration>00:09:53</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV11t4y1p7Vw.jpg"/>
+    </item>
+    <item>
+      <title>克苏鲁神话｜《印斯茅斯的阴霾》 第五章</title>
+      <link>https://www.bilibili.com/video/BV1Xv4y1c7zi</link>
+      <guid isPermaLink="false">bili_47632997-BV1Xv4y1c7zi</guid>
+      <pubDate>Thu, 26 May 2022 12:24:02 +0000</pubDate>
+      <description>长了口疮，口水音实在是控制不住，影响听感了，先说句抱歉！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1Xv4y1c7zi.mp3" length="5374846" type="audio/mpeg"/>
+      <itunes:duration>00:11:12</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1Xv4y1c7zi.jpg"/>
     </item>
   </channel>
 </rss>
