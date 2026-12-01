@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/47632997?sort_field=pubtime&amp;oid=117681181169855&amp;bvid=BV1TpySz2EE1</link>
     <description>_方水_</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 16:34:38 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 16:35:37 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_47632997.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>_方水_</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -525,6 +525,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1MBrHYQEyz.mp3" length="4307796" type="audio/mpeg"/>
       <itunes:duration>00:08:58</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1MBrHYQEyz.jpg"/>
+    </item>
+    <item>
+      <title>【克苏鲁神话】神殿</title>
+      <link>https://www.bilibili.com/video/BV1786JYxENr</link>
+      <guid isPermaLink="false">bili_47632997-BV1786JYxENr</guid>
+      <pubDate>Tue, 31 Dec 2024 12:00:00 +0000</pubDate>
+      <description>【克苏鲁神话】神殿</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1786JYxENr.mp3" length="8052717" type="audio/mpeg"/>
+      <itunes:duration>00:16:47</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1786JYxENr.jpg"/>
     </item>
   </channel>
 </rss>
