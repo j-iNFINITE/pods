@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 03:36:46 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 03:40:08 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -3285,6 +3285,21 @@ BGM：0:28 大谷幸 - 不安
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1He411q7kn.mp3" length="8591460" type="audio/mpeg"/>
       <itunes:duration>00:17:54</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1He411q7kn.jpg"/>
+    </item>
+    <item>
+      <title>土楼里的老人均声称自己生养了数十个孩子，我怎么没见过呢？听众投稿《蛾子》</title>
+      <link>https://www.bilibili.com/video/BV12e411z73M</link>
+      <guid isPermaLink="false">bili_96609715-BV12e411z73M</guid>
+      <pubDate>Wed, 27 Dec 2023 13:00:00 +0000</pubDate>
+      <description>本篇由@不明眼 原创提供，感谢！
+BGM：0:43 何宇轩 - Lost in Inspiration
+7:24 Samuel Laflamme - Momentous Times Are Upon Us
+10:41 Rockid Lee - 上吊
+14:28 Nate Connelly – Neighbours
+18:07 Rockid Lee - 妈妈的祝福</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV12e411z73M.mp3" length="9936243" type="audio/mpeg"/>
+      <itunes:duration>00:20:42</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV12e411z73M.jpg"/>
     </item>
   </channel>
 </rss>
