@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 06:39:26 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 06:39:49 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4274,6 +4274,16 @@ https://udosia.wordpress.com/
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1Fp4y157ev.mp3" length="19665505" type="audio/mpeg"/>
       <itunes:duration>00:40:58</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1Fp4y157ev.jpg"/>
+    </item>
+    <item>
+      <title>送外卖要查清地址哦~日本怪谈《外送奇遇》</title>
+      <link>https://www.bilibili.com/video/BV1vz4y1t7Ru</link>
+      <guid isPermaLink="false">bili_96609715-BV1vz4y1t7Ru</guid>
+      <pubDate>Sat, 22 Jul 2023 11:18:25 +0000</pubDate>
+      <description>原文来自2ch，链接已失效</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1vz4y1t7Ru.mp3" length="4646142" type="audio/mpeg"/>
+      <itunes:duration>00:09:41</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1vz4y1t7Ru.jpg"/>
     </item>
   </channel>
 </rss>
