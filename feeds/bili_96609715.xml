@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 06:23:37 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 06:24:16 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4177,6 +4177,17 @@ https://udosia.wordpress.com/
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1Jk4y137KE.mp3" length="58540934" type="audio/mpeg"/>
       <itunes:duration>02:01:58</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1Jk4y137KE.jpg"/>
+    </item>
+    <item>
+      <title>其实撞上鬼也没什么吧，来学学反套路。日本恐怖怪谈《闹鬼的地下室》</title>
+      <link>https://www.bilibili.com/video/BV1mh4y1k7Yd</link>
+      <guid isPermaLink="false">bili_96609715-BV1mh4y1k7Yd</guid>
+      <pubDate>Fri, 28 Jul 2023 12:20:00 +0000</pubDate>
+      <description>原文：https://nazolog.com/blog-entry-3358.html
+翻译、播讲：小黑屋的貘</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1mh4y1k7Yd.mp3" length="10208761" type="audio/mpeg"/>
+      <itunes:duration>00:21:16</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1mh4y1k7Yd.jpg"/>
     </item>
   </channel>
 </rss>
