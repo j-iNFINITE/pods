@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 03:40:08 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 03:41:41 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -3300,6 +3300,26 @@ BGM：0:43 何宇轩 - Lost in Inspiration
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV12e411z73M.mp3" length="9936243" type="audio/mpeg"/>
       <itunes:duration>00:20:42</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV12e411z73M.jpg"/>
+    </item>
+    <item>
+      <title>|日本恐怖故事|家人们好奇怪啊家人们...哦对了，晚上要锁好门窗哦</title>
+      <link>https://www.bilibili.com/video/BV1Nu4y1T7ou</link>
+      <guid isPermaLink="false">bili_96609715-BV1Nu4y1T7ou</guid>
+      <pubDate>Sun, 24 Dec 2023 13:00:00 +0000</pubDate>
+      <description>原文：《家人怪异行为的真相》https://kowabana.jp/stories/2585  《请锁好门窗》https://kowabana.jp/stories/11649
+翻译、播讲：小黑屋的貘
+0:47 佐藤史朗 - The Curse of The Black Hair 黒髪にまとわりつく呪い
+5:58 Rockid Lee - 妈妈的祝福
+8:25 神前暁 - 怪谈の恐怖
+10:11 根岸貴幸 - 予兆
+11:24 鳴瀬シュウヘイ - 恐怖の足音
+12:27 瀬川英史 - 恐怖
+12:50 Samuel Laflamme - Surgeon Attack
+14:43 佐藤史朗 - Ju-On Theme 呪怨テーマ
+15:39 Danny Bensi,Saunder Jurriaans - A Visitor</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1Nu4y1T7ou.mp3" length="8257309" type="audio/mpeg"/>
+      <itunes:duration>00:17:12</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1Nu4y1T7ou.jpg"/>
     </item>
   </channel>
 </rss>
