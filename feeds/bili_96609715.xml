@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 03:28:42 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 03:32:10 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -3213,6 +3213,22 @@ BGM：0:29 Nate Connelly - Don&amp;#39;t Leave Me Alone
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1CK4y1z7eR.mp3" length="14311238" type="audio/mpeg"/>
       <itunes:duration>00:29:49</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1CK4y1z7eR.jpg"/>
+    </item>
+    <item>
+      <title>最《走近科学》的一集。？？日本恐怖怪谈--轻生的原因</title>
+      <link>https://www.bilibili.com/video/BV1B94y1u7wM</link>
+      <guid isPermaLink="false">bili_96609715-BV1B94y1u7wM</guid>
+      <pubDate>Wed, 10 Jan 2024 13:00:00 +0000</pubDate>
+      <description>原文：https://www.ptt.cc/bbs/marvel/M.1703354160.A.6F3.html
+作者：star227 直樹殿
+BGM：1:06 七瀬光 - 残焔
+4:49 川井憲次 - 祟り
+7:44 佐藤史朗 - Meditation／Revelation 圭介の見たもの
+9:52 佐藤史朗 - Diaries 日記～伽椰子テーマ
+12:28 大谷幸 - 不安</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1B94y1u7wM.mp3" length="7968282" type="audio/mpeg"/>
+      <itunes:duration>00:16:36</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1B94y1u7wM.jpg"/>
     </item>
   </channel>
 </rss>
