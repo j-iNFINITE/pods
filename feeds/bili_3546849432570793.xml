@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/3546849432570793?sort_field=pubtime&amp;oid=117591557281284&amp;bvid=BV15eWu65EvJ</link>
     <description>机器商店的员工</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 13:30:03 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 13:30:45 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_3546849432570793.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>机器商店的员工</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -162,6 +162,23 @@ www.reddit.com/r/nosleep/comments/1vem6ft/i_dont_know_my_roommate
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_3546849432570793/BV1fVb16AENB.mp3" length="21042673" type="audio/mpeg"/>
       <itunes:duration>00:43:50</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_3546849432570793/BV1fVb16AENB.jpg"/>
+    </item>
+    <item>
+      <title>午夜时分上完厕所，卧室门大开，妻子在床下叫我。</title>
+      <link>https://www.bilibili.com/video/BV1wY3E6XEkR</link>
+      <guid isPermaLink="false">bili_3546849432570793-BV1wY3E6XEkR</guid>
+      <pubDate>Sun, 26 Jul 2026 10:00:00 +0000</pubDate>
+      <description>有较大部分改编。
+
+原贴地址：
+www.reddit.com/r/nosleep/comments/1ua9cap/i_heard_my_wife_calling_me_from_under_our_bed/
+
+部分bgm来自：Artlist.io
+
+部分素材图片来自：Pexels.com</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_3546849432570793/BV1wY3E6XEkR.mp3" length="16435300" type="audio/mpeg"/>
+      <itunes:duration>00:34:14</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_3546849432570793/BV1wY3E6XEkR.jpg"/>
     </item>
   </channel>
 </rss>
