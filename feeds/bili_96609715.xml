@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 23:59:06 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:02:31 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1395,6 +1395,28 @@ BGM：0:15 Disasterpeace - Detroit
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1gWVtzmE4j.mp3" length="11832323" type="audio/mpeg"/>
       <itunes:duration>00:24:39</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1gWVtzmE4j.jpg"/>
+    </item>
+    <item>
+      <title>别了，永驻欢愉的乐土！来吧，恐怖，来吧！CreepyPasta高分恐怖故事-她猩红的右手</title>
+      <link>https://www.bilibili.com/video/BV1uxG9zEEvC</link>
+      <guid isPermaLink="false">bili_96609715-BV1uxG9zEEvC</guid>
+      <pubDate>Wed, 30 Apr 2025 13:00:00 +0000</pubDate>
+      <description>原文：https://creepypasta.fandom.com/wiki/Her_Red_Right_Hand
+作者：Shadowswimmer77
+BGM：0:10 ゴンチチ – Kuna
+2:06 Johnny Jewel - The Hacker
+3:02 Marc Streitenfeld - Trust Cylinder
+6:22 World&amp;#39;s End Girlfriend - 风と共に目覚め
+7:04 Marc Streitenfeld - What Happened to Sue
+10:03 Thom Yorke - The Balance of Things
+11:52 Gustavo Santaolalla - Vanishing Grace
+14:19 Colin Stetson – Charlie
+20:58 Bobby Krlic - Hårga, Collapsing &amp;amp; Mark Korven - Caleb&amp;#39;s Seduction
+23:56 Ben Salisbury; Suvi-Eeva Äikäs - My Eyes Are Always On You
+26:50 Danny Bensi,Saunder Jurriaans - Back to Jane &amp;amp; 羽毛田丈史 - そして回路は</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1uxG9zEEvC.mp3" length="13684091" type="audio/mpeg"/>
+      <itunes:duration>00:28:30</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1uxG9zEEvC.jpg"/>
     </item>
   </channel>
 </rss>
