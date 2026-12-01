@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 09:59:48 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 10:03:46 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -5165,6 +5165,18 @@ pps：龙龙的结巴人设是因为我学不出那么多孩子的声音，给�
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1J8411Z7as.mp3" length="31320506" type="audio/mpeg"/>
       <itunes:duration>01:05:15</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1J8411Z7as.jpg"/>
+    </item>
+    <item>
+      <title>人迹罕至的内布拉斯加地下，埋藏着鲜为人知的……Reddit都市传说《淋浴》</title>
+      <link>https://www.bilibili.com/video/BV11W4y1X7hW</link>
+      <guid isPermaLink="false">bili_96609715-BV11W4y1X7hW</guid>
+      <pubDate>Wed, 07 Jun 2023 11:49:39 +0000</pubDate>
+      <description>原文：https://www.reddit.com/r/nosleep/comments/10hpmi/the_showers/
+作者：clover10176
+翻译、播讲、制作：小黑屋的貘</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV11W4y1X7hW.mp3" length="33733384" type="audio/mpeg"/>
+      <itunes:duration>01:10:17</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV11W4y1X7hW.jpg"/>
     </item>
   </channel>
 </rss>
