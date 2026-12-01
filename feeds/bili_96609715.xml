@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 05:18:15 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 05:18:57 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -3844,6 +3844,16 @@ BGM：1:08 Javier Navarrete - Fiamma&amp;#39;s Theme
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1Qj411q7Hn.mp3" length="57672623" type="audio/mpeg"/>
       <itunes:duration>02:00:09</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1Qj411q7Hn.jpg"/>
+    </item>
+    <item>
+      <title>宿舍熄灯后，窗外射进的灯光本应为我带来光明与安全感，但......【听众经历】</title>
+      <link>https://www.bilibili.com/video/BV1Eu4y1e7FZ</link>
+      <guid isPermaLink="false">bili_96609715-BV1Eu4y1e7FZ</guid>
+      <pubDate>Fri, 25 Aug 2023 12:30:00 +0000</pubDate>
+      <description>本故事由听友@勤奋的果果小妖 根据自身经历改编投稿，感谢！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1Eu4y1e7FZ.mp3" length="12254462" type="audio/mpeg"/>
+      <itunes:duration>00:25:32</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1Eu4y1e7FZ.jpg"/>
     </item>
   </channel>
 </rss>
