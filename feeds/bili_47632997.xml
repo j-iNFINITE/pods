@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/47632997?sort_field=pubtime&amp;oid=117681181169855&amp;bvid=BV1TpySz2EE1</link>
     <description>_方水_</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 15:44:36 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 15:47:50 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_47632997.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>_方水_</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -325,6 +325,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1rB2eB7ED1.mp3" length="4434855" type="audio/mpeg"/>
       <itunes:duration>00:09:14</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1rB2eB7ED1.jpg"/>
+    </item>
+    <item>
+      <title>【人间失格】第四话：不务正业者</title>
+      <link>https://www.bilibili.com/video/BV1a6SgBzEtZ</link>
+      <guid isPermaLink="false">bili_47632997-BV1a6SgBzEtZ</guid>
+      <pubDate>Fri, 28 Nov 2025 12:00:00 +0000</pubDate>
+      <description>【人间失格】第四话：不务正业者</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1a6SgBzEtZ.mp3" length="2761974" type="audio/mpeg"/>
+      <itunes:duration>00:05:45</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1a6SgBzEtZ.jpg"/>
     </item>
   </channel>
 </rss>
