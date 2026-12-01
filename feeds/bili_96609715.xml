@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 09:09:42 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 09:13:30 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4902,6 +4902,17 @@ pps：龙龙的结巴人设是因为我学不出那么多孩子的声音，给�
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1ws4y1k7EC.mp3" length="8139646" type="audio/mpeg"/>
       <itunes:duration>00:16:57</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1ws4y1k7EC.jpg"/>
+    </item>
+    <item>
+      <title>霸凌啊？咔哒一下就行了——日本都市传说《咔哒咔哒》</title>
+      <link>https://www.bilibili.com/video/BV1Ek4y1T7Kf</link>
+      <guid isPermaLink="false">bili_96609715-BV1Ek4y1T7Kf</guid>
+      <pubDate>Mon, 26 Jun 2023 10:00:00 +0000</pubDate>
+      <description>原文：https://kowabana.jp/stories/32492
+翻译、播讲：小黑屋的貘</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1Ek4y1T7Kf.mp3" length="25624767" type="audio/mpeg"/>
+      <itunes:duration>00:53:23</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1Ek4y1T7Kf.jpg"/>
     </item>
     <item>
       <title>再恐怖一点！再恐怖一点！！Reddit恐怖故事《三口气，吹灭蜡烛》</title>
