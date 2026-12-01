@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/47632997?sort_field=pubtime&amp;oid=117681181169855&amp;bvid=BV1TpySz2EE1</link>
     <description>_方水_</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 16:29:35 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 16:32:35 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_47632997.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>_方水_</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -495,6 +495,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1m6XAYoEFF.mp3" length="6759760" type="audio/mpeg"/>
       <itunes:duration>00:14:05</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1m6XAYoEFF.jpg"/>
+    </item>
+    <item>
+      <title>【克苏鲁神话】异乡人</title>
+      <link>https://www.bilibili.com/video/BV1TfPKeaEYD</link>
+      <guid isPermaLink="false">bili_47632997-BV1TfPKeaEYD</guid>
+      <pubDate>Sat, 22 Feb 2025 11:50:17 +0000</pubDate>
+      <description>【克苏鲁神话】异乡人</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1TfPKeaEYD.mp3" length="6759969" type="audio/mpeg"/>
+      <itunes:duration>00:14:05</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1TfPKeaEYD.jpg"/>
     </item>
   </channel>
 </rss>
