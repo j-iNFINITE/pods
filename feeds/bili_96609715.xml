@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 10:28:46 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 10:29:48 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -5287,6 +5287,19 @@ pps：龙龙的结巴人设是因为我学不出那么多孩子的声音，给�
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1SX4y1h75F.mp3" length="15842641" type="audio/mpeg"/>
       <itunes:duration>00:33:00</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1SX4y1h75F.jpg"/>
+    </item>
+    <item>
+      <title>你管这叫精神病？Reddit恐怖故事《眼中的头发》</title>
+      <link>https://www.bilibili.com/video/BV15u411s7YJ</link>
+      <guid isPermaLink="false">bili_96609715-BV15u411s7YJ</guid>
+      <pubDate>Fri, 26 May 2023 14:06:42 +0000</pubDate>
+      <description>原文：https://www.reddit.com/r/nosleep/comments/bhx4vs/my_patient_has_been_feeling_invisible_hairs/
+作者：poloniumpoisoning
+翻译、播讲、制作：小黑屋的貘
+早期作品“汉化”有些过度，违和感走开！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV15u411s7YJ.mp3" length="17714681" type="audio/mpeg"/>
+      <itunes:duration>00:36:54</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV15u411s7YJ.jpg"/>
     </item>
   </channel>
 </rss>
