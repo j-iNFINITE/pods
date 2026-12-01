@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 10:39:48 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 10:43:20 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -5336,6 +5336,19 @@ pps：龙龙的结巴人设是因为我学不出那么多孩子的声音，给�
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV18T411t7fB.mp3" length="19010981" type="audio/mpeg"/>
       <itunes:duration>00:39:36</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV18T411t7fB.jpg"/>
+    </item>
+    <item>
+      <title>连红毛猩猩都会对笼子里的变化产生怀疑，你呢？Reddit恐怖故事《红毛猩猩的怀疑》</title>
+      <link>https://www.bilibili.com/video/BV1bT411h7KS</link>
+      <guid isPermaLink="false">bili_96609715-BV1bT411h7KS</guid>
+      <pubDate>Tue, 02 May 2023 11:53:44 +0000</pubDate>
+      <description>原文：https://www.reddit.com/r/nosleep/comments/6r5vb2/the_orangutans_are_skeptical_of_changes_in_their/
+The Orangutans Are Skeptical of Changes in Their Cages
+作者：ZacharyAdams
+翻译、播讲、制作：小黑屋的貘</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1bT411h7KS.mp3" length="15562400" type="audio/mpeg"/>
+      <itunes:duration>00:32:25</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1bT411h7KS.jpg"/>
     </item>
   </channel>
 </rss>
