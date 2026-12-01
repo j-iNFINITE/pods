@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 05:59:41 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 06:03:13 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4084,6 +4084,18 @@ Peagull.com：https://www.reddit.com/r/Ruleshorror/comments/hpaw6r/peagullcom/
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1vj411z785.mp3" length="8655833" type="audio/mpeg"/>
       <itunes:duration>00:18:02</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1vj411z785.jpg"/>
+    </item>
+    <item>
+      <title>叔叔去世后给我留下了一套房产，我在这发现了很多不对劲的地方【Reddit恐怖故事】</title>
+      <link>https://www.bilibili.com/video/BV1AP411x7Ha</link>
+      <guid isPermaLink="false">bili_96609715-BV1AP411x7Ha</guid>
+      <pubDate>Mon, 07 Aug 2023 12:45:00 +0000</pubDate>
+      <description>原文：https://www.reddit.com/r/nosleep/comments/dcwmzt/this_is_not_a_suicide_note/
+作者：u/joshuaandrew1985
+翻译、播讲：小黑屋的貘</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1AP411x7Ha.mp3" length="18622697" type="audio/mpeg"/>
+      <itunes:duration>00:38:48</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1AP411x7Ha.jpg"/>
     </item>
   </channel>
 </rss>
