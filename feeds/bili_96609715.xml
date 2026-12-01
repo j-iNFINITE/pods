@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 00:02:31 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:06:07 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1417,6 +1417,29 @@ BGM：0:10 ゴンチチ – Kuna
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1uxG9zEEvC.mp3" length="13684091" type="audio/mpeg"/>
       <itunes:duration>00:28:30</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1uxG9zEEvC.jpg"/>
+    </item>
+    <item>
+      <title>与邪神双向奔赴了，“污染者”伊戈罗纳克的登场——当代经典克苏鲁小说《冷印》</title>
+      <link>https://www.bilibili.com/video/BV1iQLbzNEXY</link>
+      <guid isPermaLink="false">bili_96609715-BV1iQLbzNEXY</guid>
+      <pubDate>Wed, 23 Apr 2025 13:35:02 +0000</pubDate>
+      <description>BGM:0:28 Disasterpeace – Title
+2:55 Bill Justis - Summer Holiday
+5:17 Bing Crosby - White Christmas
+10:09 Various Artists - Colonel Bogey March
+13:05 Brian Reitzell - And the Woman Clothed in Sun Pt 3
+16:59 Roberto Cacciapaglia - 1st Movement
+21:37 Disasterpeace – Detritus
+24:36 徐郝 - 克苏鲁的呼唤
+27:55 张卫帆 - Nai He Bridge
+32:05 Jóhann Jóhannsson - Dying City
+35:28 羽毛田丈史 - 霊魂の交わり Arkadiusz Reikowski - The Walls Are Changing
+36:36 Daniel Licht - Welcome to Devil&amp;#39;s Pit
+38:56 Disasterpeace – Doppel
+43:29 Marc Streitenfeld - King of This World</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1iQLbzNEXY.mp3" length="22014645" type="audio/mpeg"/>
+      <itunes:duration>00:45:52</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1iQLbzNEXY.jpg"/>
     </item>
   </channel>
 </rss>
