@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 01:42:53 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 01:43:39 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2315,6 +2315,28 @@ BGM：0:22 Brand X Music – Epiphany
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1Z4421U7rj.mp3" length="8109352" type="audio/mpeg"/>
       <itunes:duration>00:16:54</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1Z4421U7rj.jpg"/>
+    </item>
+    <item>
+      <title>日本|恐怖故事|都市传说|细思恐极|超短篇鬼故事|6则</title>
+      <link>https://www.bilibili.com/video/BV1qS421X7mo</link>
+      <guid isPermaLink="false">bili_96609715-BV1qS421X7mo</guid>
+      <pubDate>Wed, 24 Jul 2024 13:00:00 +0000</pubDate>
+      <description>原文：http://terakowasu.blog.fc2.com/blog-entry-872.html
+http://scoby.blog.fc2.com/blog-entry-237.html
+https://kowabana.jp/stories/721
+http://terakowasu.blog.fc2.com/blog-entry-287.html
+http://terakowasu.blog.fc2.com/blog-entry-1220.html
+http://terakowasu.blog.fc2.com/blog-entry-990.html
+BGM：0:56 梶浦由記 – ominous
+4:07 高梨康治 - 沙子“a long story”
+6:44 MOSAIC.WAV - 記憶の中の間違った景色
+9:39 高梨康治 - 残像
+13:25 末廣健一郎 - 学校の怪談
+15:02 ANANT-GARDE EYES - alter ego
+17:14 Daniel Licht - Clowning Around With Monsters</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1qS421X7mo.mp3" length="9847435" type="audio/mpeg"/>
+      <itunes:duration>00:20:31</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1qS421X7mo.jpg"/>
     </item>
   </channel>
 </rss>
