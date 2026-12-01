@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 04:10:09 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 04:13:46 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -3424,6 +3424,30 @@ BGM：1:08 小林武史 - Letter from mother
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1xu4y1V7pr.mp3" length="25576284" type="audio/mpeg"/>
       <itunes:duration>00:53:17</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1xu4y1V7pr.jpg"/>
+    </item>
+    <item>
+      <title>伤痕累累，孤立无援，是什么带我们走到了今天这一步？Reddit悬疑科幻长篇《左右游戏》P8/10</title>
+      <link>https://www.bilibili.com/video/BV15Q4y1t72M</link>
+      <guid isPermaLink="false">bili_96609715-BV15Q4y1t72M</guid>
+      <pubDate>Wed, 29 Nov 2023 13:00:00 +0000</pubDate>
+      <description>原文：https://www.reddit.com/r/nosleep/comments/7loh1l/has_anyone_heard_of_the_leftright_game_part_8/
+作者：u/NeonTempo
+翻译、播讲：小黑屋的貘
+BGM：1:09 Dan Gibson - Nighttime
+2:28 七瀬光 - 壊劫
+6:09 Mary Elizabeth McGlynn - Love Psalm
+10:45 澤野弘之 - tragedy
+18:40 川井憲次 - 危境
+21:30 Winter Depression - Autumn Tears (instrumental)
+24:39 Max Richter - Circles From The Rue Simon - Crubellier
+27:21 Two Steps From Hell - Crawlspace
+28:55 Ninja Tracks - Aperture
+32:25 Jóhann Jóhannsson - City Building
+35:18 Sascha Dikiciyan - A Dream of Armageddon
+39:36 川井憲次 - 怪物</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV15Q4y1t72M.mp3" length="21433263" type="audio/mpeg"/>
+      <itunes:duration>00:44:39</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV15Q4y1t72M.jpg"/>
     </item>
   </channel>
 </rss>
