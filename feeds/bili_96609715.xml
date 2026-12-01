@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 09:29:03 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 09:31:50 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -5026,6 +5026,18 @@ pps：龙龙的结巴人设是因为我学不出那么多孩子的声音，给�
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1GP411q7je.mp3" length="33949260" type="audio/mpeg"/>
       <itunes:duration>01:10:44</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1GP411q7je.jpg"/>
+    </item>
+    <item>
+      <title>奇怪的女人为何频频造访我们建在玉米地中的机场，Reddit都市传说《塔台管制员的秘密》</title>
+      <link>https://www.bilibili.com/video/BV1qc411M7Xe</link>
+      <guid isPermaLink="false">bili_96609715-BV1qc411M7Xe</guid>
+      <pubDate>Sun, 18 Jun 2023 12:47:27 +0000</pubDate>
+      <description>原文：https://www.reddit.com/r/nosleep/comments/2unmhs/i_was_an_air_traffic_controller_at_atlantic/
+作者：inaaace
+翻译、播讲：小黑屋的貘</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1qc411M7Xe.mp3" length="21480284" type="audio/mpeg"/>
+      <itunes:duration>00:44:45</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1qc411M7Xe.jpg"/>
     </item>
   </channel>
 </rss>
