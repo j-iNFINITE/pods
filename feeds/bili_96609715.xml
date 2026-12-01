@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 07:03:42 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 07:07:06 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4368,6 +4368,18 @@ https://udosia.wordpress.com/
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1qM4y1x7DG.mp3" length="21127735" type="audio/mpeg"/>
       <itunes:duration>00:44:01</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1qM4y1x7DG.jpg"/>
+    </item>
+    <item>
+      <title>【Reddit-nosleep】给孩子讲了一个关于网络安全的故事，我感觉效果很不错</title>
+      <link>https://www.bilibili.com/video/BV1y8411D78Q</link>
+      <guid isPermaLink="false">bili_96609715-BV1y8411D78Q</guid>
+      <pubDate>Sun, 16 Jul 2023 12:00:00 +0000</pubDate>
+      <description>原文：https://www.reddit.com/r/nosleep/comments/2igaa9/a_story_to_scare_my_son/
+作者：OvenFriend
+翻译、播讲：小黑屋的貘</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1y8411D78Q.mp3" length="4272060" type="audio/mpeg"/>
+      <itunes:duration>00:08:54</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1y8411D78Q.jpg"/>
     </item>
     <item>
       <title>大Boss的初亮相~店主大人太酷啦！！--日本奇幻微恐短篇集『夜行堂奇谭』--《无为骤雨》</title>
