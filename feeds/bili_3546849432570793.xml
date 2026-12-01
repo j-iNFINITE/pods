@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/3546849432570793?sort_field=pubtime&amp;oid=117591557281284&amp;bvid=BV15eWu65EvJ</link>
     <description>机器商店的员工</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 13:03:04 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 13:06:49 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_3546849432570793.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>机器商店的员工</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -27,6 +27,20 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_3546849432570793/BV15eWu65EvJ.mp3" length="22983884" type="audio/mpeg"/>
       <itunes:duration>00:47:53</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_3546849432570793/BV15eWu65EvJ.jpg"/>
+    </item>
+    <item>
+      <title>你走过越下越黑的楼梯吗？别回应卖场里的招呼声！ | 日式怪谈三则</title>
+      <link>https://www.bilibili.com/video/BV1dCxz6iETt</link>
+      <guid isPermaLink="false">bili_3546849432570793-BV1dCxz6iETt</guid>
+      <pubDate>Sat, 31 Oct 2026 10:00:00 +0000</pubDate>
+      <description>故事来源：
+《渐渐漆黑的楼梯》（高度改编）：kikikaikai.kusuguru.co.jp/40190/4
+《快递已签收》（有部分改编）：kikikaikai.kusuguru.co.jp/40123/8
+《待在仓库，别出来！》（中度改编）：kikikaikai.kusuguru.co.jp/40413/15
+音频素材部分来自：Artlist.io</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_3546849432570793/BV1dCxz6iETt.mp3" length="26660880" type="audio/mpeg"/>
+      <itunes:duration>00:55:33</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_3546849432570793/BV1dCxz6iETt.jpg"/>
     </item>
   </channel>
 </rss>
