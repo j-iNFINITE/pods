@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/47632997?sort_field=pubtime&amp;oid=117681181169855&amp;bvid=BV1TpySz2EE1</link>
     <description>_方水_</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 14:56:25 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 14:56:42 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_47632997.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>_方水_</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -144,6 +144,17 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1sh9eBBENR.mp3" length="2758839" type="audio/mpeg"/>
       <itunes:duration>00:05:45</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1sh9eBBENR.jpg"/>
+    </item>
+    <item>
+      <title>《北行札记·文泽见闻》#1 阿普顿大火</title>
+      <link>https://www.bilibili.com/video/BV1QSZFBwEf9</link>
+      <guid isPermaLink="false">bili_47632997-BV1QSZFBwEf9</guid>
+      <pubDate>Sun, 26 Apr 2026 11:00:00 +0000</pubDate>
+      <description>本故事为克苏鲁叙事解密游戏《异世笔录》同系列小说。
+对游戏有兴趣的朋友，可关注@EEGAMES 或进群交流：480370914</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1QSZFBwEf9.mp3" length="3961099" type="audio/mpeg"/>
+      <itunes:duration>00:08:15</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1QSZFBwEf9.jpg"/>
     </item>
   </channel>
 </rss>
