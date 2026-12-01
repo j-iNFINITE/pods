@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 00:57:51 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 01:01:27 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1887,6 +1887,29 @@ BGM：0:42 増田俊郎 - 壷天の星
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1wcB9Y4EhP.mp3" length="22839069" type="audio/mpeg"/>
       <itunes:duration>00:47:35</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1wcB9Y4EhP.jpg"/>
+    </item>
+    <item>
+      <title>我在地铁上发现了一个对周围一切毫无反应的人，噩梦开始了--CreepyPasta都市传说《局外人》</title>
+      <link>https://www.bilibili.com/video/BV1SXSKYvE9p</link>
+      <guid isPermaLink="false">bili_96609715-BV1SXSKYvE9p</guid>
+      <pubDate>Wed, 20 Nov 2024 13:00:00 +0000</pubDate>
+      <description>原文：https://creepypasta.fandom.com/wiki/The_Strangers
+BGM：0:28 Flint Glass - R&amp;#39;lyeh la morte
+6:00 Marc Streitenfeld - Lucius Revenge
+9:24 Tunguska Electronic Music Society - Empiric – Mist
+15:07 Marc Streitenfeld - Number Seven
+17:06 Marc Streitenfeld - I Will Kill It
+19:03 Max Richter – Afterimage
+21:18 Marc Streitenfeld – Tempest
+24:43 Immediate Music - Into the Light
+25:33 Marc Streitenfeld - End of the Tunnel
+26:55 Marc Streitenfeld - Stealing the Punisher Helmet
+29:25 森水垚 - 密室里的脚步声
+32:44 Christopher Young - In Darkness
+35:15 Edo Notarloberti - Mon Reve le 31 Mars</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1SXSKYvE9p.mp3" length="18661984" type="audio/mpeg"/>
+      <itunes:duration>00:38:53</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1SXSKYvE9p.jpg"/>
     </item>
   </channel>
 </rss>
