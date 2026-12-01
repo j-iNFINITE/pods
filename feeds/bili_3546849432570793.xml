@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/3546849432570793?sort_field=pubtime&amp;oid=117591557281284&amp;bvid=BV15eWu65EvJ</link>
     <description>机器商店的员工</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 13:38:45 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 13:42:25 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_3546849432570793.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>机器商店的员工</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -262,6 +262,20 @@ www.reddit.com/r/nosleep/comments/1jud6nt/i_grew_up_on_an_island_with_one_rule_n
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_3546849432570793/BV1ZcJV6mEwF.mp3" length="17496707" type="audio/mpeg"/>
       <itunes:duration>00:36:27</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_3546849432570793/BV1ZcJV6mEwF.jpg"/>
+    </item>
+    <item>
+      <title>【怪谈合集】奇怪委托 | 家里的陌生人 | 怪异的古董箱</title>
+      <link>https://www.bilibili.com/video/BV1jBEA6SEVu</link>
+      <guid isPermaLink="false">bili_3546849432570793-BV1jBEA6SEVu</guid>
+      <pubDate>Fri, 05 Jun 2026 10:00:00 +0000</pubDate>
+      <description>故事来源：
+《奇怪委托》（有微小改编）：www.reddit.com/r/nosleep/comments/1so62bx/i_responded_to_an_ad_called_sitter_wanted_they/
+《家里的陌生人》：www.reddit.com/r/nosleep/comments/1lv2ygw/i_woke_up_to_a_stranger_in_my_apartment_he_says/
+《怪异的古董箱》（有部分改编）：www.reddit.com/r/nosleep/comments/1tmrifx/every_night_i_sleepwalk_and_try_to_open_a_sealed/
+音频素材部分来自：Artlist.io</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_3546849432570793/BV1jBEA6SEVu.mp3" length="23395992" type="audio/mpeg"/>
+      <itunes:duration>00:48:44</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_3546849432570793/BV1jBEA6SEVu.jpg"/>
     </item>
   </channel>
 </rss>
