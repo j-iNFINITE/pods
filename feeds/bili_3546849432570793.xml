@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/3546849432570793?sort_field=pubtime&amp;oid=117591557281284&amp;bvid=BV15eWu65EvJ</link>
     <description>机器商店的员工</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 13:26:57 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 13:30:03 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_3546849432570793.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>机器商店的员工</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -144,6 +144,24 @@ www.reddit.com/r/nosleep/comments/1v60tmk/my_house_is_on_the_wrong_side_of_the_s
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_3546849432570793/BV1nshw6XEQE.mp3" length="23956266" type="audio/mpeg"/>
       <itunes:duration>00:49:54</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_3546849432570793/BV1nshw6XEQE.jpg"/>
+    </item>
+    <item>
+      <title>那天海钓到底是什么东西上了钩？一觉醒来凭空出现个舍友！——怪谈两则</title>
+      <link>https://www.bilibili.com/video/BV1fVb16AENB</link>
+      <guid isPermaLink="false">bili_3546849432570793-BV1fVb16AENB</guid>
+      <pubDate>Sat, 15 Aug 2026 12:03:31 +0000</pubDate>
+      <description>原贴地址：
+故事一（有较小程度改编）：www.reddit.com/r/nosleep/comments/12d402d/the_scariest_thing_anyone_ever_caught_deep_sea/
+故事二（有较小程度改编）：
+www.reddit.com/r/nosleep/comments/1vem6ft/i_dont_know_my_roommate
+部分bgm来自：Artlist.io
+
+部分素材图片来自：Pexels.com
+
+下一期的故事和饥饿马镇有些关联！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_3546849432570793/BV1fVb16AENB.mp3" length="21042673" type="audio/mpeg"/>
+      <itunes:duration>00:43:50</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_3546849432570793/BV1fVb16AENB.jpg"/>
     </item>
   </channel>
 </rss>
