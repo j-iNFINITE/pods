@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/47632997?sort_field=pubtime&amp;oid=117681181169855&amp;bvid=BV1TpySz2EE1</link>
     <description>_方水_</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 21:02:51 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 21:10:01 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_47632997.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>_方水_</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1569,6 +1569,18 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1ce4y1Y73S.mp3" length="21779535" type="audio/mpeg"/>
       <itunes:duration>00:45:22</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1ce4y1Y73S.jpg"/>
+    </item>
+    <item>
+      <title>克苏鲁系列 | 那一抹来自宇宙中的诡异色彩《来自群星的色彩》</title>
+      <link>https://www.bilibili.com/video/BV1fg411C7SG</link>
+      <guid isPermaLink="false">bili_47632997-BV1fg411C7SG</guid>
+      <pubDate>Thu, 04 Aug 2022 13:00:00 +0000</pubDate>
+      <description>原著：The Color Out of Space
+作者：H. P. Lovecraft
+漫画：田边刚</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1fg411C7SG.mp3" length="16146699" type="audio/mpeg"/>
+      <itunes:duration>00:33:38</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1fg411C7SG.jpg"/>
     </item>
   </channel>
 </rss>
