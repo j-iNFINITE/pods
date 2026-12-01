@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/3546849432570793?sort_field=pubtime&amp;oid=117591557281284&amp;bvid=BV15eWu65EvJ</link>
     <description>机器商店的员工</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 13:24:38 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 13:26:57 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_3546849432570793.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>机器商店的员工</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -118,6 +118,32 @@ www.reddit.com/r/nosleep/comments/1r2gybn/our_town_has_an_old_phone_booth_that_l
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_3546849432570793/BV1EVtT6REvs.mp3" length="10705706" type="audio/mpeg"/>
       <itunes:duration>00:22:18</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_3546849432570793/BV1EVtT6REvs.jpg"/>
+    </item>
+    <item>
+      <title>遛狗回来时，房子不经意间自己动了.....</title>
+      <link>https://www.bilibili.com/video/BV1nshw6XEQE</link>
+      <guid isPermaLink="false">bili_3546849432570793-BV1nshw6XEQE</guid>
+      <pubDate>Thu, 27 Aug 2026 10:00:00 +0000</pubDate>
+      <description>原贴地址：
+故事一（较大程度改编）：www.reddit.com/r/nosleep/comments/1vd28zb/my_entire_town_just_broke_character/
+故事二（较大程度改编）：
+www.reddit.com/r/nosleep/comments/1v60tmk/my_house_is_on_the_wrong_side_of_the_street/
+部分bgm来自：Artlist.io
+
+部分素材图片来自：Pexels.com
+
+在四层大楼变为烂尾楼之前.....
+在马镇初具雏形之后...
+窥伺者究竟诞生于什么目的？
+
+本期故事关于马镇的支线较为隐晦，如有对系列故事熟悉且感兴趣的观众，欢迎思考以下问题！
+拉里姐姐为什么不把真相告诉拉里？她口中的“保密协议”是指什么？
+玫瑰花组织将窥伺者改造为马镇的初衷是什么？
+四层大楼曾诞生过哨音喇叭，它和窥伺者是否有关系？
+马镇的实际根源位于哪里？</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_3546849432570793/BV1nshw6XEQE.mp3" length="23956266" type="audio/mpeg"/>
+      <itunes:duration>00:49:54</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_3546849432570793/BV1nshw6XEQE.jpg"/>
     </item>
   </channel>
 </rss>
