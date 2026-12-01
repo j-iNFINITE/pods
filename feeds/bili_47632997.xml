@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/47632997?sort_field=pubtime&amp;oid=117681181169855&amp;bvid=BV1TpySz2EE1</link>
     <description>_方水_</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 18:16:28 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 18:19:52 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_47632997.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>_方水_</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -961,6 +961,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1mE421L7Y4.mp3" length="4015433" type="audio/mpeg"/>
       <itunes:duration>00:08:22</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1mE421L7Y4.jpg"/>
+    </item>
+    <item>
+      <title>【克苏鲁神话】墙中之鼠</title>
+      <link>https://www.bilibili.com/video/BV1dC411t7md</link>
+      <guid isPermaLink="false">bili_47632997-BV1dC411t7md</guid>
+      <pubDate>Fri, 29 Mar 2024 12:00:00 +0000</pubDate>
+      <description>【克苏鲁神话】墙中之鼠</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1dC411t7md.mp3" length="12033569" type="audio/mpeg"/>
+      <itunes:duration>00:25:04</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1dC411t7md.jpg"/>
     </item>
   </channel>
 </rss>
