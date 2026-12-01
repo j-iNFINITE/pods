@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 07:57:46 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 08:01:14 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4674,6 +4674,19 @@ pps：龙龙的结巴人设是因为我学不出那么多孩子的声音，给�
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1HF411X7YB.mp3" length="11658452" type="audio/mpeg"/>
       <itunes:duration>00:24:17</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1HF411X7YB.jpg"/>
+    </item>
+    <item>
+      <title>动物就是吃与被吃，千万别对猿猴开枪--日本奇幻微恐短篇集『夜行堂奇谭』--《祸患之猿》</title>
+      <link>https://www.bilibili.com/video/BV13m4y1n7zr</link>
+      <guid isPermaLink="false">bili_96609715-BV13m4y1n7zr</guid>
+      <pubDate>Fri, 07 Jul 2023 11:07:17 +0000</pubDate>
+      <description>原文：https://kowabana.jp/stories/19490
+作者：嗣人
+翻译：kaku310406
+演播：小黑屋的貘</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV13m4y1n7zr.mp3" length="14074465" type="audio/mpeg"/>
+      <itunes:duration>00:29:19</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV13m4y1n7zr.jpg"/>
     </item>
   </channel>
 </rss>
