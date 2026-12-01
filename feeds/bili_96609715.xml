@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 01:54:55 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 01:58:22 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2425,6 +2425,28 @@ BGM：0:16 张卫帆 - Cycle of Samsara（Ending Theme 1）
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1hS411c7jY.mp3" length="21277574" type="audio/mpeg"/>
       <itunes:duration>00:44:20</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1hS411c7jY.jpg"/>
+    </item>
+    <item>
+      <title>日本恐怖超短篇都市传说四则</title>
+      <link>https://www.bilibili.com/video/BV11Z421K7Hh</link>
+      <guid isPermaLink="false">bili_96609715-BV11Z421K7Hh</guid>
+      <pubDate>Wed, 03 Jul 2024 13:00:00 +0000</pubDate>
+      <description>原文：https://nazolog.com/blog-entry-11318.html
+https://kowabana.jp/stories/21332
+https://yakou-ressha.com/post-629/
+https://nazolog.com/blog-entry-10618.html
+BGM：0:29 根岸貴幸 - 忍び寄る影
+2:01 Charlie Clouser – Insane
+3:02 Samuel Laflamme - Show Me Your True Face
+6:41 Samuel Laflamme - Hide You in Ezekiel’s Blood
+9:35 佐藤史朗 - Something 何かいる
+11:44 末廣健一郎 - 学校の怪談
+13:09 岡部啓一 - 沈痛ノ色
+16:48 张卫帆 – Nirvana
+18:32 ねこバナナ - sIGn</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV11Z421K7Hh.mp3" length="9681714" type="audio/mpeg"/>
+      <itunes:duration>00:20:10</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV11Z421K7Hh.jpg"/>
     </item>
   </channel>
 </rss>
