@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 11:53:50 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 11:54:33 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -5693,6 +5693,18 @@ https://www.reddit.com/r/nosleep/comments/49ivt2/dads_tapes_the_violent_things_w
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1TB4y1m7Cn.mp3" length="13906020" type="audio/mpeg"/>
       <itunes:duration>00:28:58</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1TB4y1m7Cn.jpg"/>
+    </item>
+    <item>
+      <title>爸爸的磁带【10】我的最爱</title>
+      <link>https://www.bilibili.com/video/BV1dS4y1c7Sw</link>
+      <guid isPermaLink="false">bili_96609715-BV1dS4y1c7Sw</guid>
+      <pubDate>Wed, 27 Apr 2022 10:52:40 +0000</pubDate>
+      <description>原文链接：
+https://www.reddit.com/r/nosleep/comments/42s4vt/dads_tapes_my_favorite/
+翻译、播讲、剪辑——小黑屋的貘</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1dS4y1c7Sw.mp3" length="4017941" type="audio/mpeg"/>
+      <itunes:duration>00:08:22</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1dS4y1c7Sw.jpg"/>
     </item>
   </channel>
 </rss>
