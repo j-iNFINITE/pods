@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 07:29:38 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 07:32:44 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4532,6 +4532,19 @@ pps：龙龙的结巴人设是因为我学不出那么多孩子的声音，给�
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1kP411y7ez.mp3" length="7698498" type="audio/mpeg"/>
       <itunes:duration>00:16:02</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1kP411y7ez.jpg"/>
+    </item>
+    <item>
+      <title>切要及时抽身，每个人都曾有自救的机会--日本奇幻微恐短篇集『夜行堂奇谭』--《异端紫眼》</title>
+      <link>https://www.bilibili.com/video/BV1Zk4y1P7Uv</link>
+      <guid isPermaLink="false">bili_96609715-BV1Zk4y1P7Uv</guid>
+      <pubDate>Mon, 10 Jul 2023 13:39:36 +0000</pubDate>
+      <description>原文：https://kowabana.jp/stories/23137
+作者：嗣人
+翻译：kaku310406
+演播：小黑屋的貘</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1Zk4y1P7Uv.mp3" length="14738393" type="audio/mpeg"/>
+      <itunes:duration>00:30:42</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1Zk4y1P7Uv.jpg"/>
     </item>
   </channel>
 </rss>
