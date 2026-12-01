@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/47632997?sort_field=pubtime&amp;oid=117681181169855&amp;bvid=BV1TpySz2EE1</link>
     <description>_方水_</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 17:59:41 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 18:00:33 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_47632997.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>_方水_</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -901,6 +901,20 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1LZ42177mx.mp3" length="11546856" type="audio/mpeg"/>
       <itunes:duration>00:24:03</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1LZ42177mx.jpg"/>
+    </item>
+    <item>
+      <title>【押切怪谈系列】墙壁</title>
+      <link>https://www.bilibili.com/video/BV1dx4y1q71J</link>
+      <guid isPermaLink="false">bili_47632997-BV1dx4y1q71J</guid>
+      <pubDate>Sun, 05 May 2024 12:00:00 +0000</pubDate>
+      <description>押切系列第一集：颈之幻想 BV1YQ4y1w7Lu
+押切系列第二集：生灵之沼 BV1mE421L7Y4
+押切系列第三集：笔友 BV1fw4m127nm
+押切系列第四集：侵入者 BV1tD421T7jR
+押切系列第五集：押切怪谈 BV1VD421M767</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1dx4y1q71J.mp3" length="3457256" type="audio/mpeg"/>
+      <itunes:duration>00:07:12</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1dx4y1q71J.jpg"/>
     </item>
   </channel>
 </rss>
