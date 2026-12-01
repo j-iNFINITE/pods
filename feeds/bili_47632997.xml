@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/47632997?sort_field=pubtime&amp;oid=117681181169855&amp;bvid=BV1TpySz2EE1</link>
     <description>_方水_</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 18:59:50 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 19:00:35 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_47632997.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>_方水_</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1143,6 +1143,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1jg4y1f7Sx.mp3" length="4046370" type="audio/mpeg"/>
       <itunes:duration>00:08:26</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1jg4y1f7Sx.jpg"/>
+    </item>
+    <item>
+      <title>世界只是单纯的弱肉强食而已【动物人间】最终话</title>
+      <link>https://www.bilibili.com/video/BV1P84y1X76J</link>
+      <guid isPermaLink="false">bili_47632997-BV1P84y1X76J</guid>
+      <pubDate>Fri, 10 Nov 2023 12:00:00 +0000</pubDate>
+      <description>世界只是单纯的弱肉强食而已【动物人间】最终话</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1P84y1X76J.mp3" length="5659902" type="audio/mpeg"/>
+      <itunes:duration>00:11:47</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1P84y1X76J.jpg"/>
     </item>
   </channel>
 </rss>
