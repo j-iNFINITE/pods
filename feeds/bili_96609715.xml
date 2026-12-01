@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 03:41:41 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 03:45:05 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -3320,6 +3320,27 @@ BGM：0:43 何宇轩 - Lost in Inspiration
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1Nu4y1T7ou.mp3" length="8257309" type="audio/mpeg"/>
       <itunes:duration>00:17:12</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1Nu4y1T7ou.jpg"/>
+    </item>
+    <item>
+      <title>恐怖都市传说|一个你没听过、更是找不到的——麦当劳之家</title>
+      <link>https://www.bilibili.com/video/BV1Gc411o7Cm</link>
+      <guid isPermaLink="false">bili_96609715-BV1Gc411o7Cm</guid>
+      <pubDate>Wed, 20 Dec 2023 13:00:00 +0000</pubDate>
+      <description>原文：http://www.creepypasta.org/creepypasta/ronald-mcdonald-house
+作者：Dkingsbury
+翻译、播讲：小黑屋的貘
+BGM：0:51 山岡晃 - Fortunate Sleep - Noone Disturb Her Dead
+3:45 Ninja Tracks - Aperture
+6:30 Daniel Licht - Clowning Around With Monsters
+9:11 Ninja Tracks - Adore Alt Mix
+10:19 Nox Arcana - Veil of Darkness - Original
+12:37 Daniel Licht - Dangerous Maneuvers
+15:58 张英奎 - Silence I
+17:24 Samuel Laflamme - I Am the Chorus of Screams!
+19:51 Jóhann Jóhannsson - City Building</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1Gc411o7Cm.mp3" length="11429619" type="audio/mpeg"/>
+      <itunes:duration>00:23:49</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1Gc411o7Cm.jpg"/>
     </item>
   </channel>
 </rss>
