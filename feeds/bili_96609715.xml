@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 01:30:14 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 01:30:42 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2209,6 +2209,26 @@ BGM：0:17 Nox Arcana - Music Box
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1By411v73G.mp3" length="19708973" type="audio/mpeg"/>
       <itunes:duration>00:41:04</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1By411v73G.jpg"/>
+    </item>
+    <item>
+      <title>日本なつのさん系列灵异怪谈二则《压扁吊死鬼》《有头地藏》</title>
+      <link>https://www.bilibili.com/video/BV1yW4219768</link>
+      <guid isPermaLink="false">bili_96609715-BV1yW4219768</guid>
+      <pubDate>Sun, 18 Aug 2024 13:00:00 +0000</pubDate>
+      <description>原文：https://nazolog.com/blog-entry-5132.html
+https://nazolog.com/blog-entry-5128.html
+BGM：0:25 高梨康治 - 悪魔の子
+2:41 Samuel Laflamme - Hide You in Ezekiel’s Blood
+4:46 増田俊郎 - 怪谈话
+6:24 みかん箱,Foxtail-Grass Studio - 昼下がりの憂鬱
+7:16 村松崇継 - 谜の疫病
+10:33 住友紀人 - 月光の舞
+12:03 高梨康治 - 彼岸花
+15:33 増田俊郎 - 大ピンチ!
+16:35 川井憲次 - 永诀</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1yW4219768.mp3" length="8591669" type="audio/mpeg"/>
+      <itunes:duration>00:17:54</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1yW4219768.jpg"/>
     </item>
   </channel>
 </rss>
