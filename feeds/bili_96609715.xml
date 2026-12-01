@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 09:42:29 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 09:43:04 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -5083,6 +5083,17 @@ pps：龙龙的结巴人设是因为我学不出那么多孩子的声音，给�
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1xm4y1v72W.mp3" length="12105041" type="audio/mpeg"/>
       <itunes:duration>00:25:13</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1xm4y1v72W.jpg"/>
+    </item>
+    <item>
+      <title>隐藏的名字背后的秘密，揭秘日本超诡异民俗怪谈——《禁后》（补早年过度汉化作品）</title>
+      <link>https://www.bilibili.com/video/BV1vc411g7wC</link>
+      <guid isPermaLink="false">bili_96609715-BV1vc411g7wC</guid>
+      <pubDate>Wed, 14 Jun 2023 13:00:17 +0000</pubDate>
+      <description>原文：https://nazolog.com/blog-entry-2875.html
+早期作品——听众反应更喜欢本土故事，所以做了一些不那么明智的人名地名“汉化”翻译，请尽量忽略违和感，感受故事本身就好。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1vc411g7wC.mp3" length="18413090" type="audio/mpeg"/>
+      <itunes:duration>00:38:22</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1vc411g7wC.jpg"/>
     </item>
   </channel>
 </rss>
