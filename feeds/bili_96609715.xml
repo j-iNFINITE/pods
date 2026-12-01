@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 02:08:47 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 02:12:23 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2514,6 +2514,26 @@ BGM：0:36 Six&amp;#39;s Theme, Pt. I-Tobias Lilja
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV11s421T7j1.mp3" length="14880708" type="audio/mpeg"/>
       <itunes:duration>00:31:00</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV11s421T7j1.jpg"/>
+    </item>
+    <item>
+      <title>相信我，这次不一样。沉浸式感受江户川乱步惊悚悬疑天花板《人间椅子》全文有声书</title>
+      <link>https://www.bilibili.com/video/BV1Km421G73H</link>
+      <guid isPermaLink="false">bili_96609715-BV1Km421G73H</guid>
+      <pubDate>Sun, 16 Jun 2024 13:00:00 +0000</pubDate>
+      <description>BGM：0:11増田俊郎 - 密室
+2:26 hideyuki hashimoto - kara kara
+5:40 Nate Connelly - Don&amp;#39;t Leave Me Alone
+10:37 何宇轩 - Lost in Inspiration
+17:05 Ken Arai – Spiral
+20:23 阿保剛 - ONLINE NOW
+22:04 Mars Lasar – Rapture
+27:54 Ben Salisbury; Suvi-Eeva Äikäs - She Tricks Me
+30:08 川井憲次 - 黒い涛声
+34:36 Jóhann Jóhannsson – Escape
+40:28 Daniel Licht - Laura And Harry</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1Km421G73H.mp3" length="20727957" type="audio/mpeg"/>
+      <itunes:duration>00:43:11</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1Km421G73H.jpg"/>
     </item>
   </channel>
 </rss>
