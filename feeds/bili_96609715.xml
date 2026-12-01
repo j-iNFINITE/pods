@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 01:05:04 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 01:08:31 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1934,6 +1934,27 @@ BGM：0:19 Arkadiusz Reikowski - Memories From The Child&amp;#39;s Room
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1ZTUKYGENX.mp3" length="21335461" type="audio/mpeg"/>
       <itunes:duration>00:44:27</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1ZTUKYGENX.jpg"/>
+    </item>
+    <item>
+      <title>Reddit细思恐极短篇恐怖故事|诡异的学人精邻居|公交车上的可怕对话|黑科技重力毯内的黑暗真相</title>
+      <link>https://www.bilibili.com/video/BV1NjDgY6Eib</link>
+      <guid isPermaLink="false">bili_96609715-BV1NjDgY6Eib</guid>
+      <pubDate>Wed, 06 Nov 2024 13:00:00 +0000</pubDate>
+      <description>原文：https://www.reddit.com/r/nosleep/comments/2a7xug/my_parents_just_told_me_this_story_tonight_not/
+https://www.reddit.com/r/nosleep/comments/beyjh1/a_conversation_with_a_stranger_on_the_bus/
+https://www.reddit.com/r/nosleep/comments/dv6c4p/buying_a_weighted_blanket_from_amazon_was_the/
+BGM：0:24 Ben Salisbury; Suvi-Eeva Äikäs - Jo&amp;#39;s Theme Reprise
+2:34 Ben Frost - It Was a Mother
+5:56 川井憲次 - 奇怪
+7:42 Jake Tager - The World Is Crowded
+10:48 Christopher Young - Silent Screams
+12:03 Nate Connelly - Don&amp;#39;t Leave Me Alone
+16:20 Nate Connelly - Dead Flower Blossom II
+19:18 Ben Salisbury; Suvi-Eeva Äikäs - The Wounded Angel / 张英奎 - Silence I
+21:30 新田高史 - Enigma</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1NjDgY6Eib.mp3" length="10608539" type="audio/mpeg"/>
+      <itunes:duration>00:22:06</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1NjDgY6Eib.jpg"/>
     </item>
   </channel>
 </rss>
