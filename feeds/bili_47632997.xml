@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/47632997?sort_field=pubtime&amp;oid=117681181169855&amp;bvid=BV1TpySz2EE1</link>
     <description>_方水_</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 16:58:39 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 16:59:34 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_47632997.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>_方水_</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -636,6 +636,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV11oy2Y4E7g.mp3" length="5144968" type="audio/mpeg"/>
       <itunes:duration>00:10:43</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV11oy2Y4E7g.jpg"/>
+    </item>
+    <item>
+      <title>【伊藤润二系列】轰声</title>
+      <link>https://www.bilibili.com/video/BV15JymYrEP4</link>
+      <guid isPermaLink="false">bili_47632997-BV15JymYrEP4</guid>
+      <pubDate>Fri, 25 Oct 2024 11:00:00 +0000</pubDate>
+      <description>【伊藤润二系列】轰声</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV15JymYrEP4.mp3" length="4303206" type="audio/mpeg"/>
+      <itunes:duration>00:08:58</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV15JymYrEP4.jpg"/>
     </item>
   </channel>
 </rss>
