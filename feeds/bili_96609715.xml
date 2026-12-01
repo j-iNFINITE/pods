@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 01:18:39 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 01:19:14 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2051,6 +2051,36 @@ BGM：0:25 Nox Arcana - Music Box
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1bjmNYWEAQ.mp3" length="10391618" type="audio/mpeg"/>
       <itunes:duration>00:21:39</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1bjmNYWEAQ.jpg"/>
+    </item>
+    <item>
+      <title>七口之家消失在亲手打造的地堡内，超自然真相吓跑警方--Reddit恐怖故事《末日地堡》</title>
+      <link>https://www.bilibili.com/video/BV1i52zYfET3</link>
+      <guid isPermaLink="false">bili_96609715-BV1i52zYfET3</guid>
+      <pubDate>Sun, 13 Oct 2024 13:00:00 +0000</pubDate>
+      <description>原文：https://www.reddit.com/r/nosleep/comments/11txaos/i_found_the_bunker_of_a_prepper_family_who_went/
+作者：Christian Wallis
+出版方：Velox Books
+出版方官网：veloxbooks.com
+BGM：0:30 Jóhann Jóhannsson – Escape
+6:45 Ben Salisbury; Suvi-Eeva Äikäs - Coming To Terms
+10:35 Burzum - Channeling The Power Of Souls Into A New God
+15:21 Samuel Laflamme - Female Ward
+16:47 Skyler McGlothlin - Last Lullaby
+21:48 Christopher Young - Silent Screams
+23:29 Joseph Bishara - Hallway Twins
+24:00 Danny Bensi,Saunder Jurriaans - Face Cloth
+25:49 Ben Frost - It Was a Mother
+28:59 山岡晃 - The Suicidal Clock Chime
+30:07 Jon Ekstrand - Not the Face
+31:48 Marc Streitenfeld – Grandmother
+34:04 Marc Streitenfeld - The Temple
+35:47 Marc Streitenfeld - Wolves Extreme
+37:25 Christopher Young - Next To The Devil
+39:14 Sascha Dikiciyan - A Dream of Armageddon
+42:44 Ben Salisbury; Suvi-Eeva Äikäs - Jo&amp;#39;s Theme</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1i52zYfET3.mp3" length="21886122" type="audio/mpeg"/>
+      <itunes:duration>00:45:36</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1i52zYfET3.jpg"/>
     </item>
   </channel>
 </rss>
