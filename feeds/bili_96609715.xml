@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 03:36:04 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 03:36:46 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -3267,6 +3267,24 @@ BGM：1:00 増田俊郎 - 立ち退き→公園ベンチ→廃神社
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1Ae411i7BZ.mp3" length="10461200" type="audio/mpeg"/>
       <itunes:duration>00:21:48</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1Ae411i7BZ.jpg"/>
+    </item>
+    <item>
+      <title>房间里有几个人？到底有几个？！--Reddit恐怖怪谈</title>
+      <link>https://www.bilibili.com/video/BV1He411q7kn</link>
+      <guid isPermaLink="false">bili_96609715-BV1He411q7kn</guid>
+      <pubDate>Sun, 31 Dec 2023 13:00:00 +0000</pubDate>
+      <description>原文：https://www.reddit.com/r/nosleep/comments/126cyif/how_many_people_are_in_the_room/
+作者：duskinthegreen
+翻译、播讲：小黑屋的貘
+BGM：0:28 大谷幸 - 不安
+3:29 MOSAIC.WAV - 不吉な夢を見る
+5:48 Skyler McGlothlin - Last Lullaby
+11:16 Arkadiusz Reikowski - Shapeless Dreams
+12:21 Ninja Tracks - Aperture
+15:27 阿灰 - 第五人格</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1He411q7kn.mp3" length="8591460" type="audio/mpeg"/>
+      <itunes:duration>00:17:54</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1He411q7kn.jpg"/>
     </item>
   </channel>
 </rss>
