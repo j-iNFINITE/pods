@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 07:14:13 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 07:17:33 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4418,6 +4418,19 @@ https://udosia.wordpress.com/
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV14x4y1o72i.mp3" length="21564294" type="audio/mpeg"/>
       <itunes:duration>00:44:55</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV14x4y1o72i.jpg"/>
+    </item>
+    <item>
+      <title>溪钓迷路遇山神，说好绝对不空军--日本奇幻微恐短篇集『夜行堂奇谭』--《山神莲花》</title>
+      <link>https://www.bilibili.com/video/BV11V4y1b7pa</link>
+      <guid isPermaLink="false">bili_96609715-BV11V4y1b7pa</guid>
+      <pubDate>Fri, 14 Jul 2023 12:00:00 +0000</pubDate>
+      <description>原文：https://kowabana.jp/stories/16796
+作者：嗣人
+翻译：kaku310406
+演播：小黑屋的貘</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV11V4y1b7pa.mp3" length="5506511" type="audio/mpeg"/>
+      <itunes:duration>00:11:28</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV11V4y1b7pa.jpg"/>
     </item>
   </channel>
 </rss>
