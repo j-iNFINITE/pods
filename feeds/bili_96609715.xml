@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 02:39:29 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 02:40:44 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2843,6 +2843,34 @@ BGM：0:14 The Cable Street Rag Band - Gloomy Sunday (Vége a Világnak)
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1Gx421m7CR.mp3" length="21666902" type="audio/mpeg"/>
       <itunes:duration>00:45:08</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1Gx421m7CR.jpg"/>
+    </item>
+    <item>
+      <title>搭电车被可爱美少女搭讪~但事情好像没这么简单...日本恐怖怪谈《明美》</title>
+      <link>https://www.bilibili.com/video/BV16J4m1571i</link>
+      <guid isPermaLink="false">bili_96609715-BV16J4m1571i</guid>
+      <pubDate>Wed, 03 Apr 2024 13:00:00 +0000</pubDate>
+      <description>原文：https://nazolog.com/blog-entry-5168.html
+翻译、播讲：小黑屋的貘
+BGM：0:28 Mo - ♥
+3:00 佐藤史朗 - Kiyouko Theme 京子テーマ～伽椰子テーマ
+6:45 濱本麻央 - Past start
+7:45 Charlie Clouser – Crazy
+8:28 Christopher Young - Silent Screams
+9:45 Samuel Laflamme – Explosion
+12:06 Samuel Laflamme - Cannibal Chase
+13:15 The Industrialism – Videl
+14:17 Danny Bensi,Saunder Jurriaans - A Visitor
+14:45 王景飞 - 幽灵调
+15:46 金俊成 - 무서운 개
+16:56 濱本麻央 - 絶望
+18:40 MOSAIC.WAV - 記憶の中の間違った景色
+20:57 Danny Bensi,Saunder Jurriaans - Back to Jane
+21:31 高梨康治 - 恐 ~osore~
+24:30 分島花音 - still doll(オルゴール・ヴァージョン)
+27:06 The American Horror Story Cast - Freak Show Main Score</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV16J4m1571i.mp3" length="13208035" type="audio/mpeg"/>
+      <itunes:duration>00:27:31</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV16J4m1571i.jpg"/>
     </item>
   </channel>
 </rss>
