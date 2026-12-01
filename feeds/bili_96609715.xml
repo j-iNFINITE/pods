@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 02:40:44 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 02:44:09 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2871,6 +2871,29 @@ BGM：0:28 Mo - ♥
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV16J4m1571i.mp3" length="13208035" type="audio/mpeg"/>
       <itunes:duration>00:27:31</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV16J4m1571i.jpg"/>
+    </item>
+    <item>
+      <title>我上了电梯，正要下去的人对我说了奇怪的话 | Reddit恐怖故事【生日快乐】</title>
+      <link>https://www.bilibili.com/video/BV1Kf421f7WA</link>
+      <guid isPermaLink="false">bili_96609715-BV1Kf421f7WA</guid>
+      <pubDate>Sun, 31 Mar 2024 13:00:00 +0000</pubDate>
+      <description>原文：https://www.reddit.com/r/nosleep/comments/13pmz0q/as_i_got_on_the_elevator_the_man_getting_off/
+作者：WorldAwayTweedy
+翻译、播讲：小黑屋的貘
+BGM：0:10 Sting-Sister Moon
+3:00 Danny Bensi,Saunder Jurriaans - Face Cloth
+4:37 黄嘉鹏 - 祝您生日快乐
+6:24 张卫帆 - Haunted by the Past
+8:15 三澤康広 - ぎゃああああ
+10:07 Joseph Bishara - Dark Boundaries Crossed
+12:24 Samuel Laflamme – Explosion
+12:47 Danny Bensi,Saunder Jurriaans - A Visitor
+13:33 Alina Pisleaga - Happy birthday
+15:47 Charlton Moore - Creepy Happy Birthday Song
+16:33 Horror By Design 2-Two steps from hell</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1Kf421f7WA.mp3" length="9168870" type="audio/mpeg"/>
+      <itunes:duration>00:19:06</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1Kf421f7WA.jpg"/>
     </item>
   </channel>
 </rss>
