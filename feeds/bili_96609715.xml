@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 08:25:45 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 08:26:12 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4795,6 +4795,17 @@ pps：龙龙的结巴人设是因为我学不出那么多孩子的声音，给�
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1DX4y1n7Sr.mp3" length="16308457" type="audio/mpeg"/>
       <itunes:duration>00:33:59</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1DX4y1n7Sr.jpg"/>
+    </item>
+    <item>
+      <title>这聊天记录好像有点问题...桌面有声恐怖故事《annie96正在输入》</title>
+      <link>https://www.bilibili.com/video/BV1SM4y177W3</link>
+      <guid isPermaLink="false">bili_96609715-BV1SM4y177W3</guid>
+      <pubDate>Sun, 02 Jul 2023 10:07:17 +0000</pubDate>
+      <description>原文：http://storiesforyourscreen.com/annie96-is-typing/
+翻译、播讲：小黑屋的貘</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1SM4y177W3.mp3" length="5118018" type="audio/mpeg"/>
+      <itunes:duration>00:10:40</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1SM4y177W3.jpg"/>
     </item>
   </channel>
 </rss>
