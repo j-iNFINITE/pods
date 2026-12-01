@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 05:48:46 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 05:52:39 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4025,6 +4025,42 @@ BGM：1:08 Javier Navarrete - Fiamma&amp;#39;s Theme
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1uu4y1d79a.mp3" length="11504016" type="audio/mpeg"/>
       <itunes:duration>00:23:58</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1uu4y1d79a.jpg"/>
+    </item>
+    <item>
+      <title>一口气听完9个规则类怪谈</title>
+      <link>https://www.bilibili.com/video/BV1oj411z7BF</link>
+      <guid isPermaLink="false">bili_96609715-BV1oj411z7BF</guid>
+      <pubDate>Wed, 09 Aug 2023 13:00:00 +0000</pubDate>
+      <description>糖爹的要求：https://www.reddit.com/r/nosleep/comments/diuucz/my_sugar_daddy_asks_me_for_weird_favors/
+作者：Gabie Rivera
+此篇始终在nosleep专区排名第一。有后续，没做，也不太推荐观看，实在感兴趣请自行搜索。
+
+圣阿尔芬斯孤儿院指导规定：https://www.reddit.com/r/nosleep/comments/df1v0z/rules_for_kids_and_employees_at_the_saint/
+作者：polonium
+
+员工守则：A岛
+
+森林挑战：https://www.reddit.com/r/nosleep/comments/l6nwnz/the_forest_challenge/
+作者：WowCrazyInsane
+
+给保姆的说明：https://www.reddit.com/r/nosleep/comments/9g6gg6/instructions_for_the_babysitter/
+作者：Vinny Cervone
+
+留宿须知：https://www.reddit.com/r/Ruleshorror/comments/ij2i29/sleepover_rules/
+作者：Raccooncheeze
+
+我怎么会忘呢：A岛
+
+Peagull.com：https://www.reddit.com/r/Ruleshorror/comments/hpaw6r/peagullcom/
+作者：u/clinging-man
+
+101%： https://www.reddit.com/r/Ruleshorror/comments/phjy7y/101/
+作者：priorrake9
+
+翻译、播讲：小黑屋的貘</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1oj411z7BF.mp3" length="36351481" type="audio/mpeg"/>
+      <itunes:duration>01:15:44</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1oj411z7BF.jpg"/>
     </item>
   </channel>
 </rss>
