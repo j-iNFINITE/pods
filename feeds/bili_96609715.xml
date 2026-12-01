@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 05:47:46 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 05:48:46 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4013,6 +4013,18 @@ BGM：1:08 Javier Navarrete - Fiamma&amp;#39;s Theme
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1wV411G7Xv.mp3" length="11440478" type="audio/mpeg"/>
       <itunes:duration>00:23:50</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1wV411G7Xv.jpg"/>
+    </item>
+    <item>
+      <title>我要求学生创作一个狠狠吓到我的恐怖故事，他们做到了【Reddit都市传说】</title>
+      <link>https://www.bilibili.com/video/BV1uu4y1d79a</link>
+      <guid isPermaLink="false">bili_96609715-BV1uu4y1d79a</guid>
+      <pubDate>Fri, 11 Aug 2023 11:58:05 +0000</pubDate>
+      <description>原文：https://www.reddit.com/r/nosleep/comments/3bn7eq/ten_years_ago_i_taught_sophomore_creative_writing/
+作者：Jimmy Juliano
+翻译、播讲：小黑屋的貘</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1uu4y1d79a.mp3" length="11504016" type="audio/mpeg"/>
+      <itunes:duration>00:23:58</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1uu4y1d79a.jpg"/>
     </item>
   </channel>
 </rss>
