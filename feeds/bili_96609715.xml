@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 02:35:53 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 02:39:29 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2818,6 +2818,31 @@ BGM：0:24 横山克 - ウソとホント
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1CD421p7qp.mp3" length="9605637" type="audio/mpeg"/>
       <itunes:duration>00:20:01</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1CD421p7qp.jpg"/>
+    </item>
+    <item>
+      <title>CreepyPasta评分9.11，我已经好几天没有见到、没有听到任何人了，我很害怕</title>
+      <link>https://www.bilibili.com/video/BV1Gx421m7CR</link>
+      <guid isPermaLink="false">bili_96609715-BV1Gx421m7CR</guid>
+      <pubDate>Wed, 10 Apr 2024 13:00:00 +0000</pubDate>
+      <description>原文：https://www.creepypasta.com/psychosis/
+作者：Matt Dymerski
+翻译、播讲：小黑屋的貘
+BGM：0:14 The Cable Street Rag Band - Gloomy Sunday (Vége a Világnak)
+4:33 Burzum - Channeling The Power Of Souls Into A New God
+9:00 BlackWeald - Vége a Világnak
+15:34 dirt party - after dark
+23:02 Pierre Bachelet - Emmanuelle In The Mirror
+24:17 Arkadiusz Reikowski - The Walls Are Changing
+25:32 Charles Edward Ives; William Sharp; Steven Blier - At Sea
+27:07 川井憲次 - 奇怪
+29:19 内山修作,千本木操 - A Ruined Village
+34:10 Jóhann Jóhannsson - Dying City
+37:52 James Horner - Battle Plan
+39:08 Arkadiusz Reikowski - These Thoughts Are Killing Me
+40:33 The Cable Street Rag Band - Gloomy Sunday (Vége a Világnak)</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1Gx421m7CR.mp3" length="21666902" type="audio/mpeg"/>
+      <itunes:duration>00:45:08</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1Gx421m7CR.jpg"/>
     </item>
   </channel>
 </rss>
