@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 02:15:53 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 02:18:42 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2584,6 +2584,37 @@ BGM：0:08 Antonio Forcione – Czardas
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1b1421C7fY.mp3" length="23267059" type="audio/mpeg"/>
       <itunes:duration>00:48:28</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1b1421C7fY.jpg"/>
+    </item>
+    <item>
+      <title>Reddit细思恐极超短篇都市怪谈6则</title>
+      <link>https://www.bilibili.com/video/BV1im421576T</link>
+      <guid isPermaLink="false">bili_96609715-BV1im421576T</guid>
+      <pubDate>Sun, 02 Jun 2024 13:00:00 +0000</pubDate>
+      <description>原文及作者：
+大嘴巴先生：https://www.creepypasta.com/mr-widemouth/
+PerfectCircle35
+慢速僵尸并不致命：https://www.reddit.com/r/shortscarystories/comments/12qo69u/theres_nothing_deadly_about_slow_zombies/ 
+ForgottenWell
+汤米叔叔来访：https://www.reddit.com/r/shortscarystories/comments/9bio6q/uncle_tommys_visit/
+Writal
+我想离婚：https://www.reddit.com/r/shortscarystories/comments/hphr58/i_want_a_divorce/
+Jjustingraham
+悲剧来临前：https://www.reddit.com/r/shortscarystories/comments/hd6b73/moments_before_the_tragedy/
+MintClicker
+翻译、播讲：小黑屋的貘
+BGM：0:26 Hans Zimmer - Aria da Capo
+2:44 梁邦彦 - Death Waltz
+5:45 Ennio Morricone - A Faustian Bargain (alternate)
+7:40 Nox Arcana – Nostalgia
+11:28 ANANT-GARDE EYES – siren
+14:07 Oskar Schuster – Cinzia
+17:50 Calle Della Morte - Requiem per un&amp;#39; amica
+19:24 Daniel Licht - Blood Theme
+21:46 佐藤直紀 - 奇妙な事件
+23:15 Ben Salisbury; Suvi-Eeva Äikäs - My Eyes Are Always On You</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1im421576T.mp3" length="12674302" type="audio/mpeg"/>
+      <itunes:duration>00:26:24</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1im421576T.jpg"/>
     </item>
   </channel>
 </rss>
