@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/47632997?sort_field=pubtime&amp;oid=117681181169855&amp;bvid=BV1TpySz2EE1</link>
     <description>_方水_</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 20:22:04 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 20:28:19 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_47632997.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>_方水_</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1455,6 +1455,25 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1aG4y1u7fk.mp3" length="2731889" type="audio/mpeg"/>
       <itunes:duration>00:05:41</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1aG4y1u7fk.jpg"/>
+    </item>
+    <item>
+      <title>大结局：尸臭的时代【伊藤润二—鱼】</title>
+      <link>https://www.bilibili.com/video/BV1Jd4y1x7sx</link>
+      <guid isPermaLink="false">bili_47632997-BV1Jd4y1x7sx</guid>
+      <pubDate>Thu, 08 Dec 2022 12:50:38 +0000</pubDate>
+      <description>第一话：南海的尸臭 BV1K24y1y7PF
+第二话：浮游的尸臭 BV1UK411R7uf
+第三、四话：BV1AM4116771
+第五话：飞来 BV1ue411N78B
+第六话：静静接近的尸臭 BV1dG4y1G75B
+第七话：遗言 BV1qd4y147Ri
+第八、九、十话：BV1Wd4y147vG
+第十一、十二话：BV1qd4y1s7XY
+第十三、十四话：BV1uW4y1g7GR
+第十五、十六话：BV1b14y1K7NA</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1Jd4y1x7sx.mp3" length="2865427" type="audio/mpeg"/>
+      <itunes:duration>00:05:58</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1Jd4y1x7sx.jpg"/>
     </item>
   </channel>
 </rss>
