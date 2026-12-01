@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 06:13:57 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 06:17:18 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4133,6 +4133,17 @@ https://udosia.wordpress.com/
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV11V4y1i7nF.mp3" length="8981632" type="audio/mpeg"/>
       <itunes:duration>00:18:43</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV11V4y1i7nF.jpg"/>
+    </item>
+    <item>
+      <title>【日本都市传说】见到绳结，最好还是自己解开吧</title>
+      <link>https://www.bilibili.com/video/BV1zj41167zX</link>
+      <guid isPermaLink="false">bili_96609715-BV1zj41167zX</guid>
+      <pubDate>Wed, 02 Aug 2023 13:05:00 +0000</pubDate>
+      <description>原文：https://kowabana.jp/stories/34241
+翻译、播讲：小黑屋的貘</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1zj41167zX.mp3" length="8600872" type="audio/mpeg"/>
+      <itunes:duration>00:17:55</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1zj41167zX.jpg"/>
     </item>
   </channel>
 </rss>
