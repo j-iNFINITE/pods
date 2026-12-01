@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/47632997?sort_field=pubtime&amp;oid=117681181169855&amp;bvid=BV1TpySz2EE1</link>
     <description>_方水_</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 21:40:35 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 21:43:33 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_47632997.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>_方水_</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1691,6 +1691,17 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1V3411W7p7.mp3" length="6779397" type="audio/mpeg"/>
       <itunes:duration>00:14:07</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1V3411W7p7.jpg"/>
+    </item>
+    <item>
+      <title>克苏鲁长篇神话｜终于知晓伟大种族的历史  超越时间之影（三）</title>
+      <link>https://www.bilibili.com/video/BV1N34y147d4</link>
+      <guid isPermaLink="false">bili_47632997-BV1N34y147d4</guid>
+      <pubDate>Fri, 25 Mar 2022 13:06:06 +0000</pubDate>
+      <description>录到后面感觉嘴不是自己的了...
+觉得杂音太多的话还请谅解</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1N34y147d4.mp3" length="3852638" type="audio/mpeg"/>
+      <itunes:duration>00:08:02</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1N34y147d4.jpg"/>
     </item>
   </channel>
 </rss>
