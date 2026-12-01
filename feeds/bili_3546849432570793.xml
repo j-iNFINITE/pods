@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/3546849432570793?sort_field=pubtime&amp;oid=117591557281284&amp;bvid=BV15eWu65EvJ</link>
     <description>机器商店的员工</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 13:31:25 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 13:32:14 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_3546849432570793.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>机器商店的员工</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -194,6 +194,22 @@ www.reddit.com/r/nosleep/comments/1ulx2do/every_missing_child_becomes_a_street_n
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_3546849432570793/BV16PKG6SEaR.mp3" length="21155731" type="audio/mpeg"/>
       <itunes:duration>00:44:04</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_3546849432570793/BV16PKG6SEaR.jpg"/>
+    </item>
+    <item>
+      <title>《大雾山道守则》: 山谷噪音？注意不明岔路！</title>
+      <link>https://www.bilibili.com/video/BV1FqN16VEiX</link>
+      <guid isPermaLink="false">bili_3546849432570793-BV1FqN16VEiX</guid>
+      <pubDate>Mon, 13 Jul 2026 10:00:00 +0000</pubDate>
+      <description>原创怪谈
+
+部分bgm来自：Artlist.io
+
+部分素材图片来自：Pexels.com
+
+《七日世界》二周年快乐！！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_3546849432570793/BV1FqN16VEiX.mp3" length="28987241" type="audio/mpeg"/>
+      <itunes:duration>01:00:23</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_3546849432570793/BV1FqN16VEiX.jpg"/>
     </item>
   </channel>
 </rss>
