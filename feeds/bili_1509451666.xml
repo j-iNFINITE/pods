@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/1509451666?sort_field=pubtime&amp;oid=116945315696704&amp;bvid=BV1FgKq6XEBe</link>
     <description>黑森林_official</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 13:51:42 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 13:55:06 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_1509451666.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>黑森林_official</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -36,6 +36,28 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_1509451666/BV1FgKq6XEBe.mp3" length="7680517" type="audio/mpeg"/>
       <itunes:duration>00:16:00</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_1509451666/BV1FgKq6XEBe.jpg"/>
+    </item>
+    <item>
+      <title>「泰西超梦」Reddit论坛神作---笔友；第一章（脚步声）</title>
+      <link>https://www.bilibili.com/video/BV1uvNH64EZd</link>
+      <guid isPermaLink="false">bili_1509451666-BV1uvNH64EZd</guid>
+      <pubDate>Sat, 11 Jul 2026 02:00:00 +0000</pubDate>
+      <description>特别鸣谢：
+
+﻿@小黑屋的貘_mo  提供的原文翻译素材及优雅配乐
+
+@琢玉_Joan              书写的封面字体以及配图文字
+
+友情提示：
+
+节目名称中泰西超梦的泰西一词，来自古代对于欧洲国家的统称。本来是想取名为欧美超梦的，但觉得太过俗气，故以此命名，望各位朋友悉知！
+
+第一次做这种节目，还是有些不习惯，我会尽快的克服，争取达到一个较为及格的状态。
+
+另外由于本故事完整篇幅较长，我可能无法一口气全部做完，还请大家谅解。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_1509451666/BV1uvNH64EZd.mp3" length="5318839" type="audio/mpeg"/>
+      <itunes:duration>00:11:05</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_1509451666/BV1uvNH64EZd.jpg"/>
     </item>
   </channel>
 </rss>
