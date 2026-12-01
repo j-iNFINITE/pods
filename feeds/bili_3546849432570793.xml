@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>机器商店的员工</title>
+    <link>https://www.bilibili.com/list/3546849432570793?sort_field=pubtime&amp;oid=117591557281284&amp;bvid=BV15eWu65EvJ</link>
+    <description>机器商店的员工</description>
+    <language>zh-cn</language>
+    <lastBuildDate>Tue, 01 Dec 2026 13:03:04 +0000</lastBuildDate>
+    <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_3546849432570793.xml" rel="self" type="application/rss+xml"/>
+    <itunes:author>机器商店的员工</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_3546849432570793.jpg"/>
+    <image>
+      <url>https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_3546849432570793.jpg</url>
+      <title>机器商店的员工</title>
+      <link>https://www.bilibili.com/list/3546849432570793?sort_field=pubtime&amp;oid=117591557281284&amp;bvid=BV15eWu65EvJ</link>
+    </image>
+    <item>
+      <title>我们公寓的墙上，一直有个奇怪的玩意儿！</title>
+      <link>https://www.bilibili.com/video/BV15eWu65EvJ</link>
+      <guid isPermaLink="false">bili_3546849432570793-BV15eWu65EvJ</guid>
+      <pubDate>Tue, 10 Nov 2026 10:05:11 +0000</pubDate>
+      <description>原贴地址（高程度改编）：www.reddit.com/r/nosleep/comments/1xbu5ht/there_is_this_thing_on_the_wall_of_our_apartment/
+部分bgm来自：Artlist.io
+
+部分素材图片来自：Pexels.com</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_3546849432570793/BV15eWu65EvJ.mp3" length="22983884" type="audio/mpeg"/>
+      <itunes:duration>00:47:53</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_3546849432570793/BV15eWu65EvJ.jpg"/>
+    </item>
+  </channel>
+</rss>
