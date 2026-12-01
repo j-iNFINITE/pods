@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 00:43:50 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:47:20 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1795,6 +1795,30 @@ BGM：0:47 Marc Streitenfeld – Tempest
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV19kCYYvE2Q.mp3" length="18541194" type="audio/mpeg"/>
       <itunes:duration>00:38:38</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV19kCYYvE2Q.jpg"/>
+    </item>
+    <item>
+      <title>【CreepyPasta恐怖故事】我在田里放了一个破旧的稻草人，血月升起，鸡犬不宁</title>
+      <link>https://www.bilibili.com/video/BV1CgkEYTEAW</link>
+      <guid isPermaLink="false">bili_96609715-BV1CgkEYTEAW</guid>
+      <pubDate>Wed, 18 Dec 2024 13:00:00 +0000</pubDate>
+      <description>原文：https://www.creepypasta.com/the-blood-moon-rising/
+作者：Vicky Shroff
+BGM：0:24 ミリオンバンブー - 夜想曲
+2:19 阿保剛 - MORE GRIEF
+4:27 Ben Salisbury; Suvi-Eeva Äikäs - Coming To Terms
+8:21 Abel Korzeniowski - Revolving Door
+12:48 Marc Streitenfeld - Fruit of the Tree
+15:36 Marc Streitenfeld - Father Is Shot
+17:44 Nox Arcana - Veil of Darkness – Original
+19:49 阿保剛 - AH TOKYO GENERAL HOSPITAL
+22:50 Ben Salisbury; Suvi-Eeva Äikäs - The Truth
+26:06 Marc Streitenfeld - Trust Cylinder
+28:31 Ben Frost - Father Finds the Children
+30:40 Ben Frost - Mother Fights
+33:02 Jessica Curry - Mandus</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1CgkEYTEAW.mp3" length="16615238" type="audio/mpeg"/>
+      <itunes:duration>00:34:37</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1CgkEYTEAW.jpg"/>
     </item>
   </channel>
 </rss>
