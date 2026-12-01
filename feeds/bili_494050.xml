@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 21:29:45 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 10:33:43 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -764,6 +764,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1MhpJzVEkQ.mp3" length="8050411" type="audio/mpeg"/>
       <itunes:duration>00:16:46</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1MhpJzVEkQ.jpg"/>
+    </item>
+    <item>
+      <title>网络忍者误解鉴定：一个视频讲明白日本忍者到底用什么忍具·虚构忍刀、爬墙苦无、弓枪太刀、并不暗杀</title>
+      <link>https://www.bilibili.com/video/BV1ZYYTzUEiC</link>
+      <guid isPermaLink="false">bili_494050-BV1ZYYTzUEiC</guid>
+      <pubDate>Sat, 06 Sep 2025 10:18:51 +0000</pubDate>
+      <description>网络忍者误解鉴定：一个视频讲明白日本忍者到底用什么忍具·虚构忍刀、爬墙苦无、弓枪太刀、并不暗杀</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1ZYYTzUEiC.mp3" length="7799218" type="audio/mpeg"/>
+      <itunes:duration>00:16:15</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1ZYYTzUEiC.jpg"/>
     </item>
     <item>
       <title>中世纪城市如何经营农业？庄园系统是什么样的？神圣罗马帝国-瑞士城市圣加仑的案例</title>
