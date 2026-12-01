@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 11:49:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 11:53:03 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -5670,6 +5670,17 @@ P.S.因为我不懂日语，翻译有出入请见谅。最大的bug为，制作�
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1CP411M7ef.mp3" length="9235117" type="audio/mpeg"/>
       <itunes:duration>00:19:14</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1CP411M7ef.jpg"/>
+    </item>
+    <item>
+      <title>Reddit恐怖故事 迪亚特洛夫事件改编 《迪亚特洛夫日记》第一集</title>
+      <link>https://www.bilibili.com/video/BV1e24y1k7Wr</link>
+      <guid isPermaLink="false">bili_96609715-BV1e24y1k7Wr</guid>
+      <pubDate>Sun, 04 Dec 2022 23:45:08 +0000</pubDate>
+      <description>翻译、播讲、制作——小黑屋的貘
+原文地址：https://www.reddit.com/r/nosleep/comments/m9zfc8/my_grandfather_knew_what_happened_in_the_dyatlov/?utm_medium=android_app&amp;amp;utm_source=share</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1e24y1k7Wr.mp3" length="9497595" type="audio/mpeg"/>
+      <itunes:duration>00:19:47</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1e24y1k7Wr.jpg"/>
     </item>
   </channel>
 </rss>
