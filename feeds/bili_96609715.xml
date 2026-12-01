@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 10:23:35 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 10:26:44 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -5243,6 +5243,17 @@ pps：龙龙的结巴人设是因为我学不出那么多孩子的声音，给�
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV17c411V7eb.mp3" length="5786752" type="audio/mpeg"/>
       <itunes:duration>00:12:03</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV17c411V7eb.jpg"/>
+    </item>
+    <item>
+      <title>日本恐怖故事《忘不掉》</title>
+      <link>https://www.bilibili.com/video/BV1qo4y1M7Sz</link>
+      <guid isPermaLink="false">bili_96609715-BV1qo4y1M7Sz</guid>
+      <pubDate>Wed, 31 May 2023 11:32:52 +0000</pubDate>
+      <description>原文：https://nazolog.com/blog-entry-5392.html
+早期“汉化”过度的日本故事</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1qo4y1M7Sz.mp3" length="14114171" type="audio/mpeg"/>
+      <itunes:duration>00:29:24</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1qo4y1M7Sz.jpg"/>
     </item>
   </channel>
 </rss>
