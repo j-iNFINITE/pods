@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 10:53:40 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 10:55:29 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -5396,6 +5396,18 @@ P.S.因为我不懂日语，翻译有出入请见谅。最大的bug为，制作�
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1Em4y1z7nq.mp3" length="82121146" type="audio/mpeg"/>
       <itunes:duration>02:51:05</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1Em4y1z7nq.jpg"/>
+    </item>
+    <item>
+      <title>Reddit都市传说-美国山难搜救员见闻全集</title>
+      <link>https://www.bilibili.com/video/BV1Jk4y1h7Yq</link>
+      <guid isPermaLink="false">bili_96609715-BV1Jk4y1h7Yq</guid>
+      <pubDate>Fri, 10 Mar 2023 13:34:11 +0000</pubDate>
+      <description>作者：searchandrescuewoods
+原文：https://www.reddit.com/r/nosleep/comments/3iex1h/im_a_search_and_rescue_officer_for_the_us_forest/
+翻译、播讲、制作：小黑屋的貘</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1Jk4y1h7Yq.mp3" length="79297414" type="audio/mpeg"/>
+      <itunes:duration>02:45:12</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1Jk4y1h7Yq.jpg"/>
     </item>
   </channel>
 </rss>
