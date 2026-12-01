@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/47632997?sort_field=pubtime&amp;oid=117681181169855&amp;bvid=BV1TpySz2EE1</link>
     <description>_方水_</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 17:39:33 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 17:42:35 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_47632997.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>_方水_</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -807,6 +807,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1Gz421B74p.mp3" length="4153360" type="audio/mpeg"/>
       <itunes:duration>00:08:39</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1Gz421B74p.jpg"/>
+    </item>
+    <item>
+      <title>【克苏鲁神话】无名之城</title>
+      <link>https://www.bilibili.com/video/BV1vz421q732</link>
+      <guid isPermaLink="false">bili_47632997-BV1vz421q732</guid>
+      <pubDate>Tue, 02 Jul 2024 12:00:00 +0000</pubDate>
+      <description>【克苏鲁神话】无名之城</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1vz421q732.mp3" length="6876790" type="audio/mpeg"/>
+      <itunes:duration>00:14:20</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1vz421q732.jpg"/>
     </item>
   </channel>
 </rss>
