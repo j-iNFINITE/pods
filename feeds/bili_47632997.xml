@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/47632997?sort_field=pubtime&amp;oid=117681181169855&amp;bvid=BV1TpySz2EE1</link>
     <description>_方水_</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 20:18:53 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 20:22:04 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_47632997.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>_方水_</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1445,6 +1445,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1LP411T7tb.mp3" length="3010877" type="audio/mpeg"/>
       <itunes:duration>00:06:16</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1LP411T7tb.jpg"/>
+    </item>
+    <item>
+      <title>【伊藤润二】阿弥壳断层之怪</title>
+      <link>https://www.bilibili.com/video/BV1aG4y1u7fk</link>
+      <guid isPermaLink="false">bili_47632997-BV1aG4y1u7fk</guid>
+      <pubDate>Sun, 11 Dec 2022 12:10:00 +0000</pubDate>
+      <description>【伊藤润二】阿弥壳断层之怪</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1aG4y1u7fk.mp3" length="2731889" type="audio/mpeg"/>
+      <itunes:duration>00:05:41</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1aG4y1u7fk.jpg"/>
     </item>
   </channel>
 </rss>
