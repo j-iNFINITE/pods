@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 02:21:45 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 02:24:55 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2709,6 +2709,23 @@ BGM：0:32 福廣秀一朗 - 戦慄
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1Fy411e7fS.mp3" length="16456622" type="audio/mpeg"/>
       <itunes:duration>00:34:17</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1Fy411e7fS.jpg"/>
+    </item>
+    <item>
+      <title>日本恐怖怪谈三则--发被丧|接引|废弃医院的地下层</title>
+      <link>https://www.bilibili.com/video/BV1Rt421u7WH</link>
+      <guid isPermaLink="false">bili_96609715-BV1Rt421u7WH</guid>
+      <pubDate>Sun, 12 May 2024 13:00:00 +0000</pubDate>
+      <description>原文：https://nazolog.com/blog-entry-2303.html
+BGM：0:18 Calvaria - Epilogue (inst) 
+2:19 川井憲次 - 兇悪
+4:50 鳴瀬シュウヘイ - 恐怖の足音
+5:42 根岸貴幸 - 予兆
+6:22 佐藤史朗 - It Does Not End The Tragedy 终わりなき惨剧
+7:16 梶浦由記 - M10
+8:47 川井憲次 - 黒い涛声</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1Rt421u7WH.mp3" length="25640649" type="audio/mpeg"/>
+      <itunes:duration>00:53:25</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1Rt421u7WH.jpg"/>
     </item>
   </channel>
 </rss>
