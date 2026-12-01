@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 09:17:07 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 09:20:24 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4925,6 +4925,16 @@ pps：龙龙的结巴人设是因为我学不出那么多孩子的声音，给�
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1EM4y1J7EU.mp3" length="8834511" type="audio/mpeg"/>
       <itunes:duration>00:18:24</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1EM4y1J7EU.jpg"/>
+    </item>
+    <item>
+      <title>来镜子里陪我玩吧——日本怪谈《镜子里的小水》（18年汉化作品，不喜慎入）</title>
+      <link>https://www.bilibili.com/video/BV1Zu41187mv</link>
+      <guid isPermaLink="false">bili_96609715-BV1Zu41187mv</guid>
+      <pubDate>Sun, 25 Jun 2023 11:00:00 +0000</pubDate>
+      <description>原文：https://nazolog.com/blog-entry-1339.html</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1Zu41187mv.mp3" length="4958566" type="audio/mpeg"/>
+      <itunes:duration>00:10:20</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1Zu41187mv.jpg"/>
     </item>
     <item>
       <title>再也不离开你了哦~日本都市传说《宾馆里的女人》</title>
