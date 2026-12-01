@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/47632997?sort_field=pubtime&amp;oid=117681181169855&amp;bvid=BV1TpySz2EE1</link>
     <description>_方水_</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 14:18:02 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 14:21:28 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_47632997.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>_方水_</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -64,6 +64,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1BRaa6qEPF.mp3" length="5149357" type="audio/mpeg"/>
       <itunes:duration>00:10:44</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1BRaa6qEPF.jpg"/>
+    </item>
+    <item>
+      <title>【克苏鲁神话】盛宴</title>
+      <link>https://www.bilibili.com/video/BV1jqe36jEiW</link>
+      <guid isPermaLink="false">bili_47632997-BV1jqe36jEiW</guid>
+      <pubDate>Sat, 19 Sep 2026 11:00:00 +0000</pubDate>
+      <description>【克苏鲁神话】盛宴</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1jqe36jEiW.mp3" length="13978326" type="audio/mpeg"/>
+      <itunes:duration>00:29:07</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1jqe36jEiW.jpg"/>
     </item>
   </channel>
 </rss>
