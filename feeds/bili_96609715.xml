@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 00:47:20 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:50:49 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1819,6 +1819,26 @@ BGM：0:24 ミリオンバンブー - 夜想曲
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1CgkEYTEAW.mp3" length="16615238" type="audio/mpeg"/>
       <itunes:duration>00:34:37</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1CgkEYTEAW.jpg"/>
+    </item>
+    <item>
+      <title>【新怪谈】我拍了两根工厂的大烟囱，图像识别模型非说那是……《33%的树》</title>
+      <link>https://www.bilibili.com/video/BV13cq2YJERn</link>
+      <guid isPermaLink="false">bili_96609715-BV13cq2YJERn</guid>
+      <pubDate>Wed, 11 Dec 2024 13:00:00 +0000</pubDate>
+      <description>本篇由@析木分野 原创提供，感谢！
+BGM：0:15 V.A. -纪念
+2:10 Foxtail-Grass Studio - 歳月-雲流れ
+2:52 mimei - 櫻の森の満開の下
+5:05 V.A. - 未闻花名 (口琴版)
+8:40 ミリオンバンブー - 夜想曲
+12:15 梶浦由記 - doubt #2
+15:02 M.Graveyard - Gray EP
+17:41 山岡晃 – Betrayal
+18:02 Ben Frost - Mother Fights
+20:32 Ben Salisbury; Suvi-Eeva Äikäs - Across The Frozen Lake</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV13cq2YJERn.mp3" length="10999747" type="audio/mpeg"/>
+      <itunes:duration>00:22:55</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV13cq2YJERn.jpg"/>
     </item>
   </channel>
 </rss>
