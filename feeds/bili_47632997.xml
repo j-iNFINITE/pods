@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/47632997?sort_field=pubtime&amp;oid=117681181169855&amp;bvid=BV1TpySz2EE1</link>
     <description>_方水_</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 17:06:05 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 17:09:25 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_47632997.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>_方水_</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -666,6 +666,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1iAmNYAEBo.mp3" length="4518246" type="audio/mpeg"/>
       <itunes:duration>00:09:25</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1iAmNYAEBo.jpg"/>
+    </item>
+    <item>
+      <title>【双一系列】双一肆意的诅咒</title>
+      <link>https://www.bilibili.com/video/BV1HD28Y5EjD</link>
+      <guid isPermaLink="false">bili_47632997-BV1HD28Y5EjD</guid>
+      <pubDate>Sat, 12 Oct 2024 12:24:12 +0000</pubDate>
+      <description>【双一系列】双一肆意的诅咒</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1HD28Y5EjD.mp3" length="5911296" type="audio/mpeg"/>
+      <itunes:duration>00:12:19</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1HD28Y5EjD.jpg"/>
     </item>
   </channel>
 </rss>
