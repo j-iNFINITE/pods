@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 09:25:53 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 09:26:39 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4977,6 +4977,18 @@ pps：龙龙的结巴人设是因为我学不出那么多孩子的声音，给�
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1Kc411u7oY.mp3" length="22159050" type="audio/mpeg"/>
       <itunes:duration>00:46:10</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1Kc411u7oY.jpg"/>
+    </item>
+    <item>
+      <title>丈夫不停询问我同一个问题——《你能看见我在笑吗》-Reddit恐怖故事</title>
+      <link>https://www.bilibili.com/video/BV1cW4y1D794</link>
+      <guid isPermaLink="false">bili_96609715-BV1cW4y1D794</guid>
+      <pubDate>Fri, 23 Jun 2023 07:16:54 +0000</pubDate>
+      <description>原文：https://www.reddit.com/r/nosleep/comments/u6ctms/my_husband_keeps_asking_the_same_question_over/
+作者：lightingnations
+翻译、播讲：小黑屋的貘</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1cW4y1D794.mp3" length="7920643" type="audio/mpeg"/>
+      <itunes:duration>00:16:30</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1cW4y1D794.jpg"/>
     </item>
   </channel>
 </rss>
