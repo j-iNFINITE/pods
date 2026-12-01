@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 04:17:54 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 04:20:52 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -3505,6 +3505,31 @@ BGM：0:35 hideyuki hashimoto - reflection
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV11v411F7ad.mp3" length="23578021" type="audio/mpeg"/>
       <itunes:duration>00:49:07</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV11v411F7ad.jpg"/>
+    </item>
+    <item>
+      <title>停下来的理由，继续走下去的理由...Reddit悬疑科幻长篇《左右游戏》P5/10</title>
+      <link>https://www.bilibili.com/video/BV1Dz4y1A7MU</link>
+      <guid isPermaLink="false">bili_96609715-BV1Dz4y1A7MU</guid>
+      <pubDate>Wed, 08 Nov 2023 13:00:00 +0000</pubDate>
+      <description>原文：https://www.reddit.com/r/nosleep/comments/7fdu9c/has_anyone_heard_of_the_leftright_game_part_5/
+作者：u/NeonTempo
+翻译、播讲：小黑屋的貘
+BGM：0:52 岩崎琢 - ショック～優しさ
+5:45 佐藤史朗 - The Shadow 小さな潜む影
+10:16 Ludovico Einaudi - Run
+15:55 Brand X Music - Saints and Sinners
+18:21 Horror By Design 3-Two steps from hell
+19:02 ARTERY VEIN - 不稳
+19:54 Ryan Amon - Celestial Emissary
+23:22 Two Steps From Hell - Burn Baby (No Piano)
+25:19 John Murphy - In The House - In A Heartbeat
+29:41 Tunguska Electronic Music Society - Aleksey Chistilin - Legend
+34:09 Gothic Storm,Christopher Haigh - Tears Of Oppression (Main)
+38:05 Mary Elizabeth McGlynn - Letter ~ from the Lost Days
+44:26 Daniel Licht - Blood Theme</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1Dz4y1A7MU.mp3" length="22482759" type="audio/mpeg"/>
+      <itunes:duration>00:46:50</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1Dz4y1A7MU.jpg"/>
     </item>
   </channel>
 </rss>
