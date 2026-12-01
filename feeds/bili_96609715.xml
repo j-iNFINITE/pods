@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 09:27:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 09:27:46 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -5001,6 +5001,18 @@ pps：龙龙的结巴人设是因为我学不出那么多孩子的声音，给�
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1rP411q7UT.mp3" length="9449530" type="audio/mpeg"/>
       <itunes:duration>00:19:41</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1rP411q7UT.jpg"/>
+    </item>
+    <item>
+      <title>它们是真正的魔鬼，Reddit恐怖故事《别让它们进来》</title>
+      <link>https://www.bilibili.com/video/BV1Vj411Q7kN</link>
+      <guid isPermaLink="false">bili_96609715-BV1Vj411Q7kN</guid>
+      <pubDate>Tue, 20 Jun 2023 12:21:48 +0000</pubDate>
+      <description>原文：https://www.reddit.com/r/nosleep/comments/bls5lo/dont_let_them_in/
+作者：Coney-IslandQueen
+翻译、播讲：小黑屋的貘</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1Vj411Q7kN.mp3" length="13153492" type="audio/mpeg"/>
+      <itunes:duration>00:27:24</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1Vj411Q7kN.jpg"/>
     </item>
   </channel>
 </rss>
