@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 03:14:36 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 03:15:15 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -3021,6 +3021,29 @@ BGM：0:12 Dan Salvato - Just Monika
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1tt421h7E6.mp3" length="8187509" type="audio/mpeg"/>
       <itunes:duration>00:17:03</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1tt421h7E6.jpg"/>
+    </item>
+    <item>
+      <title>日本恐怖故事 | 旧时陋习养成的诡异妖怪——仮母女</title>
+      <link>https://www.bilibili.com/video/BV147421K7n4</link>
+      <guid isPermaLink="false">bili_96609715-BV147421K7n4</guid>
+      <pubDate>Sun, 04 Feb 2024 13:00:00 +0000</pubDate>
+      <description>原文：https://kowabana.jp/stories/12506
+翻译、播讲：小黑屋的貘
+BGM：0:14 和田薫 - ばらばらの念珠
+1:49 高梨康治 - 舞 ~mai~
+4:42 ryo - 不安の立像
+7:02 瀬川英史 - 恐怖
+9:59 高梨康治 - Memento Mori
+13:22 高梨康治 - モノノ怪：：オノノ怪~ononoki~
+17:00 川井憲次 - メイン・テーマ -囃
+21:25 増田俊郎 - 密室
+23:49 张卫帆 - Regrets
+25:27 鳴瀬シュウヘイ - 恐怖の足音
+26:28 张卫帆 - Wangchuan River
+28:26 小vie - 我可能过了假年-DEMO</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV147421K7n4.mp3" length="14032243" type="audio/mpeg"/>
+      <itunes:duration>00:29:14</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV147421K7n4.jpg"/>
     </item>
   </channel>
 </rss>
