@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 01:11:54 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 01:12:40 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1973,6 +1973,27 @@ BGM：0:19 高梨康治 - モノノ怪：：オノノ怪~ononoki~
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1g4SqY9Enj.mp3" length="10343962" type="audio/mpeg"/>
       <itunes:duration>00:21:33</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1g4SqY9Enj.jpg"/>
+    </item>
+    <item>
+      <title>夜探废弃医院，我与高桥君的初相识--なつのさん系列日本恐怖怪谈</title>
+      <link>https://www.bilibili.com/video/BV1Sc1TYsEEv</link>
+      <guid isPermaLink="false">bili_96609715-BV1Sc1TYsEEv</guid>
+      <pubDate>Sun, 27 Oct 2024 12:54:51 +0000</pubDate>
+      <description>原文：https://nazolog.com/blog-entry-5172.html
+BGM：0:29 Bruno Wen-li - ヨスガノソラ メインテーマ -遠い空へ
+4:14 内山修作,千本木操 - A Strange Pasture
+6:14 阿保剛 - AH TOKYO GENERAL HOSPITAL
+9:20 The Industrialism – Videl
+10:14 Carter Burwell - Rabbi Sting
+10:41 阿保剛 - THE AIR OF TERROR
+13:23 Marc Streitenfeld - Bio Bomb
+15:18 Samuel Laflamme - Hide You in Ezekiel’s Blood
+16:36 ARTERY VEIN - 不稳 A Ver
+17:26 Charlie Clouser - Jill Dream
+19:30 瀧沢一留 - 镇命歌 -しずめうた</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1Sc1TYsEEv.mp3" length="11775473" type="audio/mpeg"/>
+      <itunes:duration>00:24:32</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1Sc1TYsEEv.jpg"/>
     </item>
   </channel>
 </rss>
