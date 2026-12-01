@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 10:43:20 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 10:43:43 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -5349,6 +5349,19 @@ The Orangutans Are Skeptical of Changes in Their Cages
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1bT411h7KS.mp3" length="15562400" type="audio/mpeg"/>
       <itunes:duration>00:32:25</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1bT411h7KS.jpg"/>
+    </item>
+    <item>
+      <title>近现代日本有什么不对劲的地方吗？日本『怪谈十二花札』之《两面宿傩》</title>
+      <link>https://www.bilibili.com/video/BV1JV4y1o7Si</link>
+      <guid isPermaLink="false">bili_96609715-BV1JV4y1o7Si</guid>
+      <pubDate>Mon, 24 Apr 2023 04:00:00 +0000</pubDate>
+      <description>作者：ボーカルン
+原文：https://kowabana.jp/stories/34226
+翻译、播讲、制作：小黑屋的貘
+P.S.因为我不懂日语，翻译有出入请见谅。最大的bug为，制作完成后才发现原标题已有俗成译法“两面宿傩”，而我闷头硬翻译成了“双面修罗”，希望不影响理解(。・＿・。)ﾉ抱歉~</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1JV4y1o7Si.mp3" length="7754504" type="audio/mpeg"/>
+      <itunes:duration>00:16:09</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1JV4y1o7Si.jpg"/>
     </item>
   </channel>
 </rss>
