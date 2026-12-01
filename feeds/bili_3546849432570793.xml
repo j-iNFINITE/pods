@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/3546849432570793?sort_field=pubtime&amp;oid=117591557281284&amp;bvid=BV15eWu65EvJ</link>
     <description>机器商店的员工</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 13:06:49 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 13:10:35 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_3546849432570793.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>机器商店的员工</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -41,6 +41,19 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_3546849432570793/BV1dCxz6iETt.mp3" length="26660880" type="audio/mpeg"/>
       <itunes:duration>00:55:33</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_3546849432570793/BV1dCxz6iETt.jpg"/>
+    </item>
+    <item>
+      <title>天黑之后，千万别数农舍里的牛！</title>
+      <link>https://www.bilibili.com/video/BV1Xbn864EfT</link>
+      <guid isPermaLink="false">bili_3546849432570793-BV1Xbn864EfT</guid>
+      <pubDate>Sat, 24 Oct 2026 04:00:00 +0000</pubDate>
+      <description>原贴地址（中程度改编）：www.reddit.com/r/nosleep/comments/1x73ta6/the_cows_are_not_who_we_think_they_are/
+部分bgm来自：Artlist.io
+
+部分素材图片来自：Pexels.com</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_3546849432570793/BV1Xbn864EfT.mp3" length="17067463" type="audio/mpeg"/>
+      <itunes:duration>00:35:33</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_3546849432570793/BV1Xbn864EfT.jpg"/>
     </item>
   </channel>
 </rss>
