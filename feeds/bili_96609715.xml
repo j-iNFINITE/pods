@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 12:07:38 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 12:10:59 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -5753,6 +5753,18 @@ https://www.reddit.com/r/nosleep/comments/3zleb6/dads_tapes_cum_moriar/
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1z34y1Y7Tp.mp3" length="3825889" type="audio/mpeg"/>
       <itunes:duration>00:07:58</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1z34y1Y7Tp.jpg"/>
+    </item>
+    <item>
+      <title>爸爸的磁带【5】巧克力牛奶</title>
+      <link>https://www.bilibili.com/video/BV11Y4y1a7K1</link>
+      <guid isPermaLink="false">bili_96609715-BV11Y4y1a7K1</guid>
+      <pubDate>Wed, 20 Apr 2022 11:11:12 +0000</pubDate>
+      <description>原文链接：
+https://www.reddit.com/r/nosleep/comments/3zfrcn/dads_tapes_chocolate_milk/
+翻译、播讲、剪辑——小黑屋的貘</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV11Y4y1a7K1.mp3" length="7713745" type="audio/mpeg"/>
+      <itunes:duration>00:16:04</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV11Y4y1a7K1.jpg"/>
     </item>
   </channel>
 </rss>
