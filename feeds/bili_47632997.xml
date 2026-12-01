@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/47632997?sort_field=pubtime&amp;oid=117681181169855&amp;bvid=BV1TpySz2EE1</link>
     <description>_方水_</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 21:02:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 21:02:51 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_47632997.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>_方水_</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1557,6 +1557,18 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1PG411J7um.mp3" length="2609210" type="audio/mpeg"/>
       <itunes:duration>00:05:26</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1PG411J7um.jpg"/>
+    </item>
+    <item>
+      <title>《克苏鲁的呼唤》 | “在永恒的宅邸——拉莱耶中，长眠的克苏鲁候汝入梦”</title>
+      <link>https://www.bilibili.com/video/BV1ce4y1Y73S</link>
+      <guid isPermaLink="false">bili_47632997-BV1ce4y1Y73S</guid>
+      <pubDate>Thu, 01 Sep 2022 13:00:00 +0000</pubDate>
+      <description>原著：The Call of Cthulhu
+作者：H. P. Lovecraft 
+漫画：田辺剛</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1ce4y1Y73S.mp3" length="21779535" type="audio/mpeg"/>
+      <itunes:duration>00:45:22</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1ce4y1Y73S.jpg"/>
     </item>
   </channel>
 </rss>
