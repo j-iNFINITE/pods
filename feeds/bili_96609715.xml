@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 02:52:28 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 02:55:58 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2957,6 +2957,24 @@ BGM：2:00 Samuel Laflamme - Let’s Step Back into Class, Please
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV11t421V7fd.mp3" length="13817837" type="audio/mpeg"/>
       <itunes:duration>00:28:47</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV11t421V7fd.jpg"/>
+    </item>
+    <item>
+      <title>国产鬼故事-2002年天涯莲蓬鬼话神作-《一封家书》P5-小僧</title>
+      <link>https://www.bilibili.com/video/BV1Wu4m1g7tp</link>
+      <guid isPermaLink="false">bili_96609715-BV1Wu4m1g7tp</guid>
+      <pubDate>Wed, 13 Mar 2024 13:00:00 +0000</pubDate>
+      <description>作者：小僧
+BGM：2:05 阿灰 - 神秘的邀约
+5:39 Ryan Amon - Celestial Emissary
+9:10 Mark Mancina - Faerie Forest
+11:42 Eric Christian - Valse Sentimentale No. 2
+16:49 山岡晃 - Hope Drowns
+19:19 Tyler Bates - Hell On Earth
+22:46 Samuel Laflamme - Show Me Your True Face
+26:16 Proyecto Oniric - Sinuous Delirium</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1Wu4m1g7tp.mp3" length="14227855" type="audio/mpeg"/>
+      <itunes:duration>00:29:38</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1Wu4m1g7tp.jpg"/>
     </item>
   </channel>
 </rss>
