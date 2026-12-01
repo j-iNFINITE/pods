@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 09:51:45 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 09:52:41 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -5134,6 +5134,17 @@ pps：龙龙的结巴人设是因为我学不出那么多孩子的声音，给�
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1Fc411g7RF.mp3" length="16766540" type="audio/mpeg"/>
       <itunes:duration>00:34:56</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1Fc411g7RF.jpg"/>
+    </item>
+    <item>
+      <title>同事去世前半年留下的遗言录像，怎么...日本怪谈，诡异的《遗言录像》</title>
+      <link>https://www.bilibili.com/video/BV1zh4y1R74K</link>
+      <guid isPermaLink="false">bili_96609715-BV1zh4y1R74K</guid>
+      <pubDate>Sun, 11 Jun 2023 14:23:21 +0000</pubDate>
+      <description>原文：https://nazolog.com/blog-entry-3283.html
+作者ID：2baYGPaj0</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1zh4y1R74K.mp3" length="4854486" type="audio/mpeg"/>
+      <itunes:duration>00:10:07</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1zh4y1R74K.jpg"/>
     </item>
   </channel>
 </rss>
