@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 01:39:36 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 01:42:53 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2298,6 +2298,23 @@ BGM：0:22 Ben Salisbury; Suvi-Eeva Äikäs - She Tricks Me
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1jx4y1s7r3.mp3" length="5863858" type="audio/mpeg"/>
       <itunes:duration>00:12:13</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1jx4y1s7r3.jpg"/>
+    </item>
+    <item>
+      <title>回忆儿时玩过的星体投射七扇门游戏，它的影响好像从未离去--Reddit都市传说《七扇门》P1</title>
+      <link>https://www.bilibili.com/video/BV1Z4421U7rj</link>
+      <guid isPermaLink="false">bili_96609715-BV1Z4421U7rj</guid>
+      <pubDate>Wed, 31 Jul 2024 13:00:00 +0000</pubDate>
+      <description>原文：https://www.reddit.com/r/nosleep/comments/4rtg67/playing_the_game_of_seven_doors/
+作者：shortCakeSlayer
+BGM：0:22 Brand X Music – Epiphany
+2:37 Caleb Bryant – Pacifica
+5:18 Ben Salisbury; Suvi-Eeva Äikäs – Lullaby
+11:25 Samuel Laflamme - Female Ward
+12:47 中川幸太郎 - 悪魔の微笑み
+14:58 佐藤直紀 - 过去の记忆</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1Z4421U7rj.mp3" length="8109352" type="audio/mpeg"/>
+      <itunes:duration>00:16:54</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1Z4421U7rj.jpg"/>
     </item>
   </channel>
 </rss>
