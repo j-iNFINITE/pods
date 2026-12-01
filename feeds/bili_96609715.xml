@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 09:22:35 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 09:25:53 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4965,6 +4965,18 @@ pps：龙龙的结巴人设是因为我学不出那么多孩子的声音，给�
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1HW4y1D7zp.mp3" length="7862957" type="audio/mpeg"/>
       <itunes:duration>00:16:23</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1HW4y1D7zp.jpg"/>
+    </item>
+    <item>
+      <title>妻子一直躲在各处偷窥我-Reddit恐怖故事《偷窥》</title>
+      <link>https://www.bilibili.com/video/BV1Kc411u7oY</link>
+      <guid isPermaLink="false">bili_96609715-BV1Kc411u7oY</guid>
+      <pubDate>Fri, 23 Jun 2023 07:30:42 +0000</pubDate>
+      <description>原文：https://www.reddit.com/r/nosleep/comments/sva7z6/my_wife_has_been_peeking_at_me_from_around/
+作者：Maliagirl1314
+翻译、播讲：小黑屋的貘</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1Kc411u7oY.mp3" length="22159050" type="audio/mpeg"/>
+      <itunes:duration>00:46:10</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1Kc411u7oY.jpg"/>
     </item>
   </channel>
 </rss>
