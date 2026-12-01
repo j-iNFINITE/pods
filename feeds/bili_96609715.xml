@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 06:43:14 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 06:44:56 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4297,6 +4297,18 @@ https://udosia.wordpress.com/
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1au411V7Bu.mp3" length="10457438" type="audio/mpeg"/>
       <itunes:duration>00:21:47</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1au411V7Bu.jpg"/>
+    </item>
+    <item>
+      <title>【Reddit-nosleep】我的一个病人认为自己一直处于睡梦当中，他需要《醒来》</title>
+      <link>https://www.bilibili.com/video/BV1DX4y1J74D</link>
+      <guid isPermaLink="false">bili_96609715-BV1DX4y1J74D</guid>
+      <pubDate>Fri, 21 Jul 2023 12:50:00 +0000</pubDate>
+      <description>原文：https://www.reddit.com/r/nosleep/comments/7ixp9j/my_patient_thinks_hes_asleep/
+作者：AtmosSpheric
+翻译、播讲：小黑屋的貘</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1DX4y1J74D.mp3" length="25313805" type="audio/mpeg"/>
+      <itunes:duration>00:52:44</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1DX4y1J74D.jpg"/>
     </item>
   </channel>
 </rss>
