@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 01:34:42 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 01:38:02 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2266,6 +2266,22 @@ BGM：1:12阿保剛 - FAIRY&amp;#39;S DANCE
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1h4421Z7fH.mp3" length="12071605" type="audio/mpeg"/>
       <itunes:duration>00:25:09</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1h4421Z7fH.jpg"/>
+    </item>
+    <item>
+      <title>胆大鬼走进了黑门，里面有什么？--Reddit都市传说《七扇门》P3</title>
+      <link>https://www.bilibili.com/video/BV1vm42137vT</link>
+      <guid isPermaLink="false">bili_96609715-BV1vm42137vT</guid>
+      <pubDate>Wed, 07 Aug 2024 13:00:00 +0000</pubDate>
+      <description>原文：https://www.reddit.com/r/nosleep/comments/4rtg67/playing_the_game_of_seven_doors/
+作者：shortCakeSlayer
+BGM：0:31 Ben Salisbury; Suvi-Eeva Äikäs - Somewhere In Space Hangs My Heart
+2:40 Daniel Licht - Don&amp;#39;t Be Sorry
+6:05 Hans Zimmer - Aria da Capo
+7:16 Daniel Licht - In The Ravine
+14:07 Danny Bensi,Saunder Jurriaans - Trapped</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1vm42137vT.mp3" length="8486769" type="audio/mpeg"/>
+      <itunes:duration>00:17:41</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1vm42137vT.jpg"/>
     </item>
   </channel>
 </rss>
