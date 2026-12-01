@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/47632997?sort_field=pubtime&amp;oid=117681181169855&amp;bvid=BV1TpySz2EE1</link>
     <description>_方水_</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 20:02:34 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 20:06:01 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_47632997.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>_方水_</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1403,6 +1403,18 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1ee4y137up.mp3" length="3158207" type="audio/mpeg"/>
       <itunes:duration>00:06:35</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1ee4y137up.jpg"/>
+    </item>
+    <item>
+      <title>克苏鲁系列 | 夜魔</title>
+      <link>https://www.bilibili.com/video/BV1Je4y157Ju</link>
+      <guid isPermaLink="false">bili_47632997-BV1Je4y157Ju</guid>
+      <pubDate>Wed, 28 Dec 2022 12:20:00 +0000</pubDate>
+      <description>原著：The Haunter of the Dark
+作者：H. P. Lovecraft 
+漫画：田辺剛</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1Je4y157Ju.mp3" length="16007735" type="audio/mpeg"/>
+      <itunes:duration>00:33:21</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1Je4y157Ju.jpg"/>
     </item>
   </channel>
 </rss>
