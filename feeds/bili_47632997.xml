@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/47632997?sort_field=pubtime&amp;oid=117681181169855&amp;bvid=BV1TpySz2EE1</link>
     <description>_方水_</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 19:15:20 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 19:18:35 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_47632997.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>_方水_</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1203,6 +1203,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1is4y1T78S.mp3" length="6106274" type="audio/mpeg"/>
       <itunes:duration>00:12:43</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1is4y1T78S.jpg"/>
+    </item>
+    <item>
+      <title>我曾经，是个人类？！【动物人间：第二、三话】</title>
+      <link>https://www.bilibili.com/video/BV1Km4y1h7pN</link>
+      <guid isPermaLink="false">bili_47632997-BV1Km4y1h7pN</guid>
+      <pubDate>Wed, 10 May 2023 12:39:58 +0000</pubDate>
+      <description>我曾经，是个人类？！【动物人间：第二、三话】</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1Km4y1h7pN.mp3" length="4903187" type="audio/mpeg"/>
+      <itunes:duration>00:10:13</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1Km4y1h7pN.jpg"/>
     </item>
   </channel>
 </rss>
