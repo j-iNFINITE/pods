@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/47632997?sort_field=pubtime&amp;oid=117681181169855&amp;bvid=BV1TpySz2EE1</link>
     <description>_方水_</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 21:34:35 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 21:37:35 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_47632997.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>_方水_</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1661,6 +1661,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1sv4y1K7YM.mp3" length="5881830" type="audio/mpeg"/>
       <itunes:duration>00:12:15</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1sv4y1K7YM.jpg"/>
+    </item>
+    <item>
+      <title>欢迎来到”民风淳朴“的印斯茅斯，克苏鲁神话《印斯茅斯的阴霾》第一章</title>
+      <link>https://www.bilibili.com/video/BV1Vr4y187GG</link>
+      <guid isPermaLink="false">bili_47632997-BV1Vr4y187GG</guid>
+      <pubDate>Sat, 30 Apr 2022 13:00:00 +0000</pubDate>
+      <description>欢迎来到”民风淳朴“的印斯茅斯，克苏鲁神话《印斯茅斯的阴霾》第一章</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1Vr4y187GG.mp3" length="4676645" type="audio/mpeg"/>
+      <itunes:duration>00:09:45</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1Vr4y187GG.jpg"/>
     </item>
   </channel>
 </rss>
