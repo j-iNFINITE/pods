@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/47632997?sort_field=pubtime&amp;oid=117681181169855&amp;bvid=BV1TpySz2EE1</link>
     <description>_方水_</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 17:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 17:34:51 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_47632997.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>_方水_</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -767,6 +767,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1LH4y1c7aH.mp3" length="3165730" type="audio/mpeg"/>
       <itunes:duration>00:06:36</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1LH4y1c7aH.jpg"/>
+    </item>
+    <item>
+      <title>【伊藤润二系列】鬼巷</title>
+      <link>https://www.bilibili.com/video/BV1of421q7Nn</link>
+      <guid isPermaLink="false">bili_47632997-BV1of421q7Nn</guid>
+      <pubDate>Sat, 20 Jul 2024 11:57:46 +0000</pubDate>
+      <description>【伊藤润二系列】鬼巷</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1of421q7Nn.mp3" length="4660135" type="audio/mpeg"/>
+      <itunes:duration>00:09:42</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1of421q7Nn.jpg"/>
     </item>
   </channel>
 </rss>
