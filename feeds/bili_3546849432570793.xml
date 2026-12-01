@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/3546849432570793?sort_field=pubtime&amp;oid=117591557281284&amp;bvid=BV15eWu65EvJ</link>
     <description>机器商店的员工</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 13:42:25 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 13:43:05 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_3546849432570793.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>机器商店的员工</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -276,6 +276,26 @@ www.reddit.com/r/nosleep/comments/1jud6nt/i_grew_up_on_an_island_with_one_rule_n
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_3546849432570793/BV1jBEA6SEVu.mp3" length="23395992" type="audio/mpeg"/>
       <itunes:duration>00:48:44</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_3546849432570793/BV1jBEA6SEVu.jpg"/>
+    </item>
+    <item>
+      <title>那次森林搜救行动中，有些队友消失了。</title>
+      <link>https://www.bilibili.com/video/BV1vhLG6eEKz</link>
+      <guid isPermaLink="false">bili_3546849432570793-BV1vhLG6eEKz</guid>
+      <pubDate>Sat, 16 May 2026 12:23:30 +0000</pubDate>
+      <description>有改编，与原文有一定情节差异。
+
+本期主角误入和往期某故事主角相同的异常地带，你发现了吗？
+
+原贴地址：www.reddit.com/r/nosleep/comments/1r8l75o/i_was_part_of_a_search_team_looking_for_missing/
+
+原作者：bastard_vampire
+
+部分bgm来自：Artlist.io
+
+部分素材图片来自：Pexels.com</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_3546849432570793/BV1vhLG6eEKz.mp3" length="23115123" type="audio/mpeg"/>
+      <itunes:duration>00:48:09</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_3546849432570793/BV1vhLG6eEKz.jpg"/>
     </item>
   </channel>
 </rss>
