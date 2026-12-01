@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 02:18:42 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 02:19:49 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2615,6 +2615,30 @@ BGM：0:26 Hans Zimmer - Aria da Capo
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1im421576T.mp3" length="12674302" type="audio/mpeg"/>
       <itunes:duration>00:26:24</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1im421576T.jpg"/>
+    </item>
+    <item>
+      <title>日本なつのさん系列怪谈《女孩与飞碟》</title>
+      <link>https://www.bilibili.com/video/BV1VD421G7T9</link>
+      <guid isPermaLink="false">bili_96609715-BV1VD421G7T9</guid>
+      <pubDate>Wed, 29 May 2024 13:00:00 +0000</pubDate>
+      <description>原文：夏https://nazolog.com/blog-entry-5205.html
+冬https://nazolog.com/blog-entry-5206.html
+翻译、播讲：小黑屋的貘
+BGM:0:17 贵族乐团 - 藤本先生
+2:44 増田俊郎 - 立ち退き→公園ベンチ→廃神社
+4:30 ヘクとパスカル - fish in the pool ・花屋敷
+9:29 Edo Notarloberti - Mon Reve le 31 Mars
+13:28 V.A. - 悠久の月
+15:46 38BEETS - さくらの季節
+18:22 横山克 - 私の嘘～
+19:33 ねこバナナ - かそせかい
+22:50 Abel Korzeniowski - Revolving Door
+28:24 梶浦由記 – Incertus
+30:34 池田綾子 - 河
+33:53 横山克 - ウソとホント</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1VD421G7T9.mp3" length="17373208" type="audio/mpeg"/>
+      <itunes:duration>00:36:12</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1VD421G7T9.jpg"/>
     </item>
   </channel>
 </rss>
