@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 03:06:26 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 03:10:28 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -3013,33 +3013,27 @@ BGM：0:12 Dan Salvato - Just Monika
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1WS421P7Ec.jpg"/>
     </item>
     <item>
-      <title>国产鬼故事-2002年天涯莲蓬鬼话神作-《一封家书》P2-小僧</title>
-      <link>https://www.bilibili.com/video/BV11j421U755</link>
-      <guid isPermaLink="false">bili_96609715-BV11j421U755</guid>
-      <pubDate>Sun, 03 Mar 2024 13:00:00 +0000</pubDate>
+      <title>国产鬼故事-2002年天涯莲蓬鬼话神作-《一封家书》P1-小僧</title>
+      <link>https://www.bilibili.com/video/BV1iu4m1c7zi</link>
+      <guid isPermaLink="false">bili_96609715-BV1iu4m1c7zi</guid>
+      <pubDate>Wed, 28 Feb 2024 13:00:00 +0000</pubDate>
       <description>作者：小僧
-BGM：0:11 Proyecto Oniric - Hidden Track G324
-2:33 川井憲次 - 犯人の苦悩
-4:07 大久保薫 - 波紋
-4:43 Christopher Young - Silent Screams
-6:28 金俊成 - 무서운 개
-7:49 Two Steps From Hell - Burn Baby (No Piano) 
-9:32 ANANT-GARDE EYES - siren
-11:44 李秉佑 - 혼돈(Chaos) 
-13:29 秋山裕和,むにょっ - 前往恐怖的邀请
-15:29 Benjamin Wallfisch - Come Join The Clown, Eds
-17:12 ARTERY VEIN - 不稳 A Ver
-18:52 佐藤史朗 - The Grudge That Transmigrates 転生する怨念
-22:21 Proyecto Oniric - La Chambre de la Tristesse
-25:36 Gothic Storm - Sleeping Devil
-29:39 The Industrialism - Plicking Myself
-31:43 藤史朗 - It Does Not End The Tragedy 终わりなき惨剧
-33:37 高梨康治 - 恐 ~osore~
-35:25 藤史朗 - The Spectacle Is Repeated 反復される光景～理佳が宿していた暗がり
-38:34 Samuel Laflamme - Female Ward</description>
-      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV11j421U755.mp3" length="19423924" type="audio/mpeg"/>
-      <itunes:duration>00:40:28</itunes:duration>
-      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV11j421U755.jpg"/>
+BGM：0:16 植松伸夫,福井健一郎 - Sign
+2:57 MOSAIC.WAV - 記憶の中の間違った景色
+5:59 Claustrophobia - Intro
+8:40 MOSAIC.WAV - 不吉な夢を見る
+11:25 佐藤史朗 - The Spectacle Is Repeated 反復される光景～理佳が宿していた暗がり
+13:55 根岸貴幸 - カードの気配
+16:16 Joseph Bishara - Void Figure 7 (ch2)
+18:40 川井憲次 - 疑惑
+20:35 川井憲次 - 痕跡
+24:02 张英奎 - Silence I
+26:21 Samuel Laflamme - Hide You in Ezekiel’s Blood
+28:01 佐藤史朗 - The Shadow 小さな潜む影
+32:51 Rockid Lee - 不要害怕</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1iu4m1c7zi.mp3" length="16722653" type="audio/mpeg"/>
+      <itunes:duration>00:34:50</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1iu4m1c7zi.jpg"/>
     </item>
   </channel>
 </rss>
