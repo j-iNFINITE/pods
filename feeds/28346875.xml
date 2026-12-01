@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 22:44:27 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 22:48:50 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -431,6 +431,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1y8Vh6cEYf.mp3" length="24447786" type="audio/mpeg"/>
       <itunes:duration>00:50:56</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1y8Vh6cEYf.jpg"/>
+    </item>
+    <item>
+      <title>【直播回放】带派！深夜情感电台，无数暖心 2026年05月29日18点场 p01 0-带派！深夜情感电台，无数暖心</title>
+      <link>https://www.bilibili.com/video/BV1hqVa65EPc</link>
+      <guid isPermaLink="false">28346875-BV1hqVa65EPc</guid>
+      <pubDate>Fri, 29 May 2026 15:34:20 +0000</pubDate>
+      <description>【直播回放】带派！深夜情感电台，无数暖心 2026年05月29日18点场 p01 0-带派！深夜情感电台，无数暖心</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1hqVa65EPc.mp3" length="57680557" type="audio/mpeg"/>
+      <itunes:duration>02:00:10</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1hqVa65EPc.jpg"/>
     </item>
     <item>
       <title>【道听途说176上】潭边中下的李子树害死了我的朋友，至今无法解脱，一个被吊在树上，一个被缠在树下，远处站着我——</title>
