@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 00:22:46 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:25:43 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1615,6 +1615,26 @@ BGM：0:30 Anthony Caruso - The Capitol
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1wxP7e9ETW.mp3" length="17121387" type="audio/mpeg"/>
       <itunes:duration>00:35:40</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1wxP7e9ETW.jpg"/>
+    </item>
+    <item>
+      <title>DeepSeek改编聊斋最恐怖故事——《尸变·窒息之夜》</title>
+      <link>https://www.bilibili.com/video/BV1jSA6ekEr3</link>
+      <guid isPermaLink="false">bili_96609715-BV1jSA6ekEr3</guid>
+      <pubDate>Wed, 19 Feb 2025 13:00:00 +0000</pubDate>
+      <description>BGM：0:16 増田俊郎 - 異変
+5:16 张英奎 - Silence I
+6:39 张英奎 - Silence III
+8:45 Lacrimosa-Jason Graves-Dead Space 2 Collector
+10:02 川井憲次 - bride oF death
+12:05 神前暁 - 数千回以上の思考
+13:53 Cedric Mevrel - Dark Corners of the Earth
+14:30 岡部啓一 - 沈痛ノ色
+17:32 冷水ひとみ - 屍人ノ巣I
+21:55 Rockid Lee - 庙宇
+29:25 和田薫 - ばらばらの念珠</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1jSA6ekEr3.mp3" length="14576433" type="audio/mpeg"/>
+      <itunes:duration>00:30:22</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1jSA6ekEr3.jpg"/>
     </item>
   </channel>
 </rss>
