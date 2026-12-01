@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/47632997?sort_field=pubtime&amp;oid=117681181169855&amp;bvid=BV1TpySz2EE1</link>
     <description>_方水_</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 19:57:34 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 20:00:48 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_47632997.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>_方水_</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1373,6 +1373,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1KT411m7zc.mp3" length="4909038" type="audio/mpeg"/>
       <itunes:duration>00:10:14</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1KT411m7zc.jpg"/>
+    </item>
+    <item>
+      <title>【伊藤润二】富江·地下室（3/20）</title>
+      <link>https://www.bilibili.com/video/BV1y3411o7Qc</link>
+      <guid isPermaLink="false">bili_47632997-BV1y3411o7Qc</guid>
+      <pubDate>Thu, 12 Jan 2023 11:51:18 +0000</pubDate>
+      <description>-</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1y3411o7Qc.mp3" length="4388462" type="audio/mpeg"/>
+      <itunes:duration>00:09:09</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1y3411o7Qc.jpg"/>
     </item>
   </channel>
 </rss>
