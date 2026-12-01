@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/47632997?sort_field=pubtime&amp;oid=117681181169855&amp;bvid=BV1TpySz2EE1</link>
     <description>_方水_</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 21:29:16 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 21:32:35 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_47632997.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>_方水_</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1631,6 +1631,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1Xv4y1c7zi.mp3" length="5374846" type="audio/mpeg"/>
       <itunes:duration>00:11:12</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1Xv4y1c7zi.jpg"/>
+    </item>
+    <item>
+      <title>鬼影初现，克苏鲁神话《印斯茅斯的阴霾》 第四章</title>
+      <link>https://www.bilibili.com/video/BV1d34y177eS</link>
+      <guid isPermaLink="false">bili_47632997-BV1d34y177eS</guid>
+      <pubDate>Tue, 17 May 2022 12:35:55 +0000</pubDate>
+      <description>鬼影初现，克苏鲁神话《印斯茅斯的阴霾》 第四章</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1d34y177eS.mp3" length="5856126" type="audio/mpeg"/>
+      <itunes:duration>00:12:12</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1d34y177eS.jpg"/>
     </item>
   </channel>
 </rss>
