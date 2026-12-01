@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/47632997?sort_field=pubtime&amp;oid=117681181169855&amp;bvid=BV1TpySz2EE1</link>
     <description>_方水_</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 19:51:46 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 19:52:32 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_47632997.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>_方水_</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1343,6 +1343,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1p84y1L7n6.mp3" length="3270847" type="audio/mpeg"/>
       <itunes:duration>00:06:49</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1p84y1L7n6.jpg"/>
+    </item>
+    <item>
+      <title>【伊藤润二】富江·鬼屋（6/20）</title>
+      <link>https://www.bilibili.com/video/BV1vd4y1574J</link>
+      <guid isPermaLink="false">bili_47632997-BV1vd4y1574J</guid>
+      <pubDate>Sat, 21 Jan 2023 12:06:47 +0000</pubDate>
+      <description>-</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1vd4y1574J.mp3" length="3361327" type="audio/mpeg"/>
+      <itunes:duration>00:07:00</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1vd4y1574J.jpg"/>
     </item>
   </channel>
 </rss>
