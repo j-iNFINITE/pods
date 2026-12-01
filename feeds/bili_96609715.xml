@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 02:44:39 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 02:45:40 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2910,6 +2910,21 @@ BGM：2:18 岡部啓一,J&amp;#39;Nique Nicole - 意味／無／ジュニーク�
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1nJ4m1L7hw.mp3" length="9595404" type="audio/mpeg"/>
       <itunes:duration>00:19:59</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1nJ4m1L7hw.jpg"/>
+    </item>
+    <item>
+      <title>一位医生听众的投稿 | 他们为什么盯着它看？死亡究竟是什么味道的？</title>
+      <link>https://www.bilibili.com/video/BV1yz421Z7Sn</link>
+      <guid isPermaLink="false">bili_96609715-BV1yz421Z7Sn</guid>
+      <pubDate>Sun, 24 Mar 2024 13:00:00 +0000</pubDate>
+      <description>本篇由@farmerking 原创提供，感谢！
+BGM：0:16 加古隆 - 财前のテーマ - はずむ心
+1:28 hideyuki hashimoto - mure (reprise)
+6:50 Arkadiusz Reikowski - The Office
+9:00 Caul – Lysis
+16:28 井筒昭雄 - 困惑する肖像画</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1yz421Z7Sn.mp3" length="9568655" type="audio/mpeg"/>
+      <itunes:duration>00:19:56</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1yz421Z7Sn.jpg"/>
     </item>
   </channel>
 </rss>
