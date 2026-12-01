@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/47632997?sort_field=pubtime&amp;oid=117681181169855&amp;bvid=BV1TpySz2EE1</link>
     <description>_方水_</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 16:24:53 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 16:27:34 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_47632997.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>_方水_</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -475,6 +475,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1pVR6YZEV1.mp3" length="4102160" type="audio/mpeg"/>
       <itunes:duration>00:08:33</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1pVR6YZEV1.jpg"/>
+    </item>
+    <item>
+      <title>【伊藤润二系列】记忆</title>
+      <link>https://www.bilibili.com/video/BV1tKZKYjEjA</link>
+      <guid isPermaLink="false">bili_47632997-BV1tKZKYjEjA</guid>
+      <pubDate>Thu, 27 Mar 2025 12:00:00 +0000</pubDate>
+      <description>【伊藤润二系列】记忆</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1tKZKYjEjA.mp3" length="3816694" type="audio/mpeg"/>
+      <itunes:duration>00:07:57</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1tKZKYjEjA.jpg"/>
     </item>
   </channel>
 </rss>
