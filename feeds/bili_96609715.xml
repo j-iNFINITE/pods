@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 12:54:35 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 12:55:36 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -5970,6 +5970,17 @@ https://www.reddit.com/r/nosleep/comments/3wzj25/dads_tapes_the_child_star/
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1U3411i75k.mp3" length="14705157" type="audio/mpeg"/>
       <itunes:duration>00:30:38</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1U3411i75k.jpg"/>
+    </item>
+    <item>
+      <title>Reddit恐怖故事《笔友》P3《小盒子》</title>
+      <link>https://www.bilibili.com/video/BV1mq4y1U7AH</link>
+      <guid isPermaLink="false">bili_96609715-BV1mq4y1U7AH</guid>
+      <pubDate>Fri, 03 Sep 2021 10:11:04 +0000</pubDate>
+      <description>原文来自Reddit nosleep专区，原作名《Penpal》，作者1000Vultures.
+本人翻译录制及剪辑制作，喜欢请给予鼓励，感谢！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1mq4y1U7AH.mp3" length="17658039" type="audio/mpeg"/>
+      <itunes:duration>00:36:47</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1mq4y1U7AH.jpg"/>
     </item>
   </channel>
 </rss>
