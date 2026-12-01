@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/47632997?sort_field=pubtime&amp;oid=117681181169855&amp;bvid=BV1TpySz2EE1</link>
     <description>_方水_</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 14:04:25 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 14:07:50 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_47632997.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>_方水_</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -24,6 +24,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1TpySz2EE1.mp3" length="13203012" type="audio/mpeg"/>
       <itunes:duration>00:27:30</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1TpySz2EE1.jpg"/>
+    </item>
+    <item>
+      <title>【伊藤润二系列】铜像</title>
+      <link>https://www.bilibili.com/video/BV13gWB6WE1o</link>
+      <guid isPermaLink="false">bili_47632997-BV13gWB6WE1o</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
+      <description>【伊藤润二系列】铜像</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV13gWB6WE1o.mp3" length="9279838" type="audio/mpeg"/>
+      <itunes:duration>00:19:20</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV13gWB6WE1o.jpg"/>
     </item>
   </channel>
 </rss>
