@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 00:25:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:29:41 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1635,6 +1635,27 @@ BGM：0:30 Anthony Caruso - The Capitol
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1jSA6ekEr3.mp3" length="14576433" type="audio/mpeg"/>
       <itunes:duration>00:30:22</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1jSA6ekEr3.jpg"/>
+    </item>
+    <item>
+      <title>なつのさん系列日本恐怖怪谈《我与康俊的相识》《夜哭岭》</title>
+      <link>https://www.bilibili.com/video/BV1pRKGejEg5</link>
+      <guid isPermaLink="false">bili_96609715-BV1pRKGejEg5</guid>
+      <pubDate>Wed, 12 Feb 2025 13:00:00 +0000</pubDate>
+      <description>原文：https://nazolog.com/blog-entry-5171.html
+https://nazolog.com/blog-entry-5127.html
+BGM：0:32 増田俊郎 - 深淵
+3:01 阿保剛 - SUMO SEAL
+5:35 佐藤史朗 - The Black Shadow 黒い影～覗き込んでいたもの
+8:11 増田俊郎 - 狭間
+11:02 小瀬村晶 - Summer Ghost
+13:31 増田俊郎 - 鈴の雫
+17:33 Tobias Lilja - The Nome in the Attic
+18:39 内山修作,千本木操 - A Strange Pasture
+20:47 栗コーダーカルテット - 第6曲：大そうじ、大みそか
+22:23 Horror Band - Venerdi 13</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1pRKGejEg5.mp3" length="12129700" type="audio/mpeg"/>
+      <itunes:duration>00:25:16</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1pRKGejEg5.jpg"/>
     </item>
   </channel>
 </rss>
