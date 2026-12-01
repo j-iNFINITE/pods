@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 05:42:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 05:43:46 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -3968,6 +3968,16 @@ BGM：1:08 Javier Navarrete - Fiamma&amp;#39;s Theme
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1mG411Z74T.mp3" length="24098380" type="audio/mpeg"/>
       <itunes:duration>00:50:12</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1mG411Z74T.jpg"/>
+    </item>
+    <item>
+      <title>一个居住项目大工程，只需要四个工人？【听众原创恐怖故事】</title>
+      <link>https://www.bilibili.com/video/BV1uP41147fS</link>
+      <guid isPermaLink="false">bili_96609715-BV1uP41147fS</guid>
+      <pubDate>Mon, 14 Aug 2023 13:00:00 +0000</pubDate>
+      <description>本篇由听友@五层芝士 原创提供，感谢！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1uP41147fS.mp3" length="14463167" type="audio/mpeg"/>
+      <itunes:duration>00:30:08</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1uP41147fS.jpg"/>
     </item>
     <item>
       <title>不管面对怎样的恐惧，不要熄灭你的蜡烛【Creepypasta都市传说】</title>
