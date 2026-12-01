@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 00:42:42 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:43:50 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1761,6 +1761,40 @@ BGM：0:11 世间满樱花 - 桜舞い
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV16m6oYBEyB.mp3" length="11268495" type="audio/mpeg"/>
       <itunes:duration>00:23:29</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV16m6oYBEyB.jpg"/>
+    </item>
+    <item>
+      <title>【Reddit恐怖故事】他们确实在北极制作圣诞礼物，但不是我想象中的那样</title>
+      <link>https://www.bilibili.com/video/BV19kCYYvE2Q</link>
+      <guid isPermaLink="false">bili_96609715-BV19kCYYvE2Q</guid>
+      <pubDate>Wed, 25 Dec 2024 12:57:11 +0000</pubDate>
+      <description>封面由@疯狂的小天狼 绘制提供，感谢！
+原文：https://www.reddit.com/r/nosleep/comments/kji60o/im_an_arctic_explorer_and_i_found_an_abandoned/
+作者：Christian Wallis
+出版方：Velox Books
+出版方官网：veloxbooks.com
+BGM：0:47 Marc Streitenfeld – Tempest
+4:12 阿保剛 - DID YOU ENJOY
+6:58 Samuel Laflamme - God Give Me Voice, God Guide My Hand
+7:54 Samuel Laflamme – Explosion
+8:26 Doll Opening-Joseph Bishara
+9:31 London Philharmonic Orchestra - Call of Duty 4 - Modern Warfare Main Menu Theme
+12:16 山岡晃 - Promise(Reprise)
+14:28 山岡晃 - The Tainted Town
+16:22 Marc Streitenfeld - Begin Simulation
+19:42 London Symphony Orchestra,John Hollingsworth - Dance of the Sugar Plum Fairy
+20:25 Marc Streitenfeld - Serpent Skin
+21:59 Marc Streitenfeld - Wolves Extreme
+23:52 Ben Frost - We Don&amp;#39;t Need Other Worlds, We Need Mirrors
+27:50 濱本麻央 - When time stops
+29:34 Marc Streitenfeld - Anything Is Better Than This
+31:14 Michael Wandmacher – Piranha
+32:02 Marc Streitenfeld - Opening Kepler-22b
+33:34 Marc Streitenfeld - It&amp;#39;s the Tree
+35:47 Marc Streitenfeld – Gifts
+36:59 Jingle Bells (Dark Piano Version) - Myuu</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV19kCYYvE2Q.mp3" length="18541194" type="audio/mpeg"/>
+      <itunes:duration>00:38:38</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV19kCYYvE2Q.jpg"/>
     </item>
   </channel>
 </rss>
