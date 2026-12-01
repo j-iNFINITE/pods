@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 01:01:27 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 01:05:04 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1910,6 +1910,30 @@ BGM：0:28 Flint Glass - R&amp;#39;lyeh la morte
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1SXSKYvE9p.mp3" length="18661984" type="audio/mpeg"/>
       <itunes:duration>00:38:53</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1SXSKYvE9p.jpg"/>
+    </item>
+    <item>
+      <title>案发地成为都市传说，试胆后招鬼回家一直敲门--なつのさん系列日本怪谈《叩叩》</title>
+      <link>https://www.bilibili.com/video/BV1ZTUKYGENX</link>
+      <guid isPermaLink="false">bili_96609715-BV1ZTUKYGENX</guid>
+      <pubDate>Wed, 13 Nov 2024 13:00:00 +0000</pubDate>
+      <description>原文：https://nazolog.com/blog-entry-5242.html
+BGM：0:19 Arkadiusz Reikowski - Memories From The Child&amp;#39;s Room
+3:00 阿保剛 - AH TOKYO GENERAL HOSPITAL -another-
+5:57 川井憲次 - 真実
+7:47 伊藤真澄 - 影戯
+11:28 井筒昭雄 - 困惑する肖像画
+14:56 佐藤史朗 - Embryo 胎内に宿したもの
+17:47 増田俊郎 - 暗がり
+19:10 川井憲次 - 黒い涛声
+24:34 Abel Korzeniowski - Revolving Door
+30:21 张卫帆 - Drifting in Water
+32:53 Ben Salisbury; Suvi-Eeva Äikäs - The Wounded Angel
+36:04 Rockid Lee - 妈妈的祝福
+39:00 高梨康治 - Dance of Death
+42:11 増田俊郎 - 「籠のなか」</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1ZTUKYGENX.mp3" length="21335461" type="audio/mpeg"/>
+      <itunes:duration>00:44:27</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1ZTUKYGENX.jpg"/>
     </item>
   </channel>
 </rss>
