@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 10:27:34 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 10:27:58 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -5264,6 +5264,17 @@ pps：龙龙的结巴人设是因为我学不出那么多孩子的声音，给�
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1Ng4y1F7ku.mp3" length="4597442" type="audio/mpeg"/>
       <itunes:duration>00:09:35</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1Ng4y1F7ku.jpg"/>
+    </item>
+    <item>
+      <title>搬到新/旧家后发现隐藏的房间，日本恐怖故事《搬进破烂的家》</title>
+      <link>https://www.bilibili.com/video/BV1ms4y1T7jz</link>
+      <guid isPermaLink="false">bili_96609715-BV1ms4y1T7jz</guid>
+      <pubDate>Sun, 28 May 2023 12:02:20 +0000</pubDate>
+      <description>原文来自occugaku（已殉）。
+早期作品，“汉化”过度，领会精神就好，鞠躬。</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1ms4y1T7jz.mp3" length="10599761" type="audio/mpeg"/>
+      <itunes:duration>00:22:05</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1ms4y1T7jz.jpg"/>
     </item>
   </channel>
 </rss>
