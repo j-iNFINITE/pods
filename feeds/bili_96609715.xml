@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 04:06:25 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 04:10:09 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -3400,6 +3400,30 @@ BGM：3:03 Ludovico Einaudi-Run
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1z94y1P7Xt.mp3" length="22814410" type="audio/mpeg"/>
       <itunes:duration>00:47:32</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1z94y1P7Xt.jpg"/>
+    </item>
+    <item>
+      <title>那，你觉得路的尽头是哪？Reddit悬疑科幻长篇《左右游戏》P9/10</title>
+      <link>https://www.bilibili.com/video/BV1xu4y1V7pr</link>
+      <guid isPermaLink="false">bili_96609715-BV1xu4y1V7pr</guid>
+      <pubDate>Wed, 06 Dec 2023 13:00:00 +0000</pubDate>
+      <description>原文：	https://www.reddit.com/r/nosleep/comments/7q3x6e/has_anyone_heard_of_the_leftright_game_part_9/
+作者：	u/NeonTempo
+翻译、播讲：小黑屋的貘
+BGM：1:08 小林武史 - Letter from mother
+10:28 Samuel Laflamme - Welcome to the Asylum
+11:37 何宇轩 - Sleeping Stardust
+25:33 梅林茂 - Decision
+27:41 末廣健一郎 - 死の啓示
+29:58 MOSAIC.WAV - 記憶の中の間違った景色
+32:35 Brand X Music - Saints and Sinners
+35:24 Brand X Music - Spawn
+40:14 Tony Anderson - Éclosion
+45:25 山岡晃 - Witchcraft
+49:29 佐藤直紀 - Destiny
+52:00 佐藤史朗 - End of Recollection 追憶の果て</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1xu4y1V7pr.mp3" length="25576284" type="audio/mpeg"/>
+      <itunes:duration>00:53:17</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1xu4y1V7pr.jpg"/>
     </item>
   </channel>
 </rss>
