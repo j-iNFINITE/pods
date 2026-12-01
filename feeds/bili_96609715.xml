@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 03:20:39 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 03:21:01 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -3109,6 +3109,25 @@ BGM：0:13 V.A. - 狂父
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1DK4y1i7Cq.mp3" length="7506027" type="audio/mpeg"/>
       <itunes:duration>00:15:38</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1DK4y1i7Cq.jpg"/>
+    </item>
+    <item>
+      <title>Reddit恐怖故事--那条长隧道，漆黑的洞口通向何处？</title>
+      <link>https://www.bilibili.com/video/BV1jw411j7DS</link>
+      <guid isPermaLink="false">bili_96609715-BV1jw411j7DS</guid>
+      <pubDate>Wed, 24 Jan 2024 13:00:00 +0000</pubDate>
+      <description>原文：https://www.reddit.com/r/nosleep/comments/i0mjua/the_long_tunnel/
+作者：Mr. Michael Squid
+翻译、播讲：小黑屋的貘
+BGM：0:20 the tumbled sea - summer vi
+1:54 ねこバナナ - sIGn
+4:07 高梨康治 - 満ちていく暗
+6:22 Ninja Tracks - Lights In The Sky
+8:18 Daniel Licht - Don&amp;#39;t Go In The Basement
+11:32 川井憲次 - 兇悪
+13:54 川井憲次 - 恐怖</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1jw411j7DS.mp3" length="7677327" type="audio/mpeg"/>
+      <itunes:duration>00:16:00</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1jw411j7DS.jpg"/>
     </item>
   </channel>
 </rss>
