@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/1509451666?sort_field=pubtime&amp;oid=116945315696704&amp;bvid=BV1FgKq6XEBe</link>
     <description>黑森林_official</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 13:55:06 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 13:55:37 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_1509451666.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>黑森林_official</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -58,6 +58,34 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_1509451666/BV1uvNH64EZd.mp3" length="5318839" type="audio/mpeg"/>
       <itunes:duration>00:11:05</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_1509451666/BV1uvNH64EZd.jpg"/>
+    </item>
+    <item>
+      <title>「霓虹超梦」日本故事两则；会发出异动的墙；柜中老太；都市传说；民间故事</title>
+      <link>https://www.bilibili.com/video/BV1HThTzSEeC</link>
+      <guid isPermaLink="false">bili_1509451666-BV1HThTzSEeC</guid>
+      <pubDate>Sun, 03 Aug 2025 01:00:00 +0000</pubDate>
+      <description>高桥兼职搬家公司遇到诡异搬家任务，客户家中一面墙竟会呼吸般移动。祥太中古店打工，神秘衣柜木纹似人脸，顾客老太太离奇消失再出现。这些故事背后藏着怎样的秘密？
+
+02:09 “搬家中的失落与希望：高桥和翔太的帮助之旅。”
+
+04:09 迷失之境：高桥与女生的奇怪对话与失踪物品
+
+06:11 奇怪的墙动现象：高桥与女生的恐怖经历
+
+08:11 神秘声音与凸出墙面：高桥和翔太的离奇经历！
+
+10:13 不可思议的木玩：衣柜中的神秘人脸之谜
+
+12:16 神秘老婆婆的木雕面具：翔太的诡异遭遇
+
+14:18 诡异的木柜：老板的离奇经历与恐怖发现
+
+16:19 神秘柜子中的老婆婆脸：不可思议的遭遇让人不寒而栗
+
+18:19 梦里的斥责：一个儿子的遗憾与坚持</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_1509451666/BV1HThTzSEeC.mp3" length="9440962" type="audio/mpeg"/>
+      <itunes:duration>00:19:40</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_1509451666/BV1HThTzSEeC.jpg"/>
     </item>
   </channel>
 </rss>
