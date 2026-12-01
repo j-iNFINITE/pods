@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/47632997?sort_field=pubtime&amp;oid=117681181169855&amp;bvid=BV1TpySz2EE1</link>
     <description>_方水_</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 19:44:31 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 19:48:35 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_47632997.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>_方水_</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1323,6 +1323,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1T54y1K7am.mp3" length="3283587" type="audio/mpeg"/>
       <itunes:duration>00:06:50</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1T54y1K7am.jpg"/>
+    </item>
+    <item>
+      <title>【伊藤润二】恐怖重层</title>
+      <link>https://www.bilibili.com/video/BV1nD4y1T7Zo</link>
+      <guid isPermaLink="false">bili_47632997-BV1nD4y1T7Zo</guid>
+      <pubDate>Sat, 04 Feb 2023 13:27:27 +0000</pubDate>
+      <description>【伊藤润二】恐怖重层</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1nD4y1T7Zo.mp3" length="3827360" type="audio/mpeg"/>
+      <itunes:duration>00:07:58</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1nD4y1T7Zo.jpg"/>
     </item>
   </channel>
 </rss>
