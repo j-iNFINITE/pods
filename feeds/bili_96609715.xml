@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 02:59:26 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 03:02:52 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2992,6 +2992,25 @@ BGM：0:27 深澤秀行 - 影
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV152421T7BY.mp3" length="11375493" type="audio/mpeg"/>
       <itunes:duration>00:23:42</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV152421T7BY.jpg"/>
+    </item>
+    <item>
+      <title>国产鬼故事-2002年天涯莲蓬鬼话神作-《一封家书》P3-小僧</title>
+      <link>https://www.bilibili.com/video/BV1WS421P7Ec</link>
+      <guid isPermaLink="false">bili_96609715-BV1WS421P7Ec</guid>
+      <pubDate>Wed, 06 Mar 2024 13:00:00 +0000</pubDate>
+      <description>作者：小僧
+BGM：0:12 Dan Salvato - Just Monika
+4:02 大谷幸 - 鳴
+7:09 神前暁 - 数千回以上の思考
+8:02 山岡晃 - All
+10:07 Samuel Laflamme - Cannibal Chase
+11:49 佐藤史朗 - The Contagious Dream 伝染していく夢
+15:47 Samuel Laflamme - I Thought We Were All Dead
+19:27 川井憲次 - 痕跡
+21:47 Nate Connelly - Don&amp;#39;t Leave Me Alone</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1WS421P7Ec.mp3" length="12287898" type="audio/mpeg"/>
+      <itunes:duration>00:25:36</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1WS421P7Ec.jpg"/>
     </item>
   </channel>
 </rss>
