@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 11:36:48 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 11:40:15 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -5601,6 +5601,18 @@ P.S.因为我不懂日语，翻译有出入请见谅。最大的bug为，制作�
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1MP4y1X7Rg.mp3" length="12361242" type="audio/mpeg"/>
       <itunes:duration>00:25:45</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1MP4y1X7Rg.jpg"/>
+    </item>
+    <item>
+      <title>Reddit恐怖小说《博拉斯卡》第一集</title>
+      <link>https://www.bilibili.com/video/BV1je411P72G</link>
+      <guid isPermaLink="false">bili_96609715-BV1je411P72G</guid>
+      <pubDate>Fri, 09 Dec 2022 16:10:42 +0000</pubDate>
+      <description>翻译、播讲、制作——小黑屋的貘
+原文地址：https://www.reddit.com/r/nosleep/comments/3e2zje/borrasca/
+原文作者：The_Dalek_Emperor</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1je411P72G.mp3" length="13665492" type="audio/mpeg"/>
+      <itunes:duration>00:28:28</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1je411P72G.jpg"/>
     </item>
   </channel>
 </rss>
