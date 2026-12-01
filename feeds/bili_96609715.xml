@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 07:10:38 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 07:14:13 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4393,6 +4393,19 @@ https://udosia.wordpress.com/
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1UV411T7dx.mp3" length="18946197" type="audio/mpeg"/>
       <itunes:duration>00:39:28</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1UV411T7dx.jpg"/>
+    </item>
+    <item>
+      <title>一颗会冒出水来的奇异石头带来的一段奇妙邂逅--日本奇幻微恐短篇集『夜行堂奇谭』--《水石证本》</title>
+      <link>https://www.bilibili.com/video/BV1gu411L7QZ</link>
+      <guid isPermaLink="false">bili_96609715-BV1gu411L7QZ</guid>
+      <pubDate>Sat, 15 Jul 2023 12:00:00 +0000</pubDate>
+      <description>原文：https://kowabana.jp/stories/30188
+作者：嗣人
+翻译：revolute
+播讲：小黑屋的貘</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1gu411L7QZ.mp3" length="13986485" type="audio/mpeg"/>
+      <itunes:duration>00:29:08</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1gu411L7QZ.jpg"/>
     </item>
     <item>
       <title>【Reddit-nosleep】天文学家管月球上并不存在的疑似海洋区域叫做“玛利亚”，但对于我，它还有其他的意义--《月亮上的玛利亚》</title>
