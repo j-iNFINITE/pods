@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 00:42:10 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:42:42 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1730,6 +1730,37 @@ BGM：0:40 Georges Delerue - Chopin Prelude in E minor op 28 no.4
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1QNrXYyEQj.mp3" length="13542820" type="audio/mpeg"/>
       <itunes:duration>00:28:13</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1QNrXYyEQj.jpg"/>
+    </item>
+    <item>
+      <title>日本细思恐极短篇恐怖故事5则</title>
+      <link>https://www.bilibili.com/video/BV16m6oYBEyB</link>
+      <guid isPermaLink="false">bili_96609715-BV16m6oYBEyB</guid>
+      <pubDate>Wed, 01 Jan 2025 13:00:00 +0000</pubDate>
+      <description>原文：https://fumibako.com/kowai/story/1/407.html
+https://fumibako.com/kowai/story/1/441.html
+https://fumibako.com/kowai/story/1/818.html
+https://fumibako.com/kowai/story/1/865.html
+https://fumibako.com/kowai/story/2/1405.html
+BGM：0:11 世间满樱花 - 桜舞い
+1:55 佐藤史朗 - Gloom 伽椰子テーマ～暗がりにいたもの
+2:37 Danny Bensi,Saunder Jurriaans - Face Cloth
+4:10 神前暁 - 怪谈の恐怖
+5:09 Joseph Bishara - Hallway Twins
+6:27 Arkadiusz Reikowski – Scrapes
+7:45 川井憲次 - 変化
+9:31 新田高史 – Enigma
+10:47 Christopher Young - Silent Screams
+12:01 张卫帆 - The Beginning of the End
+12:53 佐藤史朗 - Distant Trace 遠い面影～ねじれた時空間
+14:19 川井憲次 - 祟り
+16:43 濱本麻央 - 絶望
+18:08 阿保剛 - ONLINE NOW
+19:50 増田俊郎 - 雷の袂
+22:36 梶浦由記 - 空の境界 Vol.7 殺人考察(後) - M13
+23:05 Horror By Design 2-Two steps from hell</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV16m6oYBEyB.mp3" length="11268495" type="audio/mpeg"/>
+      <itunes:duration>00:23:29</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV16m6oYBEyB.jpg"/>
     </item>
   </channel>
 </rss>
