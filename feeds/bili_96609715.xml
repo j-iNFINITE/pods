@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 09:51:03 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 09:51:45 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -5124,6 +5124,16 @@ pps：龙龙的结巴人设是因为我学不出那么多孩子的声音，给�
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1Th4y1X7cy.mp3" length="9228220" type="audio/mpeg"/>
       <itunes:duration>00:19:13</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1Th4y1X7cy.jpg"/>
+    </item>
+    <item>
+      <title>你了解你的邻居吗？或许分隔你们的并不是那面看得见的墙...国产恐怖故事《楼上楼下》</title>
+      <link>https://www.bilibili.com/video/BV1Fc411g7RF</link>
+      <guid isPermaLink="false">bili_96609715-BV1Fc411g7RF</guid>
+      <pubDate>Sun, 11 Jun 2023 14:33:08 +0000</pubDate>
+      <description>本故事由听友@五层芝士 原创提供，感谢！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1Fc411g7RF.mp3" length="16766540" type="audio/mpeg"/>
+      <itunes:duration>00:34:56</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1Fc411g7RF.jpg"/>
     </item>
   </channel>
 </rss>
