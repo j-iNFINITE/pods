@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 01:38:02 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 01:39:36 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2282,6 +2282,22 @@ BGM：0:31 Ben Salisbury; Suvi-Eeva Äikäs - Somewhere In Space Hangs My Heart
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1vm42137vT.mp3" length="8486769" type="audio/mpeg"/>
       <itunes:duration>00:17:41</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1vm42137vT.jpg"/>
+    </item>
+    <item>
+      <title>黑门又追踪了另一个小伙伴，它打开了--Reddit都市传说《七扇门》P2</title>
+      <link>https://www.bilibili.com/video/BV1jx4y1s7r3</link>
+      <guid isPermaLink="false">bili_96609715-BV1jx4y1s7r3</guid>
+      <pubDate>Sun, 04 Aug 2024 13:00:00 +0000</pubDate>
+      <description>原文：https://www.reddit.com/r/nosleep/comments/4rtg67/playing_the_game_of_seven_doors/
+作者：shortCakeSlayer
+BGM：0:22 Ben Salisbury; Suvi-Eeva Äikäs - She Tricks Me
+3:30 北村友香 – Tunnels
+6:06 阿保剛 - VIEWPOINT -jingle-
+7:06 Samuel Laflamme - That Lake Is Wrong
+9:31 Mark Mancina - Faerie Forest</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1jx4y1s7r3.mp3" length="5863858" type="audio/mpeg"/>
+      <itunes:duration>00:12:13</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1jx4y1s7r3.jpg"/>
     </item>
   </channel>
 </rss>
