@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 01:23:42 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 01:26:40 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2165,6 +2165,26 @@ BGM：1:01 Six&amp;#39;s Theme, Pt. I-Tobias Lilja
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1atH8eQEov.mp3" length="14057747" type="audio/mpeg"/>
       <itunes:duration>00:29:17</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1atH8eQEov.jpg"/>
+    </item>
+    <item>
+      <title>在这片森林里待了1 2 3...数不清多少年，我终于又看到人了--听众原创《胀胀》</title>
+      <link>https://www.bilibili.com/video/BV15z421v7ge</link>
+      <guid isPermaLink="false">bili_96609715-BV15z421v7ge</guid>
+      <pubDate>Wed, 28 Aug 2024 13:00:00 +0000</pubDate>
+      <description>本篇由@farmerking 原创提供，感谢！
+BGM：0:17 Ninja Tracks – Consequence
+2:22 Calvaria - Epilogue (inst)
+5:21 Caleb Bryant – Pacifica
+8:12 the tumbled sea - summer vi
+10:12 张英奎 - Elevator III
+11:39 阿保剛 - THE THIRD MELT
+14:54 Ben Salisbury; Suvi-Eeva Äikäs - She Tricks Me
+17:09 梶浦由記 - Puella in somnio
+19:05 柚楽弥衣 - 奉神御詠歌 (Ondes Martenot Edit.)
+21:24 岡部啓一 - 沈痛ノ色</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV15z421v7ge.mp3" length="11766904" type="audio/mpeg"/>
+      <itunes:duration>00:24:31</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV15z421v7ge.jpg"/>
     </item>
   </channel>
 </rss>
