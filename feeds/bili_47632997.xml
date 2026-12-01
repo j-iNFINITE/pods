@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/47632997?sort_field=pubtime&amp;oid=117681181169855&amp;bvid=BV1TpySz2EE1</link>
     <description>_方水_</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 20:57:03 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 20:58:44 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_47632997.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>_方水_</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1535,6 +1535,18 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1td4y1C7aZ.mp3" length="8209445" type="audio/mpeg"/>
       <itunes:duration>00:17:06</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1td4y1C7aZ.jpg"/>
+    </item>
+    <item>
+      <title>南极冒险，噩梦伊始 | 克苏鲁神话经典之作《疯狂山脉》第一期</title>
+      <link>https://www.bilibili.com/video/BV1Qg411z7RT</link>
+      <guid isPermaLink="false">bili_47632997-BV1Qg411z7RT</guid>
+      <pubDate>Mon, 31 Oct 2022 11:30:00 +0000</pubDate>
+      <description>原著：At the Mountains of Madness
+作者：H. P. Lovecraft 
+漫画：田辺剛</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1Qg411z7RT.mp3" length="10169882" type="audio/mpeg"/>
+      <itunes:duration>00:21:11</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1Qg411z7RT.jpg"/>
     </item>
   </channel>
 </rss>
