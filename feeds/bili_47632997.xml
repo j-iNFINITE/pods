@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/47632997?sort_field=pubtime&amp;oid=117681181169855&amp;bvid=BV1TpySz2EE1</link>
     <description>_方水_</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 14:07:50 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 14:11:10 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_47632997.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>_方水_</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -34,6 +34,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV13gWB6WE1o.mp3" length="9279838" type="audio/mpeg"/>
       <itunes:duration>00:19:20</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV13gWB6WE1o.jpg"/>
+    </item>
+    <item>
+      <title>【伊藤润二系列】泥土深处</title>
+      <link>https://www.bilibili.com/video/BV1hh4G69ECE</link>
+      <guid isPermaLink="false">bili_47632997-BV1hh4G69ECE</guid>
+      <pubDate>Wed, 04 Nov 2026 12:00:00 +0000</pubDate>
+      <description>【伊藤润二系列】泥土深处</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1hh4G69ECE.mp3" length="3378464" type="audio/mpeg"/>
+      <itunes:duration>00:07:02</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1hh4G69ECE.jpg"/>
     </item>
   </channel>
 </rss>
