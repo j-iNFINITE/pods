@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 03:21:01 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 03:21:27 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -3040,6 +3040,29 @@ BGM：0:11 Proyecto Oniric - Hidden Track G324
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV11j421U755.mp3" length="19423924" type="audio/mpeg"/>
       <itunes:duration>00:40:28</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV11j421U755.jpg"/>
+    </item>
+    <item>
+      <title>国产鬼故事-2002年天涯莲蓬鬼话神作-《一封家书》P1-小僧</title>
+      <link>https://www.bilibili.com/video/BV1iu4m1c7zi</link>
+      <guid isPermaLink="false">bili_96609715-BV1iu4m1c7zi</guid>
+      <pubDate>Wed, 28 Feb 2024 13:00:00 +0000</pubDate>
+      <description>作者：小僧
+BGM：0:16 植松伸夫,福井健一郎 - Sign
+2:57 MOSAIC.WAV - 記憶の中の間違った景色
+5:59 Claustrophobia - Intro
+8:40 MOSAIC.WAV - 不吉な夢を見る
+11:25 佐藤史朗 - The Spectacle Is Repeated 反復される光景～理佳が宿していた暗がり
+13:55 根岸貴幸 - カードの気配
+16:16 Joseph Bishara - Void Figure 7 (ch2)
+18:40 川井憲次 - 疑惑
+20:35 川井憲次 - 痕跡
+24:02 张英奎 - Silence I
+26:21 Samuel Laflamme - Hide You in Ezekiel’s Blood
+28:01 佐藤史朗 - The Shadow 小さな潜む影
+32:51 Rockid Lee - 不要害怕</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1iu4m1c7zi.mp3" length="16722653" type="audio/mpeg"/>
+      <itunes:duration>00:34:50</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1iu4m1c7zi.jpg"/>
     </item>
     <item>
       <title>关于大家想知道的小黑屋的貘的小黑屋</title>
