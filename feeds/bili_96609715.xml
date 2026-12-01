@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 06:49:10 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 06:49:54 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4320,6 +4320,19 @@ https://udosia.wordpress.com/
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1Yk4y1G7bg.mp3" length="55713649" type="audio/mpeg"/>
       <itunes:duration>01:56:04</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1Yk4y1G7bg.jpg"/>
+    </item>
+    <item>
+      <title>男子参观美轮美奂的夜间祭典却误入异界市集--日本奇幻微恐短篇集『夜行堂奇谭』--《宵暗白秋》</title>
+      <link>https://www.bilibili.com/video/BV1rk4y157tR</link>
+      <guid isPermaLink="false">bili_96609715-BV1rk4y157tR</guid>
+      <pubDate>Wed, 19 Jul 2023 10:15:32 +0000</pubDate>
+      <description>原文：https://kowabana.jp/stories/31932
+作者：嗣人
+翻译：revolute
+演播：小黑屋的貘</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1rk4y157tR.mp3" length="11553118" type="audio/mpeg"/>
+      <itunes:duration>00:24:04</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1rk4y157tR.jpg"/>
     </item>
   </channel>
 </rss>
