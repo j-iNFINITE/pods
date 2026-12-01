@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/3546849432570793?sort_field=pubtime&amp;oid=117591557281284&amp;bvid=BV15eWu65EvJ</link>
     <description>机器商店的员工</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 13:21:19 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 13:24:38 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_3546849432570793.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>机器商店的员工</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -101,6 +101,23 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_3546849432570793/BV1N7Yx6YEvf.mp3" length="16596841" type="audio/mpeg"/>
       <itunes:duration>00:34:35</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_3546849432570793/BV1N7Yx6YEvf.jpg"/>
+    </item>
+    <item>
+      <title>森林深处有座电话亭，它能打给任何人。</title>
+      <link>https://www.bilibili.com/video/BV1EVtT6REvs</link>
+      <guid isPermaLink="false">bili_3546849432570793-BV1EVtT6REvs</guid>
+      <pubDate>Sat, 29 Aug 2026 10:00:00 +0000</pubDate>
+      <description>有较大程度改编。
+
+原贴地址：
+www.reddit.com/r/nosleep/comments/1r2gybn/our_town_has_an_old_phone_booth_that_lets_you/
+
+部分bgm来自：Artlist.io
+
+部分素材图片来自：Pexels.com</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_3546849432570793/BV1EVtT6REvs.mp3" length="10705706" type="audio/mpeg"/>
+      <itunes:duration>00:22:18</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_3546849432570793/BV1EVtT6REvs.jpg"/>
     </item>
   </channel>
 </rss>
