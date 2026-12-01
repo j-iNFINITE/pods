@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 07:49:35 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 07:50:54 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4637,6 +4637,19 @@ pps：龙龙的结巴人设是因为我学不出那么多孩子的声音，给�
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1TV4y1h7AM.mp3" length="5928851" type="audio/mpeg"/>
       <itunes:duration>00:12:21</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1TV4y1h7AM.jpg"/>
+    </item>
+    <item>
+      <title>【Reddit-nosleep都市传说】我想帮助他们，谁来帮帮我？</title>
+      <link>https://www.bilibili.com/video/BV1aa4y1F726</link>
+      <guid isPermaLink="false">bili_96609715-BV1aa4y1F726</guid>
+      <pubDate>Sat, 08 Jul 2023 13:40:52 +0000</pubDate>
+      <description>https://vanish.harrisonprince.com/page/3
+原文：https://www.reddit.com/r/nosleep/comments/a34lsi/a_darkweb_site_vanished_and_its_my_fault/
+作者：vanishing_darkweb
+翻译、播讲：小黑屋的貘</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1aa4y1F726.mp3" length="15870018" type="audio/mpeg"/>
+      <itunes:duration>00:33:04</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1aa4y1F726.jpg"/>
     </item>
   </channel>
 </rss>
