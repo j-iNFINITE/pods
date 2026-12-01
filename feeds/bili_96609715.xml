@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 07:20:36 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 07:23:40 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4456,6 +4456,19 @@ https://udosia.wordpress.com/
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV11V4y1b7pa.mp3" length="5506511" type="audio/mpeg"/>
       <itunes:duration>00:11:28</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV11V4y1b7pa.jpg"/>
+    </item>
+    <item>
+      <title>你可有过被护身符庇佑的经历？--日本奇幻微恐短篇集『夜行堂奇谭』--《旬秋狐谭》</title>
+      <link>https://www.bilibili.com/video/BV1Xz4y177kr</link>
+      <guid isPermaLink="false">bili_96609715-BV1Xz4y177kr</guid>
+      <pubDate>Thu, 13 Jul 2023 12:00:00 +0000</pubDate>
+      <description>原文：https://kowabana.jp/stories/27171
+作者：嗣人
+翻译：revolute
+演播：小黑屋的貘</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1Xz4y177kr.mp3" length="10159441" type="audio/mpeg"/>
+      <itunes:duration>00:21:10</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1Xz4y177kr.jpg"/>
     </item>
   </channel>
 </rss>
