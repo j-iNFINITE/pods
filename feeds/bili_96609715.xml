@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 00:16:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:17:45 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1528,6 +1528,32 @@ BGM：0:38 Eric Christian - Valse Sentimentale No. 2
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1i1QRYHENp.mp3" length="13274699" type="audio/mpeg"/>
       <itunes:duration>00:27:39</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1i1QRYHENp.jpg"/>
+    </item>
+    <item>
+      <title>CreepyPasta心理恐怖高分佳作--无止无休·直至死亡·无限循环【上集】（不算恐怖，较为压抑，请斟酌心理状态后收听）</title>
+      <link>https://www.bilibili.com/video/BV1tcQHYVEsS</link>
+      <guid isPermaLink="false">bili_96609715-BV1tcQHYVEsS</guid>
+      <pubDate>Wed, 12 Mar 2025 13:00:00 +0000</pubDate>
+      <description>原文：https://creepypasta.fandom.com/wiki/Ad_Nauseam,_Ad_Mortem,_Ad_Infinitum
+作者：EmpyrealInvective
+BGM：0:28 Gustavo Santaolalla - Left Behind (Together)
+3:56 张卫帆 – Denial
+5:36 Arkadiusz Reikowski - I Can Hear The Crying
+7:54 张英奎 - Silence II
+9:55 张卫帆 - An Ordinary Day
+10:36 梶浦由記 – despair
+13:03 Jessica Curry - The New Century
+15:12 Ben Salisbury; Suvi-Eeva Äikäs - Jo&amp;#39;s Theme Reprise
+17:45 Gustavo Santaolalla - Vanishing Grace (Innocence)
+19:03 Jon Ekstrand - Like a Bird
+21:33 张卫帆 – Nirvana
+23:33 Ben Salisbury; Suvi-Eeva Äikäs - A Trail Of Beads
+25:45 Gustavo Santaolalla - Forgotten Memories
+27:18 Marc Streitenfeld - Marcus Rises
+28:33 Daniel Licht - Don&amp;#39;t Be Sorry</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1tcQHYVEsS.mp3" length="15215911" type="audio/mpeg"/>
+      <itunes:duration>00:31:42</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1tcQHYVEsS.jpg"/>
     </item>
   </channel>
 </rss>
