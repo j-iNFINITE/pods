@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 04:15:49 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 04:17:54 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -3475,6 +3475,36 @@ BGM：0:56 Javier Navarrete - Fiamma&amp;#39;s Theme
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1Bu4y1P7JB.mp3" length="20266321" type="audio/mpeg"/>
       <itunes:duration>00:42:13</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1Bu4y1P7JB.jpg"/>
+    </item>
+    <item>
+      <title>几天前射出的子弹在几天后击中了某人的脑袋。Reddit悬疑科幻长篇《左右游戏》P6/10</title>
+      <link>https://www.bilibili.com/video/BV11v411F7ad</link>
+      <guid isPermaLink="false">bili_96609715-BV11v411F7ad</guid>
+      <pubDate>Wed, 15 Nov 2023 13:00:00 +0000</pubDate>
+      <description>原文：	https://www.reddit.com/r/nosleep/comments/7h9jzb/has_anyone_heard_of_the_leftright_game_part_6/
+作者：	u/NeonTempo
+翻译、播讲：小黑屋的貘
+BGM：0:35 hideyuki hashimoto - reflection
+4:03 濱剛 - 迷子をさがしに
+6:32 梶浦由記 - Incertus
+7:40 Brand X Music - Synchronicity
+10:17 Johannes Bornlöf - The Rose And The Thorn
+16:40 Daniel Licht - Blood Theme 2010
+18:32 Horror By Design 2-Two steps from hell
+19:52 植松伸夫,関戸剛,河盛慶次 - 北の大空洞(FF7 AC Version)
+21:43 佐藤直紀 - 狩る光
+26:44 Proyecto Oniric - Fairies&amp;#39;s Storm
+31:40 OVA - часа
+33:40 Danny Bensi,Saunder Jurriaans - Face Cloth
+36:00 神前暁 - 数千回以上の思考
+36:08 Samuel Laflamme - Explosion
+37:23 Daniel Licht - Liddy Dies
+38:51 Hans Zimmer - October 3Rd - Pray
+40:44 Arkadiusz Reikowski - Main Theme (Piano Version)
+43:14 Ludovico Einaudi-Run</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV11v411F7ad.mp3" length="23578021" type="audio/mpeg"/>
+      <itunes:duration>00:49:07</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV11v411F7ad.jpg"/>
     </item>
   </channel>
 </rss>
