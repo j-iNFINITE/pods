@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/47632997?sort_field=pubtime&amp;oid=117681181169855&amp;bvid=BV1TpySz2EE1</link>
     <description>_方水_</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 19:21:53 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 19:25:13 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_47632997.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>_方水_</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1223,6 +1223,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1wk4y1J7Wu.mp3" length="3882321" type="audio/mpeg"/>
       <itunes:duration>00:08:05</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1wk4y1J7Wu.jpg"/>
+    </item>
+    <item>
+      <title>【伊藤润二】富江·砍人狂/顶尖模特/老丑（19/20）</title>
+      <link>https://www.bilibili.com/video/BV1Nk4y1a7En</link>
+      <guid isPermaLink="false">bili_47632997-BV1Nk4y1a7En</guid>
+      <pubDate>Mon, 17 Apr 2023 13:55:52 +0000</pubDate>
+      <description>【伊藤润二】富江·砍人狂/顶尖模特/老丑（19/20）</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1Nk4y1a7En.mp3" length="9879192" type="audio/mpeg"/>
+      <itunes:duration>00:20:35</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1Nk4y1a7En.jpg"/>
     </item>
   </channel>
 </rss>
