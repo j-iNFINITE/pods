@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/47632997?sort_field=pubtime&amp;oid=117681181169855&amp;bvid=BV1TpySz2EE1</link>
     <description>_方水_</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 21:38:33 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 21:40:35 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_47632997.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>_方水_</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1681,6 +1681,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1LZ4y1U7tW.mp3" length="3159244" type="audio/mpeg"/>
       <itunes:duration>00:06:35</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1LZ4y1U7tW.jpg"/>
+    </item>
+    <item>
+      <title>克苏鲁神话｜我终于见到了—噩梦的核心   超越时间之影（完结篇）</title>
+      <link>https://www.bilibili.com/video/BV1V3411W7p7</link>
+      <guid isPermaLink="false">bili_47632997-BV1V3411W7p7</guid>
+      <pubDate>Sun, 27 Mar 2022 11:00:00 +0000</pubDate>
+      <description>克苏鲁神话｜我终于见到了—噩梦的核心   超越时间之影（完结篇）</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1V3411W7p7.mp3" length="6779397" type="audio/mpeg"/>
+      <itunes:duration>00:14:07</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1V3411W7p7.jpg"/>
     </item>
   </channel>
 </rss>
