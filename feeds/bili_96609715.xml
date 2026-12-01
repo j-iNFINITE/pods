@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 07:40:35 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 07:44:02 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4588,6 +4588,19 @@ pps：龙龙的结巴人设是因为我学不出那么多孩子的声音，给�
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1XV411K7kM.mp3" length="5774841" type="audio/mpeg"/>
       <itunes:duration>00:12:02</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1XV411K7kM.jpg"/>
+    </item>
+    <item>
+      <title>一个个跑到荒废住宅区赴死是什么原因呢？--日本奇幻微恐短篇集『夜行堂奇谭』--《自杀团地》</title>
+      <link>https://www.bilibili.com/video/BV1UM4y1j7uE</link>
+      <guid isPermaLink="false">bili_96609715-BV1UM4y1j7uE</guid>
+      <pubDate>Sun, 09 Jul 2023 10:24:12 +0000</pubDate>
+      <description>原文：https://kowabana.jp/stories/21105
+作者：嗣人
+翻译：kaku310406
+演播：小黑屋的貘</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1UM4y1j7uE.mp3" length="13074289" type="audio/mpeg"/>
+      <itunes:duration>00:27:14</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1UM4y1j7uE.jpg"/>
     </item>
   </channel>
 </rss>
