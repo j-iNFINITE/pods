@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 04:42:45 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 04:46:24 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -3704,6 +3704,18 @@ BGM：1:08 Javier Navarrete - Fiamma&amp;#39;s Theme
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1au411P7A9.mp3" length="8498472" type="audio/mpeg"/>
       <itunes:duration>00:17:42</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1au411P7A9.jpg"/>
+    </item>
+    <item>
+      <title>他们说要离开这里，我只能选择喂猪，我必须离开【Reddit恐怖故事】</title>
+      <link>https://www.bilibili.com/video/BV1Xz4y1L7Ld</link>
+      <guid isPermaLink="false">bili_96609715-BV1Xz4y1L7Ld</guid>
+      <pubDate>Wed, 06 Sep 2023 13:15:00 +0000</pubDate>
+      <description>原文：https://www.reddit.com/r/nosleep/comments/4k55jx/feed_the_pig/
+作者：u/Elias_Witherow
+翻译、播讲：小黑屋的貘</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1Xz4y1L7Ld.mp3" length="24062854" type="audio/mpeg"/>
+      <itunes:duration>00:50:08</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1Xz4y1L7Ld.jpg"/>
     </item>
   </channel>
 </rss>
