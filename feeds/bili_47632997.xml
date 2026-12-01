@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/47632997?sort_field=pubtime&amp;oid=117681181169855&amp;bvid=BV1TpySz2EE1</link>
     <description>_方水_</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 17:58:45 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 17:59:41 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_47632997.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>_方水_</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -891,6 +891,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV18H4y1u7a8.mp3" length="2948384" type="audio/mpeg"/>
       <itunes:duration>00:06:09</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV18H4y1u7a8.jpg"/>
+    </item>
+    <item>
+      <title>一个故事就囊括了恋物、慕残、惊悚，一口气过足日式悬疑的瘾【江户川乱步系列】大青虫</title>
+      <link>https://www.bilibili.com/video/BV1LZ42177mx</link>
+      <guid isPermaLink="false">bili_47632997-BV1LZ42177mx</guid>
+      <pubDate>Fri, 10 May 2024 09:38:05 +0000</pubDate>
+      <description>有需要此本漫画以及伊藤润二漫画的可以进QQ群自取：718898069</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1LZ42177mx.mp3" length="11546856" type="audio/mpeg"/>
+      <itunes:duration>00:24:03</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1LZ42177mx.jpg"/>
     </item>
   </channel>
 </rss>
