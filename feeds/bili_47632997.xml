@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/47632997?sort_field=pubtime&amp;oid=117681181169855&amp;bvid=BV1TpySz2EE1</link>
     <description>_方水_</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 17:49:52 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 17:50:37 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_47632997.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>_方水_</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -848,6 +848,19 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1pb421e7jT.mp3" length="2798963" type="audio/mpeg"/>
       <itunes:duration>00:05:50</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1pb421e7jT.jpg"/>
+    </item>
+    <item>
+      <title>“我沉溺于隔着椅子抚摩她的身体，在深深的黑暗中，寻求爱意。”【江户川乱步系列】人间椅子</title>
+      <link>https://www.bilibili.com/video/BV1ND421G7ud</link>
+      <guid isPermaLink="false">bili_47632997-BV1ND421G7ud</guid>
+      <pubDate>Tue, 28 May 2024 08:59:44 +0000</pubDate>
+      <description>原作：江户川乱步
+漫画：山口让司
+漫画可在QQ群自取：718898069
+未和谐版视频可在油管搜：_方水_</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1ND421G7ud.mp3" length="7837677" type="audio/mpeg"/>
+      <itunes:duration>00:16:20</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1ND421G7ud.jpg"/>
     </item>
   </channel>
 </rss>
