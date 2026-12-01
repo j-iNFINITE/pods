@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 03:15:15 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 03:16:39 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -3044,6 +3044,24 @@ BGM：0:14 和田薫 - ばらばらの念珠
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV147421K7n4.mp3" length="14032243" type="audio/mpeg"/>
       <itunes:duration>00:29:14</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV147421K7n4.jpg"/>
+    </item>
+    <item>
+      <title>日本恐怖怪谈两则--《七月七日的晚上》《洋子》</title>
+      <link>https://www.bilibili.com/video/BV11p421d73E</link>
+      <guid isPermaLink="false">bili_96609715-BV11p421d73E</guid>
+      <pubDate>Wed, 31 Jan 2024 13:00:00 +0000</pubDate>
+      <description>原文：《七月七日的晚上》https://nazolog.com/blog-entry-1561.html 《洋子》https://kowabana.jp/stories/12491 
+BGM：0:13 V.A. - 狂父
+2:38 秋山裕和,むにょっ - 前往恐怖的邀请
+5:03 Benjamin Wallfisch - Come Join The Clown, Eds
+7:02 张英奎 - Pista Bonus (Hidden Track)
+8:34 John Williams - The Last Night
+10:03 中川幸太郎 - 悪魔の微笑み
+11:52 加藤達也 - 御目方教
+14:10 梶浦由記 - despair</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV11p421d73E.mp3" length="7762444" type="audio/mpeg"/>
+      <itunes:duration>00:16:10</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV11p421d73E.jpg"/>
     </item>
   </channel>
 </rss>
