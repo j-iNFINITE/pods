@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 02:20:55 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 02:21:45 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2688,6 +2688,27 @@ BGM：0:07 Argy – Tataki
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1tU411Z7xV.mp3" length="14774755" type="audio/mpeg"/>
       <itunes:duration>00:30:47</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1tU411Z7xV.jpg"/>
+    </item>
+    <item>
+      <title>CreepyPasta评分9.07都市传说，教你如何与魔鬼对话--《魔鬼游戏》</title>
+      <link>https://www.bilibili.com/video/BV1Fy411e7fS</link>
+      <guid isPermaLink="false">bili_96609715-BV1Fy411e7fS</guid>
+      <pubDate>Wed, 15 May 2024 13:00:00 +0000</pubDate>
+      <description>原文：https://www.creepypasta.com/the-devil-game/
+作者：Casey Pierce
+翻译、播讲：小黑屋的貘
+BGM：0:32 福廣秀一朗 - 戦慄
+4:10 Roque Baños - Circus Freaks
+9:14 阿保剛 - SUMO SEAL
+11:36 OZZIE - Red Light District
+16:26 Koloto - Cedar Shed
+20:12 London Philharmonic Orchestra - Grand Theft Auto IV Soviet Connection
+22:59 Daniel Licht - Welcome to Devil&amp;#39;s Pit
+24:38 Ben Salisbury; Suvi-Eeva Äikäs - The Madness
+28:59 Surrogate Sibling - Tellur</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1Fy411e7fS.mp3" length="16456622" type="audio/mpeg"/>
+      <itunes:duration>00:34:17</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1Fy411e7fS.jpg"/>
     </item>
   </channel>
 </rss>
