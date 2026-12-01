@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 12:30:52 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 12:31:45 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -5867,6 +5867,16 @@ https://www.reddit.com/r/nosleep/comments/3wzj25/dads_tapes_the_child_star/
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV145411f7bG.mp3" length="10281060" type="audio/mpeg"/>
       <itunes:duration>00:21:25</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV145411f7bG.jpg"/>
+    </item>
+    <item>
+      <title>《那个我生活了近六年的电影院啊》---第八集</title>
+      <link>https://www.bilibili.com/video/BV1834y1y7xz</link>
+      <guid isPermaLink="false">bili_96609715-BV1834y1y7xz</guid>
+      <pubDate>Fri, 04 Feb 2022 04:28:36 +0000</pubDate>
+      <description>天涯论坛莲蓬鬼话《那个我生活了近六年的电影院啊》，发布于2007年，作者：著名人士，主播：小黑屋的貘</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1834y1y7xz.mp3" length="10528700" type="audio/mpeg"/>
+      <itunes:duration>00:21:56</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1834y1y7xz.jpg"/>
     </item>
   </channel>
 </rss>
