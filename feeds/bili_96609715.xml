@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 07:54:21 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 07:57:46 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4663,6 +4663,17 @@ pps：龙龙的结巴人设是因为我学不出那么多孩子的声音，给�
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1aF411X7E5.mp3" length="8673797" type="audio/mpeg"/>
       <itunes:duration>00:18:04</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1aF411X7E5.jpg"/>
+    </item>
+    <item>
+      <title>最怪诞的迪士尼都市传说--被迪士尼遗弃的（画面无高能）</title>
+      <link>https://www.bilibili.com/video/BV1HF411X7YB</link>
+      <guid isPermaLink="false">bili_96609715-BV1HF411X7YB</guid>
+      <pubDate>Fri, 07 Jul 2023 13:40:42 +0000</pubDate>
+      <description>原文：https://www.creepypasta.org/creepypasta/abandoned-by-disney-2
+翻译：恐惧鸟</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1HF411X7YB.mp3" length="11658452" type="audio/mpeg"/>
+      <itunes:duration>00:24:17</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1HF411X7YB.jpg"/>
     </item>
   </channel>
 </rss>
