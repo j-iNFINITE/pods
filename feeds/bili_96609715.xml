@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 01:34:05 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 01:34:42 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2246,6 +2246,26 @@ BGM：0:29 北村友香 - Eternal City
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1YU411U7e6.mp3" length="9675437" type="audio/mpeg"/>
       <itunes:duration>00:20:09</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1YU411U7e6.jpg"/>
+    </item>
+    <item>
+      <title>超越所有人认知的神秘世界微微掀开它的神秘面纱--Reddit都市传说《七扇门》P4</title>
+      <link>https://www.bilibili.com/video/BV1h4421Z7fH</link>
+      <guid isPermaLink="false">bili_96609715-BV1h4421Z7fH</guid>
+      <pubDate>Sun, 11 Aug 2024 12:46:11 +0000</pubDate>
+      <description>原文：https://www.reddit.com/r/nosleep/comments/4rtg67/playing_the_game_of_seven_doors/
+作者：shortCakeSlayer
+BGM：1:12阿保剛 - FAIRY&amp;#39;S DANCE
+4:58 Jóhann Jóhannsson - City Building
+8:02 张卫帆 - An Ordinary Day
+9:35 张卫帆 – Downward
+13:07 Ben Salisbury; Suvi-Eeva Äikäs - Alice Runs Away
+15:41 MOSAIC.WAV - Creeping Crud
+18:03 Gothic Storm - The Orphanage
+20:16 FreshmanSound – Darkwood
+22:54 Ben Salisbury; Suvi-Eeva Äikäs - She Tricks Me</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1h4421Z7fH.mp3" length="12071605" type="audio/mpeg"/>
+      <itunes:duration>00:25:09</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1h4421Z7fH.jpg"/>
     </item>
   </channel>
 </rss>
