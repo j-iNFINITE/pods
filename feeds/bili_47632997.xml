@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/47632997?sort_field=pubtime&amp;oid=117681181169855&amp;bvid=BV1TpySz2EE1</link>
     <description>_方水_</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 15:32:48 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 15:33:35 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_47632997.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>_方水_</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -265,6 +265,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1s162BzEx4.mp3" length="3436560" type="audio/mpeg"/>
       <itunes:duration>00:07:10</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1s162BzEx4.jpg"/>
+    </item>
+    <item>
+      <title>【伊藤润二长篇系列—人间失格】第十话：相逢</title>
+      <link>https://www.bilibili.com/video/BV11HqPB5Eok</link>
+      <guid isPermaLink="false">bili_47632997-BV11HqPB5Eok</guid>
+      <pubDate>Wed, 07 Jan 2026 12:00:00 +0000</pubDate>
+      <description>【伊藤润二长篇系列—人间失格】第十话：相逢</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV11HqPB5Eok.mp3" length="3378673" type="audio/mpeg"/>
+      <itunes:duration>00:07:02</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV11HqPB5Eok.jpg"/>
     </item>
   </channel>
 </rss>
