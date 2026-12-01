@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 02:19:49 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 02:20:21 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2639,6 +2639,32 @@ BGM:0:17 贵族乐团 - 藤本先生
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1VD421G7T9.mp3" length="17373208" type="audio/mpeg"/>
       <itunes:duration>00:36:12</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1VD421G7T9.jpg"/>
+    </item>
+    <item>
+      <title>他说那是只畸形的浣熊，多希望他说的是真的--听众原创恐怖故事《奥勒往事》</title>
+      <link>https://www.bilibili.com/video/BV1gU411o7tb</link>
+      <guid isPermaLink="false">bili_96609715-BV1gU411o7tb</guid>
+      <pubDate>Sun, 26 May 2024 13:00:00 +0000</pubDate>
+      <description>本篇由@沈鸿秋 原创提供，感谢！
+BGM：0:57 old doll- 狂父
+4:44 hideyuki hashimoto – ki
+7:18 the tumbled sea - summer vi
+9:00 Samuel Laflamme - Momentous Times Are Upon Us
+11:32 Doll Opening-Joseph Bishara
+12:43 Daniel Licht - Blood Theme
+15:13 hideyuki hashimoto - J.S
+18:26 Ooberman - Mary Grows Old
+21:23 阿保剛 - VIEWPOINT -jingle
+22:25 Philip Glass - Music Box： Music Box
+23:58 hideyuki hashimoto – tsuki
+27:01 Ben Salisbury; Suvi-Eeva Äikäs - The Wounded Angel
+30:03 31:33森水垚,尚衡 - 午夜客人
+30:17 The Industrialism - Plicking Myself
+34:06 Daniel Licht - Dangerous Maneuvers
+36:09 Charles Edward Ives; Dora Ohrenstein; Phillip Bush - Mists</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1gU411o7tb.mp3" length="18333260" type="audio/mpeg"/>
+      <itunes:duration>00:38:12</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1gU411o7tb.jpg"/>
     </item>
   </channel>
 </rss>
