@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 05:06:01 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 05:09:22 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -3802,6 +3802,17 @@ BGM：1:08 Javier Navarrete - Fiamma&amp;#39;s Theme
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1iG411Z7jM.mp3" length="8230978" type="audio/mpeg"/>
       <itunes:duration>00:17:09</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1iG411Z7jM.jpg"/>
+    </item>
+    <item>
+      <title>【Reddit恐怖故事】在你看不到的那些颜色中，藏着一些秘密...</title>
+      <link>https://www.bilibili.com/video/BV1Dr4y1X7eA</link>
+      <guid isPermaLink="false">bili_96609715-BV1Dr4y1X7eA</guid>
+      <pubDate>Tue, 29 Aug 2023 13:13:15 +0000</pubDate>
+      <description>原文：https://www.reddit.com/r/nosleep/comments/5d2um3/there_are_secrets_hidden_in_the_colors_you_cant/
+作者：Jaksim</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1Dr4y1X7eA.mp3" length="8650400" type="audio/mpeg"/>
+      <itunes:duration>00:18:01</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1Dr4y1X7eA.jpg"/>
     </item>
   </channel>
 </rss>
