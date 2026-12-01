@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 03:22:37 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 03:25:45 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -3166,6 +3166,31 @@ BGM：0:22 佐藤史朗 - Kiyouko Theme 京子テーマ～伽椰子テーマ
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1L64y1P7u9.mp3" length="7926221" type="audio/mpeg"/>
       <itunes:duration>00:16:31</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1L64y1P7u9.jpg"/>
+    </item>
+    <item>
+      <title>CreepyPasta都市传说——肉之步态【下】</title>
+      <link>https://www.bilibili.com/video/BV1He41117Ak</link>
+      <guid isPermaLink="false">bili_96609715-BV1He41117Ak</guid>
+      <pubDate>Wed, 17 Jan 2024 13:00:00 +0000</pubDate>
+      <description>原文：https://creepypasta.fandom.com/wiki/Fleshgait
+作者：EmpyrealInvective
+翻译、播讲：小黑屋的貘
+BGM：0:51佐藤史朗 - The Grudge That Transmigrates 転生する怨念
+4:00 London Philharmonic Orchestra - Call of Duty 4 - Modern Warfare Main Menu Theme
+6:53 Nate Connelly - Don&amp;#39;t Leave Me Alone
+11:22 Pierre Bachelet - Emmanuelle In The Mirror
+13:41 山岡晃 - The Suicidal Clock Chime
+15:20 Samuel Laflamme - I Thought We Were All Dead
+18:57 Daniel Licht - Laura And Harry
+20:34 川井憲次 - 奇怪
+22:14 Gothic Storm,Christopher Haigh - Tears Of Oppression (Main)
+26:13 佐藤史朗 - Meditation／Revelation 圭介の見たもの
+28:42 Samuel Laflamme – Explosion
+29:27 Max Richter - Circles From The Rue Simon – Crubellier
+31:02 Edo Notarloberti - Mon Reve le 31 Mars</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1He41117Ak.mp3" length="16657034" type="audio/mpeg"/>
+      <itunes:duration>00:34:42</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1He41117Ak.jpg"/>
     </item>
   </channel>
 </rss>
