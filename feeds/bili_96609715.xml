@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 04:37:04 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 04:37:47 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -3670,6 +3670,18 @@ BGM：1:08 Javier Navarrete - Fiamma&amp;#39;s Theme
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1uN4y1Q7ym.mp3" length="9224049" type="audio/mpeg"/>
       <itunes:duration>00:19:13</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1uN4y1Q7ym.jpg"/>
+    </item>
+    <item>
+      <title>我妈妈是个冷酷无情的怪物，但有时候这也没什么不好【Reddit-nosleep】</title>
+      <link>https://www.bilibili.com/video/BV1jH4y1D7UK</link>
+      <guid isPermaLink="false">bili_96609715-BV1jH4y1D7UK</guid>
+      <pubDate>Sat, 09 Sep 2023 12:30:00 +0000</pubDate>
+      <description>原文：https://www.reddit.com/r/nosleep/comments/la2cv6/my_mother_was_a_heartless_monster_but_sometimes/
+作者：u/hyperobscura
+翻译、播讲：小黑屋的貘</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1jH4y1D7UK.mp3" length="15106614" type="audio/mpeg"/>
+      <itunes:duration>00:31:28</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1jH4y1D7UK.jpg"/>
     </item>
   </channel>
 </rss>
