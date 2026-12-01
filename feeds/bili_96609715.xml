@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 01:58:22 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 02:01:57 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2447,6 +2447,33 @@ BGM：0:29 根岸貴幸 - 忍び寄る影
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV11Z421K7Hh.mp3" length="9681714" type="audio/mpeg"/>
       <itunes:duration>00:20:10</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV11Z421K7Hh.jpg"/>
+    </item>
+    <item>
+      <title>淹水的地下室，邪物滋生的角落，鬼魅的孩子，活死人...住在这需要注意些什么？Reddit都市怪谈《安妮戴尔安全守则》</title>
+      <link>https://www.bilibili.com/video/BV1Ln4y1X73S</link>
+      <guid isPermaLink="false">bili_96609715-BV1Ln4y1X73S</guid>
+      <pubDate>Sun, 30 Jun 2024 13:00:00 +0000</pubDate>
+      <description>原文：https://www.reddit.com/r/nosleep/comments/xyx284/ive_been_squatting_in_a_condemned_high_rise_these/
+作者：ChristianWallis
+出版方：Velox Books
+出版方官网：veloxbooks.com
+BGM：0:31 阿保剛 - RORSCHACH TEST -another-
+4:22 dirt party - after dark
+10:17 Ben Salisbury; Suvi-Eeva Äikäs - The Truth
+13:13 Arkadiusz Reikowski - Memories From The Child&amp;#39;s Room
+17:29 Ben Salisbury; Suvi-Eeva Äikäs - The Wounded Angel
+20:47 内山修作,千本木操 - A Strange Pasture
+23:06 BT - Stalker III
+25:18 森水垚 - 密室里的脚步声
+30:04 阿保剛 - RORSCHACH TEST
+32:38 神前暁 - 数千回以上の思考
+34:12 Rockid Lee - 带来不幸的神
+36:06 Burzum - Channeling The Power Of Souls Into A New God
+40:21 Ben Salisbury; Suvi-Eeva Äikäs - The Snow Road _ Alice’s Theme
+45:47 Daniel Licht - Blood Theme 2010</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1Ln4y1X73S.mp3" length="23220875" type="audio/mpeg"/>
+      <itunes:duration>00:48:23</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1Ln4y1X73S.jpg"/>
     </item>
   </channel>
 </rss>
