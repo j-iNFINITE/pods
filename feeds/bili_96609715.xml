@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 02:48:59 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 02:52:28 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2941,6 +2941,22 @@ BGM：0:37 Jayn - Puppet(Mary&amp;#39;s theme) 
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1Jw4m1R7Db.mp3" length="6082040" type="audio/mpeg"/>
       <itunes:duration>00:12:40</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1Jw4m1R7Db.jpg"/>
+    </item>
+    <item>
+      <title>【完结】国产鬼故事-2002年天涯莲蓬鬼话神作-《一封家书》P6（终）-小僧</title>
+      <link>https://www.bilibili.com/video/BV11t421V7fd</link>
+      <guid isPermaLink="false">bili_96609715-BV11t421V7fd</guid>
+      <pubDate>Sun, 17 Mar 2024 13:00:00 +0000</pubDate>
+      <description>作者：小僧
+BGM：2:00 Samuel Laflamme - Let’s Step Back into Class, Please
+5:28 Micachu – Death
+11:24 Edo Notarloberti - Mon Reve le 31 Mars
+14:20 Eric Christian - Valse Sentimentale No. 2
+19:26 坂本龍一 – Solitude
+24:50 森水垚,尚衡 - 午夜客人</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV11t421V7fd.mp3" length="13817837" type="audio/mpeg"/>
+      <itunes:duration>00:28:47</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV11t421V7fd.jpg"/>
     </item>
   </channel>
 </rss>
