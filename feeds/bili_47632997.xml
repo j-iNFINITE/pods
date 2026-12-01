@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/47632997?sort_field=pubtime&amp;oid=117681181169855&amp;bvid=BV1TpySz2EE1</link>
     <description>_方水_</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 15:17:13 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 15:20:28 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_47632997.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>_方水_</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -205,6 +205,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV15aAPzZEE7.mp3" length="2730000" type="audio/mpeg"/>
       <itunes:duration>00:05:41</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV15aAPzZEE7.jpg"/>
+    </item>
+    <item>
+      <title>【伊藤润二长篇系列—人间失格】第十六话：咒缚</title>
+      <link>https://www.bilibili.com/video/BV1L6wizUEpe</link>
+      <guid isPermaLink="false">bili_47632997-BV1L6wizUEpe</guid>
+      <pubDate>Wed, 18 Mar 2026 12:14:10 +0000</pubDate>
+      <description>【伊藤润二长篇系列—人间失格】第十六话：咒缚</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1L6wizUEpe.mp3" length="3154855" type="audio/mpeg"/>
+      <itunes:duration>00:06:34</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1L6wizUEpe.jpg"/>
     </item>
   </channel>
 </rss>
