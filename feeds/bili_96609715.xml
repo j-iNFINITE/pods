@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 09:43:04 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 09:46:40 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -5094,6 +5094,16 @@ pps：龙龙的结巴人设是因为我学不出那么多孩子的声音，给�
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1vc411g7wC.mp3" length="18413090" type="audio/mpeg"/>
       <itunes:duration>00:38:22</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1vc411g7wC.jpg"/>
+    </item>
+    <item>
+      <title>楼上传来弹珠声，真的只是结构老化导致的吗？听友投稿《二十三号小区》</title>
+      <link>https://www.bilibili.com/video/BV1Do4y1N75G</link>
+      <guid isPermaLink="false">bili_96609715-BV1Do4y1N75G</guid>
+      <pubDate>Wed, 14 Jun 2023 12:49:33 +0000</pubDate>
+      <description>本篇由听友@郑优越 原创提供，感谢！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1Do4y1N75G.mp3" length="16768003" type="audio/mpeg"/>
+      <itunes:duration>00:34:56</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1Do4y1N75G.jpg"/>
     </item>
   </channel>
 </rss>
