@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 03:32:10 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 03:32:41 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -3229,6 +3229,27 @@ BGM：1:06 七瀬光 - 残焔
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1B94y1u7wM.mp3" length="7968282" type="audio/mpeg"/>
       <itunes:duration>00:16:36</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1B94y1u7wM.jpg"/>
+    </item>
+    <item>
+      <title>Reddit东南亚恐怖怪谈--丛林中的啼哭声</title>
+      <link>https://www.bilibili.com/video/BV1K5411B7Zv</link>
+      <guid isPermaLink="false">bili_96609715-BV1K5411B7Zv</guid>
+      <pubDate>Sun, 07 Jan 2024 13:00:00 +0000</pubDate>
+      <description>原文：https://www.reddit.com/r/nosleep/comments/15q1e16/a_group_of_us_marines_heard_a_babys_cry_in_the/
+作者：TheDarkVoid79
+翻译、播讲：小黑屋的貘
+BGM：0:32 The Peerless Quartet - America, Here&amp;#39;s My Boy
+2:22 Echoes of Nature - Midnight Serenade
+3:48 Jóhann Jóhannsson – Staircase
+9:20 The Industrialism - Plicking Myself
+10:55 Christopher Young - Silent Screams
+13:09 加藤達也 - 実験台であり、実験体だ
+15:24 Lifeless - Scarlet (Akira Yamaoka)
+16:06 Cris Velasco – Amygdala
+20:08 Charles Edward Ives; William Sharp; Steven Blier - At Sea</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1K5411B7Zv.mp3" length="10500697" type="audio/mpeg"/>
+      <itunes:duration>00:21:53</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1K5411B7Zv.jpg"/>
     </item>
   </channel>
 </rss>
