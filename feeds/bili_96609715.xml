@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 01:26:40 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 01:30:14 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2185,6 +2185,30 @@ BGM：0:17 Ninja Tracks – Consequence
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV15z421v7ge.mp3" length="11766904" type="audio/mpeg"/>
       <itunes:duration>00:24:31</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV15z421v7ge.jpg"/>
+    </item>
+    <item>
+      <title>帷幕拉起，这里将上演一出大戏，让他们在舞台上，熠熠生辉！听众原创克苏鲁《熠熠生辉者》</title>
+      <link>https://www.bilibili.com/video/BV1By411v73G</link>
+      <guid isPermaLink="false">bili_96609715-BV1By411v73G</guid>
+      <pubDate>Sun, 25 Aug 2024 12:56:26 +0000</pubDate>
+      <description>本篇由@带来奇迹的魔法师 原创提供，感谢！
+BGM：0:17 Nox Arcana - Music Box
+2:55 Thomas Newman - Prelude No. 1 in C major, BWV 846
+5:22 李秉佑 - 에필로그(Epilogue)
+9:49 Daniel Licht - In The Ravine
+13:35 内山修作 – Memories
+16:52 Nox Arcana - The Forgotten
+20:22 Adam Young – Lifeboats
+23:08 Jóhann Jóhannsson – Pods
+26:51 Ben Salisbury; Suvi-Eeva Äikäs - Jo&amp;#39;s Theme Reprise
+29:08 阿保剛 - AH TOKYO GENERAL HOSPITAL
+32:43 Benjamin Wallfisch - Come Join The Clown, Eds
+33:23 Samuel Laflamme - That Lake Is Wrong
+35:42 阿保剛 – CAPACITY
+39:22 阿保剛 - MORE GRIEF</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1By411v73G.mp3" length="19708973" type="audio/mpeg"/>
+      <itunes:duration>00:41:04</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1By411v73G.jpg"/>
     </item>
   </channel>
 </rss>
