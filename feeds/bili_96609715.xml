@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 02:05:22 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 02:08:47 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2490,6 +2490,30 @@ BGM：0:20 中島ノブユキ - 人间失格~メインテーマ~ (Piano Solo Ver
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1yJ4m1u7S2.mp3" length="8233068" type="audio/mpeg"/>
       <itunes:duration>00:17:09</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1yJ4m1u7S2.jpg"/>
+    </item>
+    <item>
+      <title>一位医生听众的投稿 | 患者集体被吓掉魂，如何科学地叫魂呢？</title>
+      <link>https://www.bilibili.com/video/BV11s421T7j1</link>
+      <guid isPermaLink="false">bili_96609715-BV11s421T7j1</guid>
+      <pubDate>Wed, 19 Jun 2024 13:00:00 +0000</pubDate>
+      <description>本篇由@farmerking 原创提供，感谢！
+BGM：0:36 Six&amp;#39;s Theme, Pt. I-Tobias Lilja
+2:51 加古隆 - 财前のテーマ - はずむ心
+4:47 加古隆 - 事件
+7:06 Ben Salisbury; Suvi-Eeva Äikäs - Somewhere In Space Hangs My Heart
+8:52 张卫帆 - Despair in Disguise
+11:14 Charlie Clouser – Insane
+12:54 大谷幸 - 血に潜む謎
+14:48 川井憲次 - 変化
+16:31 加古隆 - 财前のテーマ - ふるさとの母
+18:47 V.A. - Kidding (Piano Ver.)
+20:00 Ninja Tracks - Adore Alt Mix
+21:20 张卫帆 – Confinement
+25:52 阿保剛 - RORSCHACH TEST -another-
+29:12 ミツキヨ M2U - Feast of Spring</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV11s421T7j1.mp3" length="14880708" type="audio/mpeg"/>
+      <itunes:duration>00:31:00</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV11s421T7j1.jpg"/>
     </item>
   </channel>
 </rss>
