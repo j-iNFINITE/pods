@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 02:13:39 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 02:15:53 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2555,6 +2555,35 @@ BGM：0:13 佐藤史朗 - The Black Shadow 黒い影～覗き込んでいたも�
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV12i421v7y3.mp3" length="9650785" type="audio/mpeg"/>
       <itunes:duration>00:20:06</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV12i421v7y3.jpg"/>
+    </item>
+    <item>
+      <title>CreepyPasta评分9.13都市传说， 文学巨匠博尔赫斯与死神--《流浪者》</title>
+      <link>https://www.bilibili.com/video/BV1b1421C7fY</link>
+      <guid isPermaLink="false">bili_96609715-BV1b1421C7fY</guid>
+      <pubDate>Sun, 09 Jun 2024 13:00:00 +0000</pubDate>
+      <description>原文：https://www.creepypasta.com/he-who-wanders/
+作者：Simon Simonian
+翻译、播讲：小黑屋的貘
+BGM：0:08 Antonio Forcione – Czardas
+1:51 Jessica Curry – Mandus
+4:04 Richard Galliano - Orchestral Suite no. 2 BWV 1067Badinerie
+6:08 V.A. - Kidding (Piano Ver.)
+7:37 The Innocents - Many Things (Previously Unissued 60&amp;#39;s Recording)
+9:10 John Ottman - Getting Away!
+12:03 Catherine McKinnon - Magic Lanterns
+14:34 Edo Notarloberti - Mon Reve le 31 Mars
+18:46 Pascal Rogé - Préludes - Book 14. Les sons et les parfums tournent dans l&amp;#39;air du soir
+23:51 Samuel Laflamme – Finale
+26:02 Jóhann Jóhannsson - Dying City
+30:05 Ben Salisbury; Suvi-Eeva Äikäs - She Tricks Me
+32:19 Ben Salisbury; Suvi-Eeva Äikäs - The Madness
+37:26 Ben Salisbury; Suvi-Eeva Äikäs - Coming To Terms
+40:47 北村友香 - Eternal City
+44:32 Daniel Licht - The Truth
+46:15 Jóhann Jóhannsson - Inside the Pods</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1b1421C7fY.mp3" length="23267059" type="audio/mpeg"/>
+      <itunes:duration>00:48:28</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1b1421C7fY.jpg"/>
     </item>
   </channel>
 </rss>
