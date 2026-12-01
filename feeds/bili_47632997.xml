@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/47632997?sort_field=pubtime&amp;oid=117681181169855&amp;bvid=BV1TpySz2EE1</link>
     <description>_方水_</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 17:25:53 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 17:28:33 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_47632997.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>_方水_</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -726,6 +726,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1wy411q7Wr.mp3" length="7036651" type="audio/mpeg"/>
       <itunes:duration>00:14:40</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1wy411q7Wr.jpg"/>
+    </item>
+    <item>
+      <title>【伊藤润二系列】黑鸟</title>
+      <link>https://www.bilibili.com/video/BV12f421v7xt</link>
+      <guid isPermaLink="false">bili_47632997-BV12f421v7xt</guid>
+      <pubDate>Thu, 08 Aug 2024 11:59:27 +0000</pubDate>
+      <description>【伊藤润二系列】黑鸟</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV12f421v7xt.mp3" length="4004365" type="audio/mpeg"/>
+      <itunes:duration>00:08:21</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV12f421v7xt.jpg"/>
     </item>
   </channel>
 </rss>
