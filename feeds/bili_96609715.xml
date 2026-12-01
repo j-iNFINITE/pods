@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 00:50:49 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:54:16 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1839,6 +1839,32 @@ BGM：0:15 V.A. -纪念
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV13cq2YJERn.mp3" length="10999747" type="audio/mpeg"/>
       <itunes:duration>00:22:55</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV13cq2YJERn.jpg"/>
+    </item>
+    <item>
+      <title>日本悬疑恐怖怪谈二则--《占卜的阿姨》《自由研究》</title>
+      <link>https://www.bilibili.com/video/BV14jzQYhEmG</link>
+      <guid isPermaLink="false">bili_96609715-BV14jzQYhEmG</guid>
+      <pubDate>Wed, 04 Dec 2024 13:00:00 +0000</pubDate>
+      <description>原文：https://kowabana.jp/stories/37424
+https://kowabana.jp/stories/37051
+BGM：0:42 増田俊郎 - 壷天の星
+3:26 増田俊郎 - 探索
+5:32 高梨康治 - 寂れた町
+7:14 橙光音乐 - 诡异的沉默
+8:32 阿保剛 - ONLINE NOW
+10:09 阿保剛 - VIEWPOINT
+13:30 中川幸太郎 - 悪魔の微笑み
+15:54 佐藤史朗 - Ju-On Theme 呪怨テーマ
+17:40 Joseph Bishara - Hallway Twins
+18:04 Mr.Children - 未来
+20:18 吟 - 恐怖
+21:55 XG - LEFT RIGHT
+23:05 佐藤史朗 - The Wriggling Sign 蠢く気配
+26:08 梶浦由記 - 空の境界 Vol.7 殺人考察(後) - M13
+26:57 橙光音乐 - 微笑诅咒 PART.1</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV14jzQYhEmG.mp3" length="13566644" type="audio/mpeg"/>
+      <itunes:duration>00:28:16</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV14jzQYhEmG.jpg"/>
     </item>
   </channel>
 </rss>
