@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/47632997?sort_field=pubtime&amp;oid=117681181169855&amp;bvid=BV1TpySz2EE1</link>
     <description>_方水_</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 18:56:35 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 18:59:50 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_47632997.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>_方水_</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1133,6 +1133,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1AQ4y1V7b5.mp3" length="3180142" type="audio/mpeg"/>
       <itunes:duration>00:06:37</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1AQ4y1V7b5.jpg"/>
+    </item>
+    <item>
+      <title>【伊藤润二】地狱星 第一话：可怕的星球</title>
+      <link>https://www.bilibili.com/video/BV1jg4y1f7Sx</link>
+      <guid isPermaLink="false">bili_47632997-BV1jg4y1f7Sx</guid>
+      <pubDate>Sat, 02 Dec 2023 11:38:51 +0000</pubDate>
+      <description>【伊藤润二】地狱星 第一话：可怕的星球</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1jg4y1f7Sx.mp3" length="4046370" type="audio/mpeg"/>
+      <itunes:duration>00:08:26</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1jg4y1f7Sx.jpg"/>
     </item>
   </channel>
 </rss>
