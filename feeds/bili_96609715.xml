@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 00:18:38 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:19:32 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1577,6 +1577,18 @@ BGM：1:55 蒼咲雫 - 蝉时雨
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1tU94YYEPJ.mp3" length="9499894" type="audio/mpeg"/>
       <itunes:duration>00:19:47</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1tU94YYEPJ.jpg"/>
+    </item>
+    <item>
+      <title>【日记怪谈】现在我们只剩下幸福的，无尽的时间...</title>
+      <link>https://www.bilibili.com/video/BV1989wYzEvN</link>
+      <guid isPermaLink="false">bili_96609715-BV1989wYzEvN</guid>
+      <pubDate>Thu, 27 Feb 2025 12:00:00 +0000</pubDate>
+      <description>这次的日记怪谈再次邀请到了@小黑屋的貘_mo  老师来进行配音！
+作为RCSS系列的主线剧情，这次的故事涉及到了一个往期的超自然空间
+在评论区推理出真相的小伙伴在周末送出一个RCSS周边！</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1989wYzEvN.mp3" length="3592884" type="audio/mpeg"/>
+      <itunes:duration>00:07:29</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1989wYzEvN.jpg"/>
     </item>
   </channel>
 </rss>
