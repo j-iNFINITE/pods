@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 08:26:12 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 08:26:41 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4806,6 +4806,19 @@ pps：龙龙的结巴人设是因为我学不出那么多孩子的声音，给�
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1SM4y177W3.mp3" length="5118018" type="audio/mpeg"/>
       <itunes:duration>00:10:40</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1SM4y177W3.jpg"/>
+    </item>
+    <item>
+      <title>即使祭祀着神明，也改变不了黑暗的存在--日本奇幻微恐短篇集『夜行堂奇谭』--《骨蚀朽齿》</title>
+      <link>https://www.bilibili.com/video/BV1WV4y1a7tS</link>
+      <guid isPermaLink="false">bili_96609715-BV1WV4y1a7tS</guid>
+      <pubDate>Sat, 01 Jul 2023 11:00:00 +0000</pubDate>
+      <description>原文：https://kowabana.jp/stories/18787
+作者：嗣人
+翻译：kaku310406
+演播：小黑屋的貘</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1WV4y1a7tS.mp3" length="8434524" type="audio/mpeg"/>
+      <itunes:duration>00:17:34</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1WV4y1a7tS.jpg"/>
     </item>
   </channel>
 </rss>
