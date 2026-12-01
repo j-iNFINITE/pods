@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 06:35:19 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 06:35:55 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4251,6 +4251,17 @@ https://udosia.wordpress.com/
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1R94y1e7kf.mp3" length="25372320" type="audio/mpeg"/>
       <itunes:duration>00:52:52</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1R94y1e7kf.jpg"/>
+    </item>
+    <item>
+      <title>连续的梦境将通向何处呢？真的不敢再睡啦</title>
+      <link>https://www.bilibili.com/video/BV1yV4y1t7QC</link>
+      <guid isPermaLink="false">bili_96609715-BV1yV4y1t7QC</guid>
+      <pubDate>Sat, 22 Jul 2023 11:32:26 +0000</pubDate>
+      <description>原文：https://nazolog.com/blog-entry-7000.html
+翻译、播讲：小黑屋的貘</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1yV4y1t7QC.mp3" length="6635620" type="audio/mpeg"/>
+      <itunes:duration>00:13:49</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1yV4y1t7QC.jpg"/>
     </item>
   </channel>
 </rss>
