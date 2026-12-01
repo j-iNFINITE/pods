@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 01:44:41 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 01:48:05 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2356,6 +2356,28 @@ BGM：4:17 増田俊郎 - 探索
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1P1421t7Jt.mp3" length="10834028" type="audio/mpeg"/>
       <itunes:duration>00:22:34</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1P1421t7Jt.jpg"/>
+    </item>
+    <item>
+      <title>那晚在他家的经历，成为了我一生的梦魇，Reddit恐怖故事《留宿》</title>
+      <link>https://www.bilibili.com/video/BV1nS411w7Lz</link>
+      <guid isPermaLink="false">bili_96609715-BV1nS411w7Lz</guid>
+      <pubDate>Wed, 17 Jul 2024 13:00:00 +0000</pubDate>
+      <description>原文：https://www.reddit.com/r/nosleep/comments/1diqc61/my_friend_invited_me_to_a_sleepover_at_his_house/
+作者：lightingnations
+BGM：0:22 山岡晃 - Promise(Reprise)
+2:40 Roque Baños - Intruders Tittles
+4:25 张卫帆 – Paranoid
+5:44 Masafumi Takada – Taxidermy
+6:33 Six&amp;#39;s Theme, Pt. I-Tobias Lilja
+8:37 Danny Bensi,Saunder Jurriaans - Face Cloth
+10:26 羽毛田丈史 - MARIA KURENAI’S THEME
+12:08 Gothic Storm - Sleeping Devil
+14:06 Samuel Laflamme - Cannibal Chase
+16:25 Jason Graves - I&amp;#39;ve Got You Devolving Under My Skin
+19:47 山岡晃 - The Tainted Town</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1nS411w7Lz.mp3" length="10150455" type="audio/mpeg"/>
+      <itunes:duration>00:21:09</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1nS411w7Lz.jpg"/>
     </item>
   </channel>
 </rss>
