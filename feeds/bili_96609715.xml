@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 10:36:32 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 10:39:48 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -5322,6 +5322,20 @@ pps：龙龙的结巴人设是因为我学不出那么多孩子的声音，给�
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1Qo4y137vG.mp3" length="64791304" type="audio/mpeg"/>
       <itunes:duration>02:14:59</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1Qo4y137vG.jpg"/>
+    </item>
+    <item>
+      <title>Reddit奇幻都市传说《因为你是我的孩子》，献给母亲</title>
+      <link>https://www.bilibili.com/video/BV18T411t7fB</link>
+      <guid isPermaLink="false">bili_96609715-BV18T411t7fB</guid>
+      <pubDate>Sat, 13 May 2023 10:00:00 +0000</pubDate>
+      <description>原文：https://www.reddit.com/r/nosleep/comments/ai41d3/because_you_are_my_baby/
+作者：Dopabeane
+插画来自网络，侵歉删
+翻译、播讲、制作：小黑屋的貘
+愿大家都能听到所爱之人的“歌”</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV18T411t7fB.mp3" length="19010981" type="audio/mpeg"/>
+      <itunes:duration>00:39:36</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV18T411t7fB.jpg"/>
     </item>
   </channel>
 </rss>
