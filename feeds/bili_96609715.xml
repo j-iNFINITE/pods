@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 07:25:42 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 07:26:22 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4493,6 +4493,19 @@ pps：龙龙的结巴人设是因为我学不出那么多孩子的声音，给�
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1mh4y1Z7iS.mp3" length="52905381" type="audio/mpeg"/>
       <itunes:duration>01:50:13</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1mh4y1Z7iS.jpg"/>
+    </item>
+    <item>
+      <title>见贤思齐，业精于勤。“打工神”——日本学问之神菅原道真公的一天--日本奇幻微恐短篇集『夜行堂奇谭』--当代日本神话《天地勉明》</title>
+      <link>https://www.bilibili.com/video/BV1kX4y1e7tc</link>
+      <guid isPermaLink="false">bili_96609715-BV1kX4y1e7tc</guid>
+      <pubDate>Tue, 11 Jul 2023 12:00:00 +0000</pubDate>
+      <description>原文：https://kowabana.jp/stories/25157
+作者：嗣人
+翻译：kaku310406
+演播：小黑屋的貘</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1kX4y1e7tc.mp3" length="12753288" type="audio/mpeg"/>
+      <itunes:duration>00:26:34</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1kX4y1e7tc.jpg"/>
     </item>
   </channel>
 </rss>
