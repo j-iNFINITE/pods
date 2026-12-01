@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/47632997?sort_field=pubtime&amp;oid=117681181169855&amp;bvid=BV1TpySz2EE1</link>
     <description>_方水_</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 16:44:47 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 16:45:34 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_47632997.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>_方水_</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -565,6 +565,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1umBTYBEvR.mp3" length="5608276" type="audio/mpeg"/>
       <itunes:duration>00:11:41</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1umBTYBEvR.jpg"/>
+    </item>
+    <item>
+      <title>【伊藤润二系列】白砂村血谭</title>
+      <link>https://www.bilibili.com/video/BV1wiqnY8EU9</link>
+      <guid isPermaLink="false">bili_47632997-BV1wiqnY8EU9</guid>
+      <pubDate>Sun, 08 Dec 2024 11:00:00 +0000</pubDate>
+      <description>【伊藤润二系列】白砂村血谭</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1wiqnY8EU9.mp3" length="5542865" type="audio/mpeg"/>
+      <itunes:duration>00:11:33</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1wiqnY8EU9.jpg"/>
     </item>
   </channel>
 </rss>
