@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/47632997?sort_field=pubtime&amp;oid=117681181169855&amp;bvid=BV1TpySz2EE1</link>
     <description>_方水_</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 19:32:31 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 19:35:32 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_47632997.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>_方水_</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1263,6 +1263,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1Gj411w7iy.mp3" length="2423427" type="audio/mpeg"/>
       <itunes:duration>00:05:03</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1Gj411w7iy.jpg"/>
+    </item>
+    <item>
+      <title>【伊藤润二】富江·少年（14/20）</title>
+      <link>https://www.bilibili.com/video/BV1v24y1x7tL</link>
+      <guid isPermaLink="false">bili_47632997-BV1v24y1x7tL</guid>
+      <pubDate>Sat, 18 Mar 2023 13:57:47 +0000</pubDate>
+      <description>【伊藤润二】富江·少年（14/20）</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1v24y1x7tL.mp3" length="2783290" type="audio/mpeg"/>
+      <itunes:duration>00:05:48</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1v24y1x7tL.jpg"/>
     </item>
   </channel>
 </rss>
