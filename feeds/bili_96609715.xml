@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 09:02:45 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 09:06:15 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4880,6 +4880,16 @@ pps：龙龙的结巴人设是因为我学不出那么多孩子的声音，给�
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1rg4y1N7H1.mp3" length="9701768" type="audio/mpeg"/>
       <itunes:duration>00:20:13</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1rg4y1N7H1.jpg"/>
+    </item>
+    <item>
+      <title>夜晚山路上遭遇鬼打墙，朋友家的座敷童子救了我们——日本恐怖故事《山路怪谈》</title>
+      <link>https://www.bilibili.com/video/BV1eF411d7Va</link>
+      <guid isPermaLink="false">bili_96609715-BV1eF411d7Va</guid>
+      <pubDate>Wed, 28 Jun 2023 12:30:00 +0000</pubDate>
+      <description>原文：https://nazolog.com/blog-entry-1537.html</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1eF411d7Va.mp3" length="4493378" type="audio/mpeg"/>
+      <itunes:duration>00:09:22</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1eF411d7Va.jpg"/>
     </item>
     <item>
       <title>我在飞越大西洋的飞机上自愿坐在一具尸体旁边，我很后悔——Reddit恐怖故事《飞越海洋的尸体》</title>
