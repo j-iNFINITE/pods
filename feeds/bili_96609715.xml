@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 05:27:41 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 05:30:43 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -3923,6 +3923,18 @@ BGM：1:08 Javier Navarrete - Fiamma&amp;#39;s Theme
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1Pu41177M7.mp3" length="11954158" type="audio/mpeg"/>
       <itunes:duration>00:24:54</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1Pu41177M7.jpg"/>
+    </item>
+    <item>
+      <title>“死而复生”？“曼德拉效应”？我的世界怎么了？【Reddit-nosleep】情节漏洞</title>
+      <link>https://www.bilibili.com/video/BV1SG411f7i8</link>
+      <guid isPermaLink="false">bili_96609715-BV1SG411f7i8</guid>
+      <pubDate>Fri, 18 Aug 2023 13:53:40 +0000</pubDate>
+      <description>原文：https://www.reddit.com/r/nosleep/comments/16318f/plot_holes/
+作者：u/omegaokami
+翻译、播讲：小黑屋的貘</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1SG411f7i8.mp3" length="14737348" type="audio/mpeg"/>
+      <itunes:duration>00:30:42</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1SG411f7i8.jpg"/>
     </item>
   </channel>
 </rss>
