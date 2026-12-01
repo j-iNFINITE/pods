@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 01:12:40 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 01:14:39 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1994,6 +1994,22 @@ BGM：0:29 Bruno Wen-li - ヨスガノソラ メインテーマ -遠い空へ
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1Sc1TYsEEv.mp3" length="11775473" type="audio/mpeg"/>
       <itunes:duration>00:24:32</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1Sc1TYsEEv.jpg"/>
+    </item>
+    <item>
+      <title>自古以来我就很爱品尝宝石呢--日本奇幻微恐短篇集『夜行堂奇谭』--《黑椿翡章》</title>
+      <link>https://www.bilibili.com/video/BV1tTyZY8EXg</link>
+      <guid isPermaLink="false">bili_96609715-BV1tTyZY8EXg</guid>
+      <pubDate>Wed, 23 Oct 2024 13:00:00 +0000</pubDate>
+      <description>原文：https://note.com/tuguhito/n/na6da19cc9a9a
+BGM：0:02 増田俊郎 - 「籠のなか」
+2:36 高梨康治 - 舞 ~mai~
+4:58 S.E.N.S. - 高雅~メインテーマ
+6:00 高梨康治 - アキバの殺人鬼
+7:54 高梨康治 - 无 ~bukimi~
+10:34 川井憲次 - 永诀</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1tTyZY8EXg.mp3" length="5718199" type="audio/mpeg"/>
+      <itunes:duration>00:11:55</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1tTyZY8EXg.jpg"/>
     </item>
   </channel>
 </rss>
