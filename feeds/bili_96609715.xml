@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 04:58:45 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 05:02:33 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -3769,6 +3769,29 @@ BGM：1:08 Javier Navarrete - Fiamma&amp;#39;s Theme
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1xw411S7GM.mp3" length="16565920" type="audio/mpeg"/>
       <itunes:duration>00:34:31</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1xw411S7GM.jpg"/>
+    </item>
+    <item>
+      <title>Reddit恐怖短篇五则--民间传说|都市传说|宇宙恐怖|灵异案件|心理恐怖</title>
+      <link>https://www.bilibili.com/video/BV1MP411Y7yV</link>
+      <guid isPermaLink="false">bili_96609715-BV1MP411Y7yV</guid>
+      <pubDate>Wed, 30 Aug 2023 12:30:00 +0000</pubDate>
+      <description>一个篝火旁的故事：https://www.reddit.com/r/nosleep/comments/2ioklx/a_campfire_story/
+作者：u/vital_dual
+
+光环：https://www.reddit.com/r/nosleep/comments/6xer5n/i_can_see_peoples_auras_and_its_a_curse/
+作者已注销
+
+亡神星：https://www.reddit.com/r/nosleep/comments/gj0rma/mars_didnt_use_to_be_the_fourth_planet_on_the/
+作者：polonium
+
+作为证据的通灵板：https://www.reddit.com/r/nosleep/comments/pcljzp/this_is_the_only_homicide_case_where_a_u_s_judge/
+作者：u/ByfelsDisciple
+
+隐藏信息：https://www.reddit.com/r/nosleep/comments/c2g4dz/i_keep_seeing_hidden_messages_whenever_i_check/
+作者：Sam Haysom</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1MP411Y7yV.mp3" length="32777930" type="audio/mpeg"/>
+      <itunes:duration>01:08:17</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1MP411Y7yV.jpg"/>
     </item>
   </channel>
 </rss>
