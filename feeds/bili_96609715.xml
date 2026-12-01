@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 01:30:42 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 01:34:05 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2229,6 +2229,23 @@ BGM：0:25 高梨康治 - 悪魔の子
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1yW4219768.mp3" length="8591669" type="audio/mpeg"/>
       <itunes:duration>00:17:54</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1yW4219768.jpg"/>
+    </item>
+    <item>
+      <title>【完结】一旦被发现，它们就不会停止观察--Reddit都市传说《七扇门》P5</title>
+      <link>https://www.bilibili.com/video/BV1YU411U7e6</link>
+      <guid isPermaLink="false">bili_96609715-BV1YU411U7e6</guid>
+      <pubDate>Wed, 14 Aug 2024 13:00:00 +0000</pubDate>
+      <description>原文：https://www.reddit.com/r/nosleep/comments/4rtg67/playing_the_game_of_seven_doors/
+作者：shortCakeSlayer
+BGM：0:29 北村友香 - Eternal City
+4:07 Daniel Licht - Liddy Dies
+7:22 Sascha Dikiciyan - A Dream of Armageddon
+11:53 Audiomachine – Conundrum
+14:57 梶浦由記 - Puella in somnio
+17:24 Ben Salisbury; Suvi-Eeva Äikäs - My Eyes Are Always On You</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1YU411U7e6.mp3" length="9675437" type="audio/mpeg"/>
+      <itunes:duration>00:20:09</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1YU411U7e6.jpg"/>
     </item>
   </channel>
 </rss>
