@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 02:20:21 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 02:20:55 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2665,6 +2665,29 @@ BGM：0:57 old doll- 狂父
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1gU411o7tb.mp3" length="18333260" type="audio/mpeg"/>
       <itunes:duration>00:38:12</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1gU411o7tb.jpg"/>
+    </item>
+    <item>
+      <title>Reddit都市传说《淋浴声》《失踪者的日记》爱洗澡的人，运气都…跟不爱洗澡的人一样</title>
+      <link>https://www.bilibili.com/video/BV1tU411Z7xV</link>
+      <guid isPermaLink="false">bili_96609715-BV1tU411Z7xV</guid>
+      <pubDate>Sun, 19 May 2024 13:00:00 +0000</pubDate>
+      <description>原文及作者：https://www.reddit.com/r/nosleep/comments/1ce60h6/my_roommate_has_been_in_the_shower_for_more_than/
+Mr_Outlaw_
+https://www.reddit.com/r/nosleep/comments/uyevlk/a_girl_disappeared_in_japan_1967_recently_i_found/
+Tobias Malm
+翻译、播讲：小黑屋的貘
+BGM：0:07 Argy – Tataki
+1:56 大谷幸 - 血に潜む謎
+2:57 Ninja Tracks – Aperture
+5:00 梶浦由記 - M13 - 空の境界 Vol.7 殺人考察(後)
+5:53 Benjamin Wallfisch - Come Join The Clown, Eds
+7:30 MOSAIC.WAV - 記憶の中の間違った景色
+11:05 帆足圭吾,arai tasuku,Cassie Wei - 遊園施設 (Arranged by arai tasuku feat.momocashew from Mili)
+15:54 Endvra - Cthulhu Fhtagn
+23:31 何宇轩 - Erosion</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1tU411Z7xV.mp3" length="14774755" type="audio/mpeg"/>
+      <itunes:duration>00:30:47</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1tU411Z7xV.jpg"/>
     </item>
   </channel>
 </rss>
