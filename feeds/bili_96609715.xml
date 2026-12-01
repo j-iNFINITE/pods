@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 00:29:41 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:36:19 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1656,6 +1656,16 @@ BGM：0:32 増田俊郎 - 深淵
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1pRKGejEg5.mp3" length="12129700" type="audio/mpeg"/>
       <itunes:duration>00:25:16</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1pRKGejEg5.jpg"/>
+    </item>
+    <item>
+      <title>告别老熟鬼，迈向新一年</title>
+      <link>https://www.bilibili.com/video/BV1bTwWeVEJK</link>
+      <guid isPermaLink="false">bili_96609715-BV1bTwWeVEJK</guid>
+      <pubDate>Wed, 29 Jan 2025 13:00:00 +0000</pubDate>
+      <description>告别老熟鬼，迈向新一年</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1bTwWeVEJK.mp3" length="81679754" type="audio/mpeg"/>
+      <itunes:duration>03:46:53</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1bTwWeVEJK.jpg"/>
     </item>
   </channel>
 </rss>
