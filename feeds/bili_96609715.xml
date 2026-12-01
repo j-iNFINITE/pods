@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 00:09:35 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:11:42 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -1464,6 +1464,30 @@ BGM：0:14 曾志豪 - 美好时光
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1XidtY7EsZ.mp3" length="11830434" type="audio/mpeg"/>
       <itunes:duration>00:24:39</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1XidtY7EsZ.jpg"/>
+    </item>
+    <item>
+      <title>なつのさん系列日本恐怖怪谈《同归岬》《萤》</title>
+      <link>https://www.bilibili.com/video/BV1nwfPYNEna</link>
+      <guid isPermaLink="false">bili_96609715-BV1nwfPYNEna</guid>
+      <pubDate>Wed, 02 Apr 2025 13:00:00 +0000</pubDate>
+      <description>原文：https://nazolog.com/blog-entry-5140.html
+https://nazolog.com/blog-entry-5252.html
+BGM：0:12 増田俊郎 - 深淵
+2:44 高梨康治 - 悪魔の子
+4:50 川井憲次 - 真実
+6:14 川井憲次 - 奇怪
+7:51 佐藤直紀 - 过去の记忆
+8:47 神前暁 - 怪谈の恐怖
+9:49 高梨康治 - 妖 ~youkai~
+12:27 水谷広実 - きくり降临
+14:23 みかん箱,Foxtail-Grass Studio - 昼下がりの憂鬱
+18:35 増田俊郎 - 異変
+21:38 増田俊郎 - 月光
+25:18 高梨康治 - モノノ怪：：サミシ怪~samishige~
+28:11 増田俊郎 - 絆</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1nwfPYNEna.mp3" length="13932985" type="audio/mpeg"/>
+      <itunes:duration>00:29:02</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1nwfPYNEna.jpg"/>
     </item>
   </channel>
 </rss>
