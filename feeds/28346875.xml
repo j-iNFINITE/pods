@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 22:34:34 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 22:35:27 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -222,6 +222,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV143un6ZEjs.mp3" length="24623329" type="audio/mpeg"/>
       <itunes:duration>00:51:18</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV143un6ZEjs.jpg"/>
+    </item>
+    <item>
+      <title>【直播回放】新书上市连麦说鬼 2026年07月31日19点场 p01 0-新书上市连麦说鬼</title>
+      <link>https://www.bilibili.com/video/BV1f2GK6EE53</link>
+      <guid isPermaLink="false">28346875-BV1f2GK6EE53</guid>
+      <pubDate>Fri, 31 Jul 2026 16:00:50 +0000</pubDate>
+      <description>【直播回放】新书上市连麦说鬼 2026年07月31日19点场 p01 0-新书上市连麦说鬼</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1f2GK6EE53.mp3" length="57680348" type="audio/mpeg"/>
+      <itunes:duration>02:00:10</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1f2GK6EE53.jpg"/>
     </item>
     <item>
       <title>【道听途说180下】学生误入楼道循环结界，遭遇恐怖高跟鞋女人追逐，竟然意外发现它是循声行动！画廊贵妇最新后续，稿主小伙伴被贵妇严厉警告！</title>
