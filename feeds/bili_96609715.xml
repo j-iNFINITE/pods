@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 06:10:33 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 06:13:57 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4121,6 +4121,18 @@ https://udosia.wordpress.com/
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV18X4y1777f.mp3" length="15549443" type="audio/mpeg"/>
       <itunes:duration>00:32:24</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV18X4y1777f.jpg"/>
+    </item>
+    <item>
+      <title>【Reddit恐怖故事】我妈妈每周都按照一个固定的计划行事，但最近……</title>
+      <link>https://www.bilibili.com/video/BV11V4y1i7nF</link>
+      <guid isPermaLink="false">bili_96609715-BV11V4y1i7nF</guid>
+      <pubDate>Fri, 04 Aug 2023 12:45:00 +0000</pubDate>
+      <description>原文：https://www.reddit.com/r/nosleep/comments/nk24uv/my_mother_has_a_special_weekly_routine_but_lately/
+作者：u/likeeyedid
+翻译、播讲：小黑屋的貘</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV11V4y1i7nF.mp3" length="8981632" type="audio/mpeg"/>
+      <itunes:duration>00:18:43</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV11V4y1i7nF.jpg"/>
     </item>
   </channel>
 </rss>
