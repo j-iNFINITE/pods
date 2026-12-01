@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 04:33:42 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 04:37:04 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -3647,6 +3647,17 @@ BGM：1:08 Javier Navarrete - Fiamma&amp;#39;s Theme
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV18j411C75M.mp3" length="15340672" type="audio/mpeg"/>
       <itunes:duration>00:31:58</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV18j411C75M.jpg"/>
+    </item>
+    <item>
+      <title>有灵异体质的人偶尔会感觉身后有声音是吗？其实……</title>
+      <link>https://www.bilibili.com/video/BV1fu411w7FP</link>
+      <guid isPermaLink="false">bili_96609715-BV1fu411w7FP</guid>
+      <pubDate>Sun, 10 Sep 2023 12:00:00 +0000</pubDate>
+      <description>原文：https://www.ptt.cc/bbs/marvel/M.1649806390.A.86F.html
+作者：star227 (直樹殿)</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1fu411w7FP.mp3" length="10145223" type="audio/mpeg"/>
+      <itunes:duration>00:21:08</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1fu411w7FP.jpg"/>
     </item>
     <item>
       <title>我的妻子怀胎四年，又到了我们去看新的妇产科医生的时间【Reddit-nosleep】</title>
