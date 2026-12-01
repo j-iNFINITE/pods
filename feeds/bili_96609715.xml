@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 03:25:45 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 03:28:42 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -3191,6 +3191,28 @@ BGM：0:51佐藤史朗 - The Grudge That Transmigrates 転生する怨念
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1He41117Ak.mp3" length="16657034" type="audio/mpeg"/>
       <itunes:duration>00:34:42</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1He41117Ak.jpg"/>
+    </item>
+    <item>
+      <title>CreepyPasta都市传说——肉之步态【上】</title>
+      <link>https://www.bilibili.com/video/BV1CK4y1z7eR</link>
+      <guid isPermaLink="false">bili_96609715-BV1CK4y1z7eR</guid>
+      <pubDate>Sun, 14 Jan 2024 13:00:00 +0000</pubDate>
+      <description>原文：https://creepypasta.fandom.com/wiki/Fleshgait
+作者：EmpyrealInvective
+翻译、播讲：小黑屋的貘
+BGM：0:29 Nate Connelly - Don&amp;#39;t Leave Me Alone
+5:11 Tony Anderson,Bonnie Brooksbank – Arpège
+10:54 Daniel Licht - Don&amp;#39;t Be Sorry
+15:08 Christopher Young - Silent Screams
+16:33 Proyecto Oniric - Sinuous Delirium
+19:43 吴欣颖 - 大肆杀
+21:18 内山修作 – Memories
+23:36 John Williams - The Last Night
+25:41 Samuel Laflamme - That Lake Is Wrong
+27:54 川井憲次 - 怪谈のおしまい</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1CK4y1z7eR.mp3" length="14311238" type="audio/mpeg"/>
+      <itunes:duration>00:29:49</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1CK4y1z7eR.jpg"/>
     </item>
   </channel>
 </rss>
