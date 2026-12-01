@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 11:22:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 11:24:49 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -5504,6 +5504,18 @@ P.S.因为我不懂日语，翻译有出入请见谅。最大的bug为，制作�
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV17M411c7Vb.mp3" length="16026543" type="audio/mpeg"/>
       <itunes:duration>00:33:23</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV17M411c7Vb.jpg"/>
+    </item>
+    <item>
+      <title>本土克苏鲁力作《黑太岁》全文有声书-第一集</title>
+      <link>https://www.bilibili.com/video/BV1g54y1A7Mo</link>
+      <guid isPermaLink="false">bili_96609715-BV1g54y1A7Mo</guid>
+      <pubDate>Sun, 19 Feb 2023 13:01:28 +0000</pubDate>
+      <description>作者：oobmab
+原文地址：https://trow.cc/board/showtopic=28347
+播讲、制作：小黑屋的貘</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1g54y1A7Mo.mp3" length="13500599" type="audio/mpeg"/>
+      <itunes:duration>00:28:08</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1g54y1A7Mo.jpg"/>
     </item>
   </channel>
 </rss>
