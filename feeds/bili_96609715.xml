@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 06:24:51 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 06:25:39 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4188,6 +4188,18 @@ https://udosia.wordpress.com/
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1mh4y1k7Yd.mp3" length="10208761" type="audio/mpeg"/>
       <itunes:duration>00:21:16</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1mh4y1k7Yd.jpg"/>
+    </item>
+    <item>
+      <title>失踪的朋友发邮件邀请我玩一个叫做《恐怖公馆》的文本互动游戏【Reddit-nosleep恐怖故事】</title>
+      <link>https://www.bilibili.com/video/BV1Vu411G75W</link>
+      <guid isPermaLink="false">bili_96609715-BV1Vu411G75W</guid>
+      <pubDate>Wed, 26 Jul 2023 12:00:00 +0000</pubDate>
+      <description>原文：https://www.reddit.com/r/nosleep/comments/74wxom/the_dark_mansion_a_text_based_horror_game/
+作者：TaraDevlin
+翻译、播讲：小黑屋的貘</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1Vu411G75W.mp3" length="10802255" type="audio/mpeg"/>
+      <itunes:duration>00:22:30</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1Vu411G75W.jpg"/>
     </item>
     <item>
       <title>每天凌晨，“打卡失败”的声音在无人的厂房里不断回荡</title>
