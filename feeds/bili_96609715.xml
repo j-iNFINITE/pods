@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 09:39:03 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 09:42:29 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -5071,6 +5071,18 @@ pps：龙龙的结巴人设是因为我学不出那么多孩子的声音，给�
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1d14y1S71E.mp3" length="7501639" type="audio/mpeg"/>
       <itunes:duration>00:15:38</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1d14y1S71E.jpg"/>
+    </item>
+    <item>
+      <title>我收到两封信，它来自——《一个看着你长大的女孩》Reddit恐怖故事</title>
+      <link>https://www.bilibili.com/video/BV1xm4y1v72W</link>
+      <guid isPermaLink="false">bili_96609715-BV1xm4y1v72W</guid>
+      <pubDate>Thu, 15 Jun 2023 11:17:24 +0000</pubDate>
+      <description>原文：https://www.reddit.com/r/nosleep/comments/83vwgw/letter_from_the_girl_who_watched_you_grow_up/
+作者：MTLStoriesPaty
+翻译、播讲、制作：小黑屋的貘</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1xm4y1v72W.mp3" length="12105041" type="audio/mpeg"/>
+      <itunes:duration>00:25:13</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1xm4y1v72W.jpg"/>
     </item>
   </channel>
 </rss>
