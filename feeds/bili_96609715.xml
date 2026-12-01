@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 06:53:16 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 06:56:49 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4345,6 +4345,18 @@ https://udosia.wordpress.com/
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV12N411Y7pF.mp3" length="10457229" type="audio/mpeg"/>
       <itunes:duration>00:21:47</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV12N411Y7pF.jpg"/>
+    </item>
+    <item>
+      <title>二位男主真名揭晓，合力解决废弃隧道离奇失踪案--日本奇幻微恐短篇集『夜行堂奇谭』--《至双相遭》</title>
+      <link>https://www.bilibili.com/video/BV1qM4y1x7DG</link>
+      <guid isPermaLink="false">bili_96609715-BV1qM4y1x7DG</guid>
+      <pubDate>Mon, 17 Jul 2023 12:00:00 +0000</pubDate>
+      <description>原文：https://kowabana.jp/stories/31176
+作者：嗣人
+翻译、播讲：小黑屋的貘</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1qM4y1x7DG.mp3" length="21127735" type="audio/mpeg"/>
+      <itunes:duration>00:44:01</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1qM4y1x7DG.jpg"/>
     </item>
   </channel>
 </rss>
