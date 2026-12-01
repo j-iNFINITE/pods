@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 08:30:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 08:34:16 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4832,6 +4832,19 @@ pps：龙龙的结巴人设是因为我学不出那么多孩子的声音，给�
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1WV4y1a7tS.mp3" length="8434524" type="audio/mpeg"/>
       <itunes:duration>00:17:34</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1WV4y1a7tS.jpg"/>
+    </item>
+    <item>
+      <title>这就是真正的“鬼市”吧--日本奇幻微恐短篇集『夜行堂奇谭』--《狱夜古市》</title>
+      <link>https://www.bilibili.com/video/BV1YX4y1p7xp</link>
+      <guid isPermaLink="false">bili_96609715-BV1YX4y1p7xp</guid>
+      <pubDate>Fri, 30 Jun 2023 09:00:00 +0000</pubDate>
+      <description>原文：https://kowabana.jp/stories/18819
+作者：嗣人
+翻译：kaku310406
+翻译、播讲：小黑屋的貘</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1YX4y1p7xp.mp3" length="14666295" type="audio/mpeg"/>
+      <itunes:duration>00:30:33</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1YX4y1p7xp.jpg"/>
     </item>
     <item>
       <title>无意间闯入了一家神秘的古董店--日本奇幻微恐短篇集『夜行堂奇谭』--《鱼魂契过》</title>
