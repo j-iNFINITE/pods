@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/3546849432570793?sort_field=pubtime&amp;oid=117591557281284&amp;bvid=BV15eWu65EvJ</link>
     <description>机器商店的员工</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 13:43:05 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 13:46:41 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_3546849432570793.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>机器商店的员工</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -296,6 +296,22 @@ www.reddit.com/r/nosleep/comments/1jud6nt/i_grew_up_on_an_island_with_one_rule_n
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_3546849432570793/BV1vhLG6eEKz.mp3" length="23115123" type="audio/mpeg"/>
       <itunes:duration>00:48:09</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_3546849432570793/BV1vhLG6eEKz.jpg"/>
+    </item>
+    <item>
+      <title>我是名高中生，我发现了一个空白公交站。</title>
+      <link>https://www.bilibili.com/video/BV152R4BMEBK</link>
+      <guid isPermaLink="false">bili_3546849432570793-BV152R4BMEBK</guid>
+      <pubDate>Wed, 06 May 2026 10:03:34 +0000</pubDate>
+      <description>较高程度改编，与原贴有一定差异。
+
+原贴地址：kikikaikai.kusuguru.co.jp/26668
+
+部分bgm来自：Artlist.io
+
+部分素材图片来自：Pexels.com</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_3546849432570793/BV152R4BMEBK.mp3" length="14922287" type="audio/mpeg"/>
+      <itunes:duration>00:31:05</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_3546849432570793/BV152R4BMEBK.jpg"/>
     </item>
   </channel>
 </rss>
