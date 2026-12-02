@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 02 Dec 2026 02:14:07 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 02:18:32 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2546,6 +2546,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1MK4y1q7UD.mp3" length="23752727" type="audio/mpeg"/>
       <itunes:duration>00:49:29</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1MK4y1q7UD.jpg"/>
+    </item>
+    <item>
+      <title>【直播回放】深夜直播间，温暖你我心 2024年1月26日19点场</title>
+      <link>https://www.bilibili.com/video/BV1HN4y1J7Fk</link>
+      <guid isPermaLink="false">28346875-BV1HN4y1J7Fk</guid>
+      <pubDate>Fri, 26 Jan 2024 20:42:15 +0000</pubDate>
+      <description>【直播回放】深夜直播间，温暖你我心 2024年1月26日19点场</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1HN4y1J7Fk.mp3" length="96167370" type="audio/mpeg"/>
+      <itunes:duration>04:27:08</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1HN4y1J7Fk.jpg"/>
     </item>
     <item>
       <title>【道听途说117上】诡异室友深夜站在你床头摆弄美工刀，她的行为越发可怕，她开始和我们错开生活作息......</title>
