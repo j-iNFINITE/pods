@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 02 Dec 2026 12:46:50 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 12:49:07 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -3837,6 +3837,16 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1As4y1r7rJ.mp3" length="17353146" type="audio/mpeg"/>
       <itunes:duration>00:36:09</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1As4y1r7rJ.jpg"/>
+    </item>
+    <item>
+      <title>【直播回放】灵异の聊天＆游戏 2023年7月7日19点场</title>
+      <link>https://www.bilibili.com/video/BV1gh411P7CV</link>
+      <guid isPermaLink="false">28346875-BV1gh411P7CV</guid>
+      <pubDate>Fri, 07 Jul 2023 22:44:25 +0000</pubDate>
+      <description>【直播回放】灵异の聊天＆游戏 2023年7月7日19点场</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1gh411P7CV.mp3" length="92784539" type="audio/mpeg"/>
+      <itunes:duration>03:13:18</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1gh411P7CV.jpg"/>
     </item>
     <item>
       <title>【道听途说104上】面对山中巨大诡异生物夜晚行走，山神娶亲派出长蛇护卫？梦中神仙附体又是一怎么回事</title>
