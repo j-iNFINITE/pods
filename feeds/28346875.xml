@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 02 Dec 2026 13:06:11 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 13:15:06 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -5457,6 +5457,16 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1eT4y1a7nn.mp3" length="16192256" type="audio/mpeg"/>
       <itunes:duration>00:33:44</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1eT4y1a7nn.jpg"/>
+    </item>
+    <item>
+      <title>【直播回放】恐怖の游戏，灵异聊天 2022年4月16日18点场</title>
+      <link>https://www.bilibili.com/video/BV1Q3411T7U4</link>
+      <guid isPermaLink="false">28346875-BV1Q3411T7U4</guid>
+      <pubDate>Sun, 17 Apr 2022 07:25:35 +0000</pubDate>
+      <description>【直播回放】恐怖の游戏，灵异聊天 2022年4月16日18点场</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1Q3411T7U4.mp3" length="66705837" type="audio/mpeg"/>
+      <itunes:duration>04:37:56</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1Q3411T7U4.jpg"/>
     </item>
     <item>
       <title>一本漫画书竟然能预言未来？十三个预言又有那些已经实现了？解密漫画《我所看见的未来》</title>
