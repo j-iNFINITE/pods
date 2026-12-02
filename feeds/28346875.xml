@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 02 Dec 2026 12:19:40 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 12:26:46 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -5681,6 +5681,16 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1mg411K75Y.mp3" length="10617525" type="audio/mpeg"/>
       <itunes:duration>00:22:07</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1mg411K75Y.jpg"/>
+    </item>
+    <item>
+      <title>【直播回放】何金银生日会 2021年11月10日18点场</title>
+      <link>https://www.bilibili.com/video/BV1uv411M76h</link>
+      <guid isPermaLink="false">28346875-BV1uv411M76h</guid>
+      <pubDate>Thu, 11 Nov 2021 10:39:53 +0000</pubDate>
+      <description>【直播回放】何金银生日会 2021年11月10日18点场</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1uv411M76h.mp3" length="88034242" type="audio/mpeg"/>
+      <itunes:duration>04:04:32</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1uv411M76h.jpg"/>
     </item>
     <item>
       <title>农田里突然出现绿色皮肤的小孩，穿着奇怪的衣服，说着陌生的语言，自称来自圣马丁！</title>
