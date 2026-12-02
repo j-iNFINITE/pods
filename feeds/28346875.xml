@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 02 Dec 2026 08:19:30 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 08:22:40 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2169,6 +2169,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1g4sdeFEyd.mp3" length="18131595" type="audio/mpeg"/>
       <itunes:duration>00:37:46</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1g4sdeFEyd.jpg"/>
+    </item>
+    <item>
+      <title>【直播回放】深夜情感直播间，温暖你的心~ 2024年09月27日20点场</title>
+      <link>https://www.bilibili.com/video/BV18QsfezE6P</link>
+      <guid isPermaLink="false">28346875-BV18QsfezE6P</guid>
+      <pubDate>Fri, 27 Sep 2024 19:33:25 +0000</pubDate>
+      <description>【直播回放】深夜情感直播间，温暖你的心~ 2024年09月27日20点场</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV18QsfezE6P.mp3" length="13837273" type="audio/mpeg"/>
+      <itunes:duration>00:28:50</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV18QsfezE6P.jpg"/>
     </item>
     <item>
       <title>【直播回放】深夜情感直播间，温暖你的心~ 2024年09月27日19点场</title>
