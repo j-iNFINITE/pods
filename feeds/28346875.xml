@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 02 Dec 2026 04:01:17 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 04:08:06 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -3015,6 +3015,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1K34y1P7AZ.mp3" length="21391050" type="audio/mpeg"/>
       <itunes:duration>00:44:34</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1K34y1P7AZ.jpg"/>
+    </item>
+    <item>
+      <title>【直播回放】深夜情感直播间，温暖你的心~ 2023年9月22日19点场</title>
+      <link>https://www.bilibili.com/video/BV1rz4y1V7wi</link>
+      <guid isPermaLink="false">28346875-BV1rz4y1V7wi</guid>
+      <pubDate>Fri, 22 Sep 2023 18:59:00 +0000</pubDate>
+      <description>【直播回放】深夜情感直播间，温暖你的心~ 2023年9月22日19点场</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1rz4y1V7wi.mp3" length="77272532" type="audio/mpeg"/>
+      <itunes:duration>03:34:39</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1rz4y1V7wi.jpg"/>
     </item>
     <item>
       <title>台湾最诡异的传说红衣小女孩，一路尾随登山队伍，期间队员面露獠牙回家后暴毙身亡</title>
