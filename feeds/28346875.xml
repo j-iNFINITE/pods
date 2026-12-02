@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 02 Dec 2026 07:54:30 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 07:56:38 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2106,6 +2106,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1Rf2DYtEbH.mp3" length="57761440" type="audio/mpeg"/>
       <itunes:duration>02:00:20</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1Rf2DYtEbH.jpg"/>
+    </item>
+    <item>
+      <title>【直播回放】深夜情感直播间，温暖你的心~ 2024年10月11日19点场</title>
+      <link>https://www.bilibili.com/video/BV13P2SY7EN7</link>
+      <guid isPermaLink="false">28346875-BV13P2SY7EN7</guid>
+      <pubDate>Fri, 11 Oct 2024 12:20:08 +0000</pubDate>
+      <description>【直播回放】深夜情感直播间，温暖你的心~ 2024年10月11日19点场</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV13P2SY7EN7.mp3" length="8834302" type="audio/mpeg"/>
+      <itunes:duration>00:18:24</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV13P2SY7EN7.jpg"/>
     </item>
     <item>
       <title>【道听途说135上】疫情大楼频繁闹鬼，外卖员上门送餐遭遇鬼母子追逐！回家的路上我竟然遭遇伪人袭击，他们要喂我‘吃菜’！</title>
