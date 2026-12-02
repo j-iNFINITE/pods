@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 02 Dec 2026 12:42:50 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 12:46:50 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -3805,6 +3805,16 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV11m4y1E7gH.mp3" length="74896930" type="audio/mpeg"/>
       <itunes:duration>02:36:02</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV11m4y1E7gH.jpg"/>
+    </item>
+    <item>
+      <title>【直播回放】灵异の聊天＆游戏 2023年7月14日19点场</title>
+      <link>https://www.bilibili.com/video/BV1TP411k7pK</link>
+      <guid isPermaLink="false">28346875-BV1TP411k7pK</guid>
+      <pubDate>Fri, 14 Jul 2023 17:34:00 +0000</pubDate>
+      <description>【直播回放】灵异の聊天＆游戏 2023年7月14日19点场</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1TP411k7pK.mp3" length="30446553" type="audio/mpeg"/>
+      <itunes:duration>01:03:26</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1TP411k7pK.jpg"/>
     </item>
     <item>
       <title>五人下潜无人生还，泰坦潜水艇究竟发生了什么？</title>
