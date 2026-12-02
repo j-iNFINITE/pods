@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 02 Dec 2026 01:51:33 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 01:58:57 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2440,6 +2440,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1Cy421B7sj.mp3" length="20961804" type="audio/mpeg"/>
       <itunes:duration>00:43:40</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1Cy421B7sj.jpg"/>
+    </item>
+    <item>
+      <title>【直播回放】深夜直播间，温暖你我心 2024年3月1日19点场</title>
+      <link>https://www.bilibili.com/video/BV1DK42147kD</link>
+      <guid isPermaLink="false">28346875-BV1DK42147kD</guid>
+      <pubDate>Fri, 01 Mar 2024 20:09:04 +0000</pubDate>
+      <description>【直播回放】深夜直播间，温暖你我心 2024年3月1日19点场</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1DK42147kD.mp3" length="87424387" type="audio/mpeg"/>
+      <itunes:duration>04:02:51</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1DK42147kD.jpg"/>
     </item>
     <item>
       <title>日本历史上最为严重的熊灾，扑杀儿童妇女，吞噬孕妇腹中胎儿，7死3重伤的惨剧——日本三毛别羆事件</title>
