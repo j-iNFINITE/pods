@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 02 Dec 2026 14:54:37 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 15:40:03 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,16 @@
       <title>時雨要</title>
       <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     </image>
+    <item>
+      <title>古希腊人吃什么？简单说说古希腊的饮食历史</title>
+      <link>https://www.bilibili.com/video/BV1ea1ezEE3T</link>
+      <guid isPermaLink="false">bili_494050-BV1ea1ezEE3T</guid>
+      <pubDate>Tue, 01 Dec 2026 10:28:59 +0000</pubDate>
+      <description>古希腊人吃什么？简单说说古希腊的饮食历史</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1ea1ezEE3T.mp3" length="6023727" type="audio/mpeg"/>
+      <itunes:duration>00:12:33</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1ea1ezEE3T.jpg"/>
+    </item>
     <item>
       <title>日本统治地球？丰臣秀吉杀穿地狱？明治时代无脑历史文《丰臣再兴记》介绍·第二回</title>
       <link>https://www.bilibili.com/video/BV1uV1JzNEqL</link>
