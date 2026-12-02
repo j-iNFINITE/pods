@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 02 Dec 2026 13:44:16 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 13:48:38 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -666,6 +666,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1L9wkzPEGc.mp3" length="25070127" type="audio/mpeg"/>
       <itunes:duration>00:52:14</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1L9wkzPEGc.jpg"/>
+    </item>
+    <item>
+      <title>【直播回放】带派！深夜情感电台，无数暖心 2026年03月13日18点场 p01 0-带派！深夜情感电台，无数暖心</title>
+      <link>https://www.bilibili.com/video/BV1GVwJzAEZt</link>
+      <guid isPermaLink="false">28346875-BV1GVwJzAEZt</guid>
+      <pubDate>Fri, 13 Mar 2026 15:33:09 +0000</pubDate>
+      <description>【直播回放】带派！深夜情感电台，无数暖心 2026年03月13日18点场 p01 0-带派！深夜情感电台，无数暖心</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1GVwJzAEZt.mp3" length="57680348" type="audio/mpeg"/>
+      <itunes:duration>02:00:10</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1GVwJzAEZt.jpg"/>
     </item>
     <item>
       <title>【道听途说170下】傻子家中的冰箱藏满了各种肉块，我明白傻子可能并不傻；民国女鬼惨死竟然被人定魂在原地，执念深重无法超度</title>
