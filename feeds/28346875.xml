@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 02 Dec 2026 12:50:13 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 12:57:09 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -5357,6 +5357,16 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1Sa411J7oq.mp3" length="23611659" type="audio/mpeg"/>
       <itunes:duration>00:49:11</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1Sa411J7oq.jpg"/>
+    </item>
+    <item>
+      <title>【直播回放】灵异の聊天 2022年5月14日18点场</title>
+      <link>https://www.bilibili.com/video/BV1rS4y1b7EP</link>
+      <guid isPermaLink="false">28346875-BV1rS4y1b7EP</guid>
+      <pubDate>Sat, 14 May 2022 18:31:33 +0000</pubDate>
+      <description>【直播回放】灵异の聊天 2022年5月14日18点场</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1rS4y1b7EP.mp3" length="97835489" type="audio/mpeg"/>
+      <itunes:duration>04:31:46</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1rS4y1b7EP.jpg"/>
     </item>
     <item>
       <title>3426名儿童离奇失踪？奇怪生物入侵？曼德拉县到底发生了什么？</title>
