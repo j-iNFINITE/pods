@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 02 Dec 2026 03:44:26 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 03:48:44 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2896,6 +2896,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV18w411z7Fc.mp3" length="23178870" type="audio/mpeg"/>
       <itunes:duration>00:48:17</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV18w411z7Fc.jpg"/>
+    </item>
+    <item>
+      <title>【直播回放】深夜情感直播间，温暖你的心~ 2023年10月27日19点场</title>
+      <link>https://www.bilibili.com/video/BV1te411d7A1</link>
+      <guid isPermaLink="false">28346875-BV1te411d7A1</guid>
+      <pubDate>Fri, 27 Oct 2023 20:07:02 +0000</pubDate>
+      <description>【直播回放】深夜情感直播间，温暖你的心~ 2023年10月27日19点场</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1te411d7A1.mp3" length="86770185" type="audio/mpeg"/>
+      <itunes:duration>04:01:02</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1te411d7A1.jpg"/>
     </item>
     <item>
       <title>【道听途说112上】诡异女子冒充我的妈妈来接走我！室友减肥竟然吃生肉？活人名字刻墓碑贴上胶带居然被撕下！</title>
