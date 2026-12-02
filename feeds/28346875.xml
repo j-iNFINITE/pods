@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 02 Dec 2026 03:53:13 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 03:57:19 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2949,6 +2949,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1zN411b7L7.mp3" length="18367115" type="audio/mpeg"/>
       <itunes:duration>00:38:16</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1zN411b7L7.jpg"/>
+    </item>
+    <item>
+      <title>【直播回放】深夜情感直播间，温暖你的心~ 2023年10月13日19点场</title>
+      <link>https://www.bilibili.com/video/BV16H4y1R75X</link>
+      <guid isPermaLink="false">28346875-BV16H4y1R75X</guid>
+      <pubDate>Fri, 13 Oct 2023 18:49:25 +0000</pubDate>
+      <description>【直播回放】深夜情感直播间，温暖你的心~ 2023年10月13日19点场</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV16H4y1R75X.mp3" length="86597150" type="audio/mpeg"/>
+      <itunes:duration>04:00:33</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV16H4y1R75X.jpg"/>
     </item>
     <item>
       <title>【道听途说111上】我有一个来自下水道的朋友，跨域几十公里从地下来找我；妹妹被邪祟缠身，到底该如何解脱？</title>
