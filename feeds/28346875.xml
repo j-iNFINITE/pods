@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 02 Dec 2026 10:45:18 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 10:49:30 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2687,6 +2687,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1st421w7Ba.mp3" length="24938477" type="audio/mpeg"/>
       <itunes:duration>00:51:57</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1st421w7Ba.jpg"/>
+    </item>
+    <item>
+      <title>【直播回放】深夜情感直播间，温暖你的心~ 2024年4月26日19点场</title>
+      <link>https://www.bilibili.com/video/BV1aF4m1w7ni</link>
+      <guid isPermaLink="false">28346875-BV1aF4m1w7ni</guid>
+      <pubDate>Fri, 26 Apr 2024 18:48:56 +0000</pubDate>
+      <description>【直播回放】深夜情感直播间，温暖你的心~ 2024年4月26日19点场</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1aF4m1w7ni.mp3" length="88884691" type="audio/mpeg"/>
+      <itunes:duration>04:06:54</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1aF4m1w7ni.jpg"/>
     </item>
     <item>
       <title>类“伪人”生物入侵人类社会，巴斯伍德县里究竟藏着什么恐怖秘密，七人探索小队最后竟只有两人生还</title>
