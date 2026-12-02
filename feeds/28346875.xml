@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 02 Dec 2026 02:49:08 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 02:55:37 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2655,6 +2655,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1YN4y1x7TQ.mp3" length="71300575" type="audio/mpeg"/>
       <itunes:duration>04:57:05</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1YN4y1x7TQ.jpg"/>
+    </item>
+    <item>
+      <title>【直播回放】深夜情感直播间，温暖你我的心~ 2023年12月22日19点场</title>
+      <link>https://www.bilibili.com/video/BV13N4y1z74S</link>
+      <guid isPermaLink="false">28346875-BV13N4y1z74S</guid>
+      <pubDate>Fri, 22 Dec 2023 18:53:23 +0000</pubDate>
+      <description>【直播回放】深夜情感直播间，温暖你我的心~ 2023年12月22日19点场</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV13N4y1z74S.mp3" length="68323452" type="audio/mpeg"/>
+      <itunes:duration>04:44:41</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV13N4y1z74S.jpg"/>
     </item>
     <item>
       <title>蓝可儿事发酒店！修建以来自杀他杀案件无数，被誉为死亡酒店。</title>
