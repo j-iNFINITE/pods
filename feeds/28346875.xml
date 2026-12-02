@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 02 Dec 2026 14:24:55 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 14:33:09 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4071,6 +4071,16 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1cs4y1C7Ff.mp3" length="21187712" type="audio/mpeg"/>
       <itunes:duration>00:44:08</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1cs4y1C7Ff.jpg"/>
+    </item>
+    <item>
+      <title>【直播回放】灵异の聊天＆游戏 2023年6月16日20点场</title>
+      <link>https://www.bilibili.com/video/BV1ro4y1A71A</link>
+      <guid isPermaLink="false">28346875-BV1ro4y1A71A</guid>
+      <pubDate>Fri, 16 Jun 2023 22:30:48 +0000</pubDate>
+      <description>【直播回放】灵异の聊天＆游戏 2023年6月16日20点场</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1ro4y1A71A.mp3" length="85152996" type="audio/mpeg"/>
+      <itunes:duration>03:56:32</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1ro4y1A71A.jpg"/>
     </item>
     <item>
       <title>半夜偷窥，自动位移，诡异的说话声，你真的放心把你的娃娃放在床头吗？</title>
