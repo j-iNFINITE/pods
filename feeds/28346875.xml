@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 02 Dec 2026 10:49:30 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 10:54:46 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2720,6 +2720,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1hE421M7Cn.mp3" length="17204769" type="audio/mpeg"/>
       <itunes:duration>00:35:51</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1hE421M7Cn.jpg"/>
+    </item>
+    <item>
+      <title>【直播回放】深夜情感直播间，温暖你的心~ 2024年4月19日19点场</title>
+      <link>https://www.bilibili.com/video/BV13C411374V</link>
+      <guid isPermaLink="false">28346875-BV13C411374V</guid>
+      <pubDate>Fri, 19 Apr 2024 17:27:32 +0000</pubDate>
+      <description>【直播回放】深夜情感直播间，温暖你的心~ 2024年4月19日19点场</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV13C411374V.mp3" length="94288120" type="audio/mpeg"/>
+      <itunes:duration>04:21:55</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV13C411374V.jpg"/>
     </item>
     <item>
       <title>【道听途说123上 】男子深夜开车偶遇另一个自己，恐怖刺耳的卡祖笛声，时空的交错，到底是怎么回事？</title>
