@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 02 Dec 2026 04:46:48 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 04:48:32 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -3234,6 +3234,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1414y1i754.mp3" length="23716783" type="audio/mpeg"/>
       <itunes:duration>00:49:25</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1414y1i754.jpg"/>
+    </item>
+    <item>
+      <title>【直播回放】灵异の聊天＆游戏 2023年8月11日20点场</title>
+      <link>https://www.bilibili.com/video/BV1GN411z7vX</link>
+      <guid isPermaLink="false">28346875-BV1GN411z7vX</guid>
+      <pubDate>Sat, 12 Aug 2023 03:01:38 +0000</pubDate>
+      <description>【直播回放】灵异の聊天＆游戏 2023年8月11日20点场</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1GN411z7vX.mp3" length="69033172" type="audio/mpeg"/>
+      <itunes:duration>02:23:49</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1GN411z7vX.jpg"/>
     </item>
     <item>
       <title>上海中日风水大战，九菊一组妄图斩断上海龙脉！</title>
