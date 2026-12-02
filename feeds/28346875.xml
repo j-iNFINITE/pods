@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 02 Dec 2026 13:54:24 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 13:55:50 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -783,6 +783,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1P2kPBdEMv.mp3" length="25594248" type="audio/mpeg"/>
       <itunes:duration>00:53:19</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1P2kPBdEMv.jpg"/>
+    </item>
+    <item>
+      <title>【直播回放】带派！继续深夜情感电台，无数暖心 2026年01月16日18点场 p01 0-带派！继续深夜情感电台，无数暖心</title>
+      <link>https://www.bilibili.com/video/BV1cGrCBbExA</link>
+      <guid isPermaLink="false">28346875-BV1cGrCBbExA</guid>
+      <pubDate>Fri, 16 Jan 2026 16:51:50 +0000</pubDate>
+      <description>【直播回放】带派！继续深夜情感电台，无数暖心 2026年01月16日18点场 p01 0-带派！继续深夜情感电台，无数暖心</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1cGrCBbExA.mp3" length="57680348" type="audio/mpeg"/>
+      <itunes:duration>02:00:10</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1cGrCBbExA.jpg"/>
     </item>
     <item>
       <title>【道听途说167上】小孩哥偷吃坟头贡品遭报复，过年杀猪遭遇无法解释事件，接生婆给鬼接生背后竟然另有隐情？！</title>
