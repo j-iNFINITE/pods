@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 02 Dec 2026 03:11:40 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 03:12:42 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -2738,6 +2738,16 @@
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1JH4y1C7J4.mp3" length="75837783" type="audio/mpeg"/>
       <itunes:duration>03:30:40</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1JH4y1C7J4.jpg"/>
+    </item>
+    <item>
+      <title>【直播回放】深夜情感直播间，温暖你我的心~ 2023年12月1日18点场</title>
+      <link>https://www.bilibili.com/video/BV1ou4y1G7Nu</link>
+      <guid isPermaLink="false">28346875-BV1ou4y1G7Nu</guid>
+      <pubDate>Fri, 01 Dec 2023 17:56:09 +0000</pubDate>
+      <description>【直播回放】深夜情感直播间，温暖你我的心~ 2023年12月1日18点场</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1ou4y1G7Nu.mp3" length="28507432" type="audio/mpeg"/>
+      <itunes:duration>00:59:23</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1ou4y1G7Nu.jpg"/>
     </item>
     <item>
       <title>7人登山队先后遭遇发疯，口鼻流血，失去理智几乎全员丧生，仅仅只有一人生还，到底他们是遭遇了什么？</title>
