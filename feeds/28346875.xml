@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 02 Dec 2026 05:40:48 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 05:43:11 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -4171,6 +4171,16 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1Se4y1v79o.mp3" length="20103936" type="audio/mpeg"/>
       <itunes:duration>00:41:53</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1Se4y1v79o.jpg"/>
+    </item>
+    <item>
+      <title>【直播回放】灵异の聊天＆游戏 2022年10月15日18点场</title>
+      <link>https://www.bilibili.com/video/BV1Lt4y1F7ML</link>
+      <guid isPermaLink="false">28346875-BV1Lt4y1F7ML</guid>
+      <pubDate>Sat, 15 Oct 2022 17:36:33 +0000</pubDate>
+      <description>【直播回放】灵异の聊天＆游戏 2022年10月15日18点场</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1Lt4y1F7ML.mp3" length="41612116" type="audio/mpeg"/>
+      <itunes:duration>01:26:41</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1Lt4y1F7ML.jpg"/>
     </item>
     <item>
       <title>我被外星人绑架上飞船，险些被三个橙色外星人解剖！伐木工自述被绑上外星飞船的经历</title>
