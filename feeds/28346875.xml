@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/28346875?sort_field=pubtime&amp;oid=117608586223103&amp;bvid=BV1ZYWi6fEdF</link>
     <description>大佬何金银</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 02 Dec 2026 12:17:07 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 12:19:07 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/28346875.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大佬何金银</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -5527,6 +5527,16 @@ US2004091493 (A1)</description>
       <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1Gq4y127Um.mp3" length="15307855" type="audio/mpeg"/>
       <itunes:duration>00:31:53</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1Gq4y127Um.jpg"/>
+    </item>
+    <item>
+      <title>【直播回放】大家一起迎接新年！ 2021年12月31日16点场</title>
+      <link>https://www.bilibili.com/video/BV1qi4y1X7Zz</link>
+      <guid isPermaLink="false">28346875-BV1qi4y1X7Zz</guid>
+      <pubDate>Sat, 01 Jan 2022 08:04:38 +0000</pubDate>
+      <description>【直播回放】大家一起迎接新年！ 2021年12月31日16点场</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/28346875/BV1qi4y1X7Zz.mp3" length="90636847" type="audio/mpeg"/>
+      <itunes:duration>03:08:50</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/28346875/BV1qi4y1X7Zz.jpg"/>
     </item>
     <item>
       <title>动物园规则怪谈解析，为什么大象会鲸鱼馆里游泳？兔子血和山羊肉到底代表什么?</title>
