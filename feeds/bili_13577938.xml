@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 02 Dec 2026 15:43:30 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 13:22:41 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,18 @@
       <title>大范的怪谈酒馆</title>
       <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     </image>
+    <item>
+      <title>仔细看这些日本综艺片段！好像拍到了什么不该有的东西...丨灵异放送事故丨去乡下借宿吧丨突击隔壁的快捷厨房丨世界惊奇新闻丨你的综艺资讯秀</title>
+      <link>https://www.bilibili.com/video/BV1xjkHzFECP</link>
+      <guid isPermaLink="false">bili_13577938-BV1xjkHzFECP</guid>
+      <pubDate>Fri, 04 Dec 2026 13:00:00 +0000</pubDate>
+      <description>你们有没有小时候看一些综艺的时候，发现好像有哪个瞬间看到了大人没注意到的灵异画面？
+这一支影片就搜罗了大量这样的灵异放送事故，欢迎各位前来盯帧。
+制作：@暴躁柠檬鸽子亦</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1xjkHzFECP.mp3" length="840623" type="audio/mpeg"/>
+      <itunes:duration>00:01:45</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1xjkHzFECP.jpg"/>
+    </item>
     <item>
       <title>我的小屋通常在深冬没人拜访，但今晚却响起了敲门声...丨林雪丨欧美怪谈podcast丨林地邪物</title>
       <link>https://www.bilibili.com/video/BV1SV1YzrEhv</link>
