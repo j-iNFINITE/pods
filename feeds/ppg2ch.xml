@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/3632320500205901/?sort_field=pubtime&amp;tid=0&amp;oid=117675929896514&amp;bvid=BV1nqy6zLERL</link>
     <description>泡泡君-2ch论坛</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 03 Dec 2026 13:09:20 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 10:07:27 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/ppg2ch.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>泡泡君-2ch论坛</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,16 @@
       <title>泡泡君-2ch论坛</title>
       <link>https://www.bilibili.com/list/3632320500205901/?sort_field=pubtime&amp;tid=0&amp;oid=117675929896514&amp;bvid=BV1nqy6zLERL</link>
     </image>
+    <item>
+      <title>日本网友称，螃蟹洗澡，惩治叛徒</title>
+      <link>https://www.bilibili.com/video/BV1hhCMzKE1T</link>
+      <guid isPermaLink="false">ppg2ch-BV1hhCMzKE1T</guid>
+      <pubDate>Sun, 06 Dec 2026 10:01:26 +0000</pubDate>
+      <description>-</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/ppg2ch/BV1hhCMzKE1T.mp3" length="8387495" type="audio/mpeg"/>
+      <itunes:duration>00:17:28</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/ppg2ch/BV1hhCMzKE1T.jpg"/>
+    </item>
     <item>
       <title>日本2ch论坛：房屋探险</title>
       <link>https://www.bilibili.com/video/BV1HHkkz7E2C</link>
