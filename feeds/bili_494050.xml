@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 02 Dec 2026 15:40:03 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 12:07:54 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,16 @@
       <title>時雨要</title>
       <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     </image>
+    <item>
+      <title>日本的幽灵到底是什么？彻底详解·幽灵的演变历史与妖怪文化</title>
+      <link>https://www.bilibili.com/video/BV1g7C3zkERU</link>
+      <guid isPermaLink="false">bili_494050-BV1g7C3zkERU</guid>
+      <pubDate>Sun, 06 Dec 2026 11:06:34 +0000</pubDate>
+      <description>日本的幽灵到底是什么？彻底详解·幽灵的演变历史与妖怪文化</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1g7C3zkERU.mp3" length="6032295" type="audio/mpeg"/>
+      <itunes:duration>00:12:34</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1g7C3zkERU.jpg"/>
+    </item>
     <item>
       <title>古希腊人吃什么？简单说说古希腊的饮食历史</title>
       <link>https://www.bilibili.com/video/BV1ea1ezEE3T</link>
