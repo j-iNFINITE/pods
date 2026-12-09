@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 02 Dec 2026 15:55:40 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 13:19:59 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,25 @@
       <title>小黑屋的貘_mo</title>
       <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     </image>
+    <item>
+      <title>弟弟不是坏人，但住在他身体里的那样东西，是--【Reddit Nosleep】</title>
+      <link>https://www.bilibili.com/video/BV1hcCqzJEZv</link>
+      <guid isPermaLink="false">bili_96609715-BV1hcCqzJEZv</guid>
+      <pubDate>Wed, 09 Dec 2026 13:00:00 +0000</pubDate>
+      <description>原文：https://www.reddit.com/r/nosleep/comments/8nkp6i/he_didnt_want_to_hurt_anyone/
+作者：Coney-IslandQueen
+BGM：0:26 Lullatone - seasonal produce
+1:50 hideyuki hashimoto – mure
+6:00 Gustavo Santaolalla - All Gone (Alone)
+7:44 坂本龍一 - Monster 1
+11:51 Obsidian Voice - Engel aus Glas
+15:27 Eric Christian - Valse Sentimentale No. 2
+20:25 Abel Korzeniowski - Revolving Door
+23:54 Edo Notarloberti - Mon Reve le 31 Mars</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1hcCqzJEZv.mp3" length="13255257" type="audio/mpeg"/>
+      <itunes:duration>00:27:37</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1hcCqzJEZv.jpg"/>
+    </item>
     <item>
       <title>日式短篇恐怖怪谈 细思恐极小故事四则</title>
       <link>https://www.bilibili.com/video/BV1gD1kzME6q</link>
