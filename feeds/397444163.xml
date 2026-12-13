@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/397444163?sort_field=pubtime&amp;oid=117680560410950&amp;bvid=BV14zy2zMEQe</link>
     <description>阿福的平凡冒险</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 10 Dec 2026 04:35:26 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 09:50:55 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/397444163.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>阿福的平凡冒险</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,16 @@
       <title>阿福的平凡冒险</title>
       <link>https://www.bilibili.com/list/397444163?sort_field=pubtime&amp;oid=117680560410950&amp;bvid=BV14zy2zMEQe</link>
     </image>
+    <item>
+      <title>【阿福怪谈：网传故事Vol.196】丢魂</title>
+      <link>https://www.bilibili.com/video/BV1C3CyzREY1</link>
+      <guid isPermaLink="false">397444163-BV1C3CyzREY1</guid>
+      <pubDate>Sun, 13 Dec 2026 09:13:31 +0000</pubDate>
+      <description>【阿福怪谈：网传故事Vol.196】丢魂</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/397444163/BV1C3CyzREY1.mp3" length="9592054" type="audio/mpeg"/>
+      <itunes:duration>00:19:59</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/397444163/BV1C3CyzREY1.jpg"/>
+    </item>
     <item>
       <title>【阿福怪谈：网传故事Vol.195】儿时小伙伴离奇死在了七楼</title>
       <link>https://www.bilibili.com/video/BV1P6CLzVEXQ</link>
