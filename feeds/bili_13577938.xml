@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 04 Dec 2026 13:22:41 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 12:16:46 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,22 @@
       <title>大范的怪谈酒馆</title>
       <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     </image>
+    <item>
+      <title>【冰隙】1977年，一支西伯利亚科考队意外发现了冻土裂隙下的古老秘密...丨冰隙丨欧美怪谈podcast丨极地怪谈丨疯狂山脉</title>
+      <link>https://www.bilibili.com/video/BV177C9zkE9J</link>
+      <guid isPermaLink="false">bili_13577938-BV177C9zkE9J</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+      <description>極地怪談回歸——到底是冰層之下真的有什麽，還是只是壓抑的環境下心理的瘋狂？
+改編自：  Dale Bailey&amp;amp;Nathan Ballingrud 《The Crevasse》
+
+00:00 Pt.1 冰原裂變
+06:52 Pt.2 凍土營地
+13:20 Pt.3 深入裂隙
+25:20 Pt.4 逃離夜</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV177C9zkE9J.mp3" length="17522202" type="audio/mpeg"/>
+      <itunes:duration>00:36:30</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV177C9zkE9J.jpg"/>
+    </item>
     <item>
       <title>仔细看这些日本综艺片段！好像拍到了什么不该有的东西...丨灵异放送事故丨去乡下借宿吧丨突击隔壁的快捷厨房丨世界惊奇新闻丨你的综艺资讯秀</title>
       <link>https://www.bilibili.com/video/BV1xjkHzFECP</link>
