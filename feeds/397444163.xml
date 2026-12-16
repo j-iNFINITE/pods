@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/397444163?sort_field=pubtime&amp;oid=117680560410950&amp;bvid=BV14zy2zMEQe</link>
     <description>阿福的平凡冒险</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 13 Dec 2026 09:50:55 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 13:04:46 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/397444163.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>阿福的平凡冒险</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,16 @@
       <title>阿福的平凡冒险</title>
       <link>https://www.bilibili.com/list/397444163?sort_field=pubtime&amp;oid=117680560410950&amp;bvid=BV14zy2zMEQe</link>
     </image>
+    <item>
+      <title>【阿福怪谈：网传故事Vol.197】跳上自行车后座的“东西”</title>
+      <link>https://www.bilibili.com/video/BV1MTmDztEkh</link>
+      <guid isPermaLink="false">397444163-BV1MTmDztEkh</guid>
+      <pubDate>Wed, 16 Dec 2026 12:37:07 +0000</pubDate>
+      <description>【阿福怪谈：网传故事Vol.197】跳上自行车后座的“东西”</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/397444163/BV1MTmDztEkh.mp3" length="9065634" type="audio/mpeg"/>
+      <itunes:duration>00:18:53</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/397444163/BV1MTmDztEkh.jpg"/>
+    </item>
     <item>
       <title>【阿福怪谈：网传故事Vol.196】丢魂</title>
       <link>https://www.bilibili.com/video/BV1C3CyzREY1</link>
