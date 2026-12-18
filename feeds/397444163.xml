@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/397444163?sort_field=pubtime&amp;oid=117680560410950&amp;bvid=BV14zy2zMEQe</link>
     <description>阿福的平凡冒险</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 16 Dec 2026 13:04:46 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 06:45:56 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/397444163.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>阿福的平凡冒险</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,16 @@
       <title>阿福的平凡冒险</title>
       <link>https://www.bilibili.com/list/397444163?sort_field=pubtime&amp;oid=117680560410950&amp;bvid=BV14zy2zMEQe</link>
     </image>
+    <item>
+      <title>【阿福怪谈：投稿故事Vol.327】让人头皮发麻的“皮蠹”</title>
+      <link>https://www.bilibili.com/video/BV1KmUaz3EH6</link>
+      <guid isPermaLink="false">397444163-BV1KmUaz3EH6</guid>
+      <pubDate>Fri, 18 Dec 2026 06:29:45 +0000</pubDate>
+      <description>【阿福怪谈：投稿故事Vol.327】让人头皮发麻的“皮蠹”</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/397444163/BV1KmUaz3EH6.mp3" length="9100325" type="audio/mpeg"/>
+      <itunes:duration>00:18:58</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/397444163/BV1KmUaz3EH6.jpg"/>
+    </item>
     <item>
       <title>【阿福怪谈：网传故事Vol.197】跳上自行车后座的“东西”</title>
       <link>https://www.bilibili.com/video/BV1MTmDztEkh</link>
