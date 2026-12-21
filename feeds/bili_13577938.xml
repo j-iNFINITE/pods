@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     <description>大范的怪谈酒馆</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 18 Dec 2026 12:52:16 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:01:44 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_13577938.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>大范的怪谈酒馆</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,18 @@
       <title>大范的怪谈酒馆</title>
       <link>https://www.bilibili.com/list/13577938/?sort_field=pubtime&amp;tid=0&amp;oid=117664336840325&amp;bvid=BV1wkyHzFEnh</link>
     </image>
+    <item>
+      <title>这是一段日本某农村失控的降灵仪式的全录像...丨日本伪纪录片Q丨来访丨祓</title>
+      <link>https://www.bilibili.com/video/BV1vjUxzMEKK</link>
+      <guid isPermaLink="false">bili_13577938-BV1vjUxzMEKK</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+      <description>這是兩個來自十年前的詭異錄像影片，似乎錄製現場有著神秘的關聯——背後是否都藏著日本詭異山村的邪惡秘密...？
+*影片為偽紀錄片《Q》系列解説，純屬虛構，僅供娛樂。
+製作：@暗金教徒Kevin</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_13577938/BV1vjUxzMEKK.mp3" length="6872393" type="audio/mpeg"/>
+      <itunes:duration>00:14:19</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_13577938/BV1vjUxzMEKK.jpg"/>
+    </item>
     <item>
       <title>谁家AI游戏网站能自定义奶蛙克苏鲁怪谈啊？跑团海龟汤网站MystNight大探索丨迷夜丨克苏鲁跑团丨剧本杀丨海龟汤</title>
       <link>https://www.bilibili.com/video/BV1NAmZzVEZQ</link>
