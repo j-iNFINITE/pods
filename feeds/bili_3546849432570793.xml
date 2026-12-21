@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/3546849432570793?sort_field=pubtime&amp;oid=117591557281284&amp;bvid=BV15eWu65EvJ</link>
     <description>机器商店的员工</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 02 Dec 2026 14:55:48 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 11:01:12 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_3546849432570793.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>机器商店的员工</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,19 @@
       <title>机器商店的员工</title>
       <link>https://www.bilibili.com/list/3546849432570793?sort_field=pubtime&amp;oid=117591557281284&amp;bvid=BV15eWu65EvJ</link>
     </image>
+    <item>
+      <title>小镇边界的郊区，有片怪异的高草丛！</title>
+      <link>https://www.bilibili.com/video/BV1UYSFzWEMu</link>
+      <guid isPermaLink="false">bili_3546849432570793-BV1UYSFzWEMu</guid>
+      <pubDate>Mon, 21 Dec 2026 10:00:00 +0000</pubDate>
+      <description>原贴地址（中度改编）：www.reddit.com/r/nosleep/comments/1uh3bc5/theres_an_invisible_line_in_my_town_that_no/
+部分bgm来自：Artlist.io
+
+部分素材图片来自：Pexels.com</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_3546849432570793/BV1UYSFzWEMu.mp3" length="15507639" type="audio/mpeg"/>
+      <itunes:duration>00:32:18</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_3546849432570793/BV1UYSFzWEMu.jpg"/>
+    </item>
     <item>
       <title>我发现了很久之前祖父藏起来的寻宝纸条，可不太对劲.... | 怪谈三则</title>
       <link>https://www.bilibili.com/video/BV14i1Ez8EYe</link>
