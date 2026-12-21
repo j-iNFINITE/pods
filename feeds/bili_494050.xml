@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     <description>時雨要</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 16 Dec 2026 11:02:24 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:01:22 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_494050.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>時雨要</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,16 @@
       <title>時雨要</title>
       <link>https://www.bilibili.com/list/494050?sort_field=pubtime&amp;oid=117671047730707&amp;bvid=BV1UjyfzrEQZ</link>
     </image>
+    <item>
+      <title>劫掠女性的深山怪物·日本猿鬼讨伐传说：民俗故事的历史与真相</title>
+      <link>https://www.bilibili.com/video/BV1PASwzXEea</link>
+      <guid isPermaLink="false">bili_494050-BV1PASwzXEea</guid>
+      <pubDate>Mon, 21 Dec 2026 11:24:35 +0000</pubDate>
+      <description>劫掠女性的深山怪物·日本猿鬼讨伐传说：民俗故事的历史与真相</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_494050/BV1PASwzXEea.mp3" length="6665504" type="audio/mpeg"/>
+      <itunes:duration>00:13:53</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_494050/BV1PASwzXEea.jpg"/>
+    </item>
     <item>
       <title>古代希腊人的美食研究是什么样的？希腊化时代的美食文化·古希腊食物史</title>
       <link>https://www.bilibili.com/video/BV166mmzTEEp</link>
