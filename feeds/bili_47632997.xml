@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/47632997?sort_field=pubtime&amp;oid=117681181169855&amp;bvid=BV1TpySz2EE1</link>
     <description>_方水_</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 16 Dec 2026 12:03:10 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 11:24:06 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_47632997.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>_方水_</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,16 @@
       <title>_方水_</title>
       <link>https://www.bilibili.com/list/47632997?sort_field=pubtime&amp;oid=117681181169855&amp;bvid=BV1TpySz2EE1</link>
     </image>
+    <item>
+      <title>【伊藤润二系列】坠落</title>
+      <link>https://www.bilibili.com/video/BV1nzUkz4EAh</link>
+      <guid isPermaLink="false">bili_47632997-BV1nzUkz4EAh</guid>
+      <pubDate>Tue, 22 Dec 2026 11:19:48 +0000</pubDate>
+      <description>【伊藤润二系列】坠落</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_47632997/BV1nzUkz4EAh.mp3" length="4355861" type="audio/mpeg"/>
+      <itunes:duration>00:09:04</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_47632997/BV1nzUkz4EAh.jpg"/>
+    </item>
     <item>
       <title>【伊藤润二系列】耳语女</title>
       <link>https://www.bilibili.com/video/BV19UUMzHEdE</link>
