@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/3632320500205901/?sort_field=pubtime&amp;tid=0&amp;oid=117675929896514&amp;bvid=BV1nqy6zLERL</link>
     <description>泡泡君-2ch论坛</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 21 Dec 2026 04:55:40 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 05:43:19 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/ppg2ch.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>泡泡君-2ch论坛</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,16 @@
       <title>泡泡君-2ch论坛</title>
       <link>https://www.bilibili.com/list/3632320500205901/?sort_field=pubtime&amp;tid=0&amp;oid=117675929896514&amp;bvid=BV1nqy6zLERL</link>
     </image>
+    <item>
+      <title>日本2ch论坛：明美酱</title>
+      <link>https://www.bilibili.com/video/BV1RZUUzqEep</link>
+      <guid isPermaLink="false">ppg2ch-BV1RZUUzqEep</guid>
+      <pubDate>Wed, 23 Dec 2026 05:02:54 +0000</pubDate>
+      <description>-</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/ppg2ch/BV1RZUUzqEep.mp3" length="13119420" type="audio/mpeg"/>
+      <itunes:duration>00:27:20</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/ppg2ch/BV1RZUUzqEep.jpg"/>
+    </item>
     <item>
       <title>俄怪谈社区网友分享，在北乌拉尔密林深处存在着一群长寿的老人</title>
       <link>https://www.bilibili.com/video/BV1ccUZzBEtP</link>
