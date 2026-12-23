@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 09 Dec 2026 13:19:59 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 13:50:20 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,23 @@
       <title>小黑屋的貘_mo</title>
       <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     </image>
+    <item>
+      <title>Reddit Nosleep--一个跟踪我的人在我家树上钉了一封信</title>
+      <link>https://www.bilibili.com/video/BV1KjUSzxE5Q</link>
+      <guid isPermaLink="false">bili_96609715-BV1KjUSzxE5Q</guid>
+      <pubDate>Wed, 23 Dec 2026 13:00:00 +0000</pubDate>
+      <description>原文：https://www.reddit.com/r/nosleep/comments/aabw94/i_found_a_letter_from_my_stalker/
+作者：Mohammad Adil Khan
+BGM：0:40 Jordan Critz – Imbre
+5:38 World&amp;#39;s End Girlfriend - 诞生の日に
+9:22 Edo Notarloberti - Mon Reve le 31 Mars
+13:11 山岡晃 - Ordinary Vanity
+15:18 Ryan Amon - Moonlit Melody
+20:04 Scythelence - Like Drenched Butterfly</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1KjUSzxE5Q.mp3" length="11377993" type="audio/mpeg"/>
+      <itunes:duration>00:23:42</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1KjUSzxE5Q.jpg"/>
+    </item>
     <item>
       <title>弟弟不是坏人，但住在他身体里的那样东西，是--【Reddit Nosleep】</title>
       <link>https://www.bilibili.com/video/BV1hcCqzJEZv</link>
