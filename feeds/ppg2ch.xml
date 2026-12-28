@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/3632320500205901/?sort_field=pubtime&amp;tid=0&amp;oid=117675929896514&amp;bvid=BV1nqy6zLERL</link>
     <description>泡泡君-2ch论坛</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 23 Dec 2026 05:43:19 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 13:55:52 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/ppg2ch.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>泡泡君-2ch论坛</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,16 @@
       <title>泡泡君-2ch论坛</title>
       <link>https://www.bilibili.com/list/3632320500205901/?sort_field=pubtime&amp;tid=0&amp;oid=117675929896514&amp;bvid=BV1nqy6zLERL</link>
     </image>
+    <item>
+      <title>日本2ch论坛：连锁诅咒</title>
+      <link>https://www.bilibili.com/video/BV1Es1fzcEp4</link>
+      <guid isPermaLink="false">ppg2ch-BV1Es1fzcEp4</guid>
+      <pubDate>Mon, 28 Dec 2026 07:27:28 +0000</pubDate>
+      <description>-</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/ppg2ch/BV1Es1fzcEp4.mp3" length="11662624" type="audio/mpeg"/>
+      <itunes:duration>00:24:18</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/ppg2ch/BV1Es1fzcEp4.jpg"/>
+    </item>
     <item>
       <title>日本2ch论坛：明美酱</title>
       <link>https://www.bilibili.com/video/BV1RZUUzqEep</link>
