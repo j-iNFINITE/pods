@@ -5,7 +5,7 @@
     <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     <description>小黑屋的貘_mo</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 23 Dec 2026 13:50:20 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 13:35:00 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/feeds/bili_96609715.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>小黑屋的貘_mo</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -15,6 +15,24 @@
       <title>小黑屋的貘_mo</title>
       <link>https://www.bilibili.com/list/96609715?sort_field=pubtime&amp;oid=117676768758310&amp;bvid=BV1JkykzSEyi</link>
     </image>
+    <item>
+      <title>俄罗斯怪谈两则</title>
+      <link>https://www.bilibili.com/video/BV1Xd2Cz2Evv</link>
+      <guid isPermaLink="false">bili_96609715-BV1Xd2Cz2Evv</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
+      <description>家庭节日：https://mrakopedia.net/wiki/%D0%A1%D0%B5%D0%BC%D0%B5%D0%B9%D0%BD%D1%8B%D0%B9_%D0%BF%D1%80%D0%B0%D0%B7%D0%B4%D0%BD%D0%B8%D0%BA
+作者：Black-White
+仓墓：https://mrakopedia.net/wiki/%D0%A1%D0%BA%D0%BB%D0%B0%D0%B4%D0%B1%D0%B8%D1%89%D0%B5
+作者：Алёна Мур
+BGM：0:22 Кино - Хочу перемен
+2:57 Pink Martini - Ou Est Ma Tete
+7:18 MA.GR.IG.AL.,Mikhail Glinka - Ноктюрн ＂Разлука＂
+11:28 Mikael Tariverdiev - Золотая речка
+15:44 Mikael Tariverdiev - Ностальгия</description>
+      <enclosure url="https://raw.githubusercontent.com/j-iNFINITE/pods/main/audio/bili_96609715/BV1Xd2Cz2Evv.mp3" length="8499926" type="audio/mpeg"/>
+      <itunes:duration>00:17:42</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/j-iNFINITE/pods/main/covers/bili_96609715/BV1Xd2Cz2Evv.jpg"/>
+    </item>
     <item>
       <title>Reddit Nosleep--一个跟踪我的人在我家树上钉了一封信</title>
       <link>https://www.bilibili.com/video/BV1KjUSzxE5Q</link>
